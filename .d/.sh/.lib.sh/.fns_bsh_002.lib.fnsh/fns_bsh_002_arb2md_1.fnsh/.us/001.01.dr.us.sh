@@ -45,6 +45,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# l_00_echo_info "\$deep=$deep"
 		unset item
 		local item=
+		local pth=
 
 		# for item in $(l_02_d2e "$1"); do
 		for item in $(fns_bsh_004_d2ne "$1"); do
@@ -60,8 +61,14 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			fi
 
 			if [[ -f "$1/$item" ]]; then
-				fns_bsh_002_arb2md_1_fl $1/$item $deep
+				if [[ "cel" == "$(l_01_prs_f -e "$1/$item")" ]]; then
+					pth=$(cat "$1/$item" | fns_bsh_004_f-f2e 1)
+					fns_bsh_002_arb2md_1_dd "$pth" $deep
+					fns_bsh_002_arb2md_1_dr "$pth" $(($deep + 1))
+				else
+					fns_bsh_002_arb2md_1_fl $1/$item $deep
 				# echo "$deep $item" >>"$(eval "echo \$arg_2_fn_${rnd}")"
+				fi
 			fi
 
 		done
