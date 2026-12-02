@@ -46,7 +46,9 @@ l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
-	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/dst_res/result.md
+
 
 
 #-- {{002_002_us_sh}}

@@ -1,1 +1,1 @@
-regexp man {0002.regexp_man} {id20677}
+regexp man {0002.regexp_man} {id4447}

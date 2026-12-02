@@ -64,19 +64,29 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# 	return 0
 	# }
 
+	l_00_echo_sys "	fns_bsh_002_rdx2arb \
+		$(eval "echo \$arg_1_fn_${rnd}") \
+		$(eval "echo \$arg_2_fn_${rnd}") \
+		$(eval "echo \$arg_3_fn_${rnd}") \
+		$(eval "echo \$arg_5_fn_${rnd}")"
+
+	read -p "DO? exec fns_bsh_002_rdx2arb"
+
 	fns_bsh_002_rdx2arb \
 		$(eval "echo \$arg_1_fn_${rnd}") \
 		$(eval "echo \$arg_2_fn_${rnd}") \
 		$(eval "echo \$arg_3_fn_${rnd}") \
-		$(eval "echo \$arg_3_fn_${rnd}")
+		$(eval "echo \$arg_5_fn_${rnd}")
 
 	l_00_echo_sys "fns_bsh_002_arb2md_1 \
 	$(eval "echo \$arg_3_fn_${rnd}") \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_rdx2arb_arb2md.fnsh/.g.tst.d/res.d/dst_res/result.md"
-	read -p "see exec"
+	$(eval "echo \$arg_4_fn_${rnd}")"
+	
+	read -p "DO? exec fns_bsh_002_arb2md_1"
+
 	fns_bsh_002_arb2md_1 \
 		$(eval "echo \$arg_3_fn_${rnd}") \
-		~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_rdx2arb_arb2md.fnsh/.g.tst.d/res.d/dst_res/result.md
+		$(eval "echo \$arg_4_fn_${rnd}")
 
 fi
 
