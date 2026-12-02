@@ -43,23 +43,25 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: ?IEN1= REN=
+        doing :: {IEN1}={rdx.d} {IEN2}={lqt.lst.d} {IEN3}={\\\(rdx.d,lqt.lst.d\\\){PR1}->arb.d} {IEN4}={REN}={\\\(arb.d\\\){PR2}->res.md} \\\(,{IEN5}={lim.f} for arb.d)\\\)
 			
 			\$1 - ?{IEN1}
 			\$2 - ?{IEN2}
 			\$3 - 
 ##begin_hlp
 			- OVR::
-				- DFN::?\"IEN:ln\" - line of IEN
-				- INI::?IEN - fl with pth, REN - dr after cp
-				- ACT::?{IEN} -> {REN}
-				- ARG::?\$1 = {IEN} \$2 = {REN}
-				- FLW::?
-					 -? (-){REN}
-					 -? DFN::\"IEN:ln\" == \"IEN:pth\"[:\"IEN:add\"[^\"IEN:str\"]]
-					 -? cp {\"IEN:pth\"} {REN}/\"IEN:add\"
-				- NTE::
-					-? (. start.sh {arg.MD}) gig {arg.MD} from {*.lst}
+				- DFN:: {PR1}=fns_bsh_002_rdx2arb arg1 arg2 arg3 arg5
+						{PR2}=fns_bsh_002_arb2md_1 arg3 arg4
+				{RDX}={rdx.d}={NM.cel}/_vis.d/
+					/{RDX::arb}=arb.lst{ln::nnnn:mmmm}
+					/{RDX::tag}=tag.lst{ln::nnnn:mmmm}
+				{LQT}={lqt.lst.d}/
+					/arb.lst.d
+						/[nnnn].[prt].lst{ln:mmmm:[subprt]^[cnt_subprt]}
+					/tag.lst.d
+						/[nnnn].[tg].tg.lst{ln:mmmm:[subtg]}
+				{ARB}={arb.d}/
+					/[nnnn].[prt].
 ##end_hlp
 			see examples OVR:
 				$ curl https://gitflic.ru/project/legioner9/fns_bsh/blob/raw?file=TODO.md
