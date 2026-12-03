@@ -70,6 +70,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	local arb1_0=
 	local arb2=
 	local arb2_0=
+	local sstr=
+	local dstr=
 
 	for item in $(find "$(eval "echo \$arg_1_fn_${rnd}")" -type f -name "*.cel"); do
 		l_00_echo_info "\$item=$item"
@@ -79,9 +81,26 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		arb2=$(basename "$(dirname $item)")
 		l_00_echo_info "\$arb2=$arb2"
+		IFS='.' read -r -a array_2 <<<"$arb2"
+		IFS=
+		arb2_0="${array_2[0]}"
 
 		arb1=$(basename "$(dirname "$(dirname $item)")")
 		l_00_echo_info "\$arb1=$arb1"
+
+		IFS='.' read -r -a array_1 <<<"$arb1"
+		IFS=
+		arb1_0="${array_1[0]}"
+
+		sstr=$arb1_0:$arb2_0
+		arb_lst="$(eval "echo \$arg_2_fn_${rnd}")"/_vis.d/arb.lst
+
+		if ! grep -q "$sstr" "$arb_lst"; then
+			dstr="# $(date)"
+			echo "$dstr" >>"$arb_lst"
+			echo "$sstr" >>"$arb_lst"
+
+		fi
 	done
 
 fi
