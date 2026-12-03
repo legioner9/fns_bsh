@@ -43,6 +43,11 @@ fns_bsh_002_rdx2arb \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d
 
+#	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d
+l_00_echo_info "\$prnt1_dr_pth_fn_=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d"
+# read -p "see prnt1_dr_pth_fn_"
+
+
 l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml
 
