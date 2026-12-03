@@ -81,11 +81,19 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	l_00_echo_sys "fns_bsh_002_arb2md_1 \
 	$(eval "echo \$arg_3_fn_${rnd}") \
 	$(eval "echo \$arg_4_fn_${rnd}")"
-	
+
 	read -p "DO? exec fns_bsh_002_arb2md_1"
 
 	fns_bsh_002_arb2md_1 \
 		$(eval "echo \$arg_3_fn_${rnd}") \
+		$(eval "echo \$arg_4_fn_${rnd}")
+
+	l_00_echo_sys "fns_bsh_002_toc2md_1 \
+		$(eval "echo \$arg_4_fn_${rnd}")"
+
+	read -p "DO? exec fns_bsh_002_toc2md_1"
+
+	fns_bsh_002_toc2md_1 \
 		$(eval "echo \$arg_4_fn_${rnd}")
 
 fi
