@@ -56,7 +56,7 @@ cp -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d/. $(eval "ech
 local lst_1=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d/vfdb3177777.cel/_vis.d/arb.lst
 
 l_00_echo_code "grep '0001:0001' $lst_1"
-if [[ -n "$(grep '0001:0001' $lst_1)" ]]; then
+if grep -q '0001:0001' "$lst_1"; then
 	l_00_echo_warn "YES :: '0001:0001' in $lst_1)"
 else
 	l_00_echo_err "NO :: '0001:0001' in $lst_1)"
@@ -69,7 +69,7 @@ $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d
 
 l_00_echo_code "grep '0001:0001' $lst_1"
-if [[ -n "$(grep '0001:0001' $lst_1)" ]]; then
+if grep -q '0001:0001' "$lst_1"; then
 	l_00_echo_warn "YES :: '0001:0001' in $lst_1)"
 else
 	l_00_echo_err "NO :: '0001:0001' in $lst_1)"

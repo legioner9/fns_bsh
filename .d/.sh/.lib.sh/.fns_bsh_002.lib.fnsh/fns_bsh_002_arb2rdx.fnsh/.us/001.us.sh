@@ -3,8 +3,8 @@ l_00_echo_info "that :: 001.us.sh"
 l_00_echo_ques "... DFN:: fn()...| BODY::..."
 
 # ~001_001_us_sh~
-	# from:: ~/fns_bsh/.d/.p.ax/.cmn/.dom.tml.d/0012.dom.tml.d/001_001_us_sh.tml
-	# first:: for .p015.d gig 001.us.sh
+# from:: ~/fns_bsh/.d/.p.ax/.cmn/.dom.tml.d/0012.dom.tml.d/001_001_us_sh.tml
+# first:: for .p015.d gig 001.us.sh
 
 # check exist $(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}")
 echo -e " arg_flow ::
@@ -45,27 +45,45 @@ eval "flow_1_${rnd}=dr"
 fns_bsh_006_warn_v ${rnd} fn_nm # fns_bsh_002_f2fs_1
 
 # echo "$(fns_bsh_006_vv2e ${rnd} fn_nm) '$@'"
-#.. bllog to arg 
+#.. bllog to arg
 # fns_bsh_004_s2bllg "$(eval "echo \$arg_1_fn_${rnd}")" "$(fns_bsh_006_vv2e ${rnd} fn_nm) $(eval "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_2_fn_${rnd}")"
 # fns_bsh_004_s2bllg "$(eval "echo \$arg_2_fn_${rnd}")" "$(fns_bsh_006_vv2e ${rnd} fn_nm) $(eval "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_2_fn_${rnd}")"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	:
 	# fns_bsh_002_xx() {
-		:
-		# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
-		# [[ -z "$1" ]] && {
-		# 	# snp "out_err"
-		# 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		# 	echo -e "${ECHO_RET1} in $(eval "echo \$dr_pth_fn_${rnd}")/.us/yy.us.sh , line=${LINENO} :: ARG_1_NOT_DEFINE is ..., return 1${NRM}" >&2
-		# 	return 1
-		# }
-		# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		# return 0
+	:
+	# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
+	# [[ -z "$1" ]] && {
+	# 	# snp "out_err"
+	# 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	# 	echo -e "${ECHO_RET1} in $(eval "echo \$dr_pth_fn_${rnd}")/.us/yy.us.sh , line=${LINENO} :: ARG_1_NOT_DEFINE is ..., return 1${NRM}" >&2
+	# 	return 1
 	# }
-	# fns_bsh_004_bbcp_rm $(eval "echo \$arg_2_fn_${rnd}")
+	# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	# return 0
+	# }
+	fns_bsh_004_gig_bbcp $(eval "echo \$arg_2_fn_${rnd}")
+	local item=
+	local nm_cel=
+	local arb1=
+	local arb1_0=
+	local arb2=
+	local arb2_0=
+
+	for item in $(find "$(eval "echo \$arg_1_fn_${rnd}")" -type f -name "*.cel"); do
+		l_00_echo_info "\$item=$item"
+
+		nm_cel=$(basename $item)
+		l_00_echo_info "\$nm_cel=$nm_cel"
+
+		arb2=$(basename "$(dirname $item)")
+		l_00_echo_info "\$arb2=$arb2"
+
+		arb1=$(basename "$(dirname "$(dirname $item)")")
+		l_00_echo_info "\$arb1=$arb1"
+	done
 
 fi
 
-	#-- {{002_001_us_sh}}
-		
+#-- {{002_001_us_sh}}
