@@ -62,7 +62,7 @@ else
 	l_00_echo_err "NO :: '0001:0001' in $lst_1)"
 fi
 
-read -p "PRESENT? str '0001:0001' in $lst_1"
+read -p "PRESENT in? str '0001:0001' in $lst_1"
 
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
@@ -74,6 +74,6 @@ if [[ -n "$(grep '0001:0001' $lst_1)" ]]; then
 else
 	l_00_echo_err "NO :: '0001:0001' in $lst_1)"
 fi
-read -p "ADD? str '0001:0001' to $lst_1"
+read -p "be ADD to? str '0001:0001' to $lst_1"
 
 #-- {{002_002_us_sh}}
