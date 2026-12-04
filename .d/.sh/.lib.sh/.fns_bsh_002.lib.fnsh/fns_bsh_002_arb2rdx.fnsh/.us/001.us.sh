@@ -93,13 +93,18 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		arb1_0="${array_1[0]}"
 
 		sstr=$arb1_0:$arb2_0
-		arb_lst="$(eval "echo \$arg_1_fn_${rnd}")"/$item/_vis.d/arb.lst
+		arb_lst="$(eval "echo \$arg_2_fn_${rnd}")"/$nm_cel/_vis.d/arb.lst
 
+		# file ${arb_lst}
+		# read -p "arb_lst :: ${arb_lst}"
 		if ! grep -q "$sstr" "$arb_lst"; then
+		l_00_echo_ques "is :: $arb_lst"
 			dstr="# $(date)"
-			echo "$dstr" >>"$arb_lst"
-			echo "$sstr" >>"$arb_lst"
-
+			{
+				echo
+				echo "$dstr"
+				echo "$sstr"
+			} >>"$arb_lst"
 		fi
 	done
 
