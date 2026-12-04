@@ -1,2 +1,2 @@
-# Пт 04 дек 2026 06:31:25 +07
+# Пт 04 дек 2026 18:33:40 +07
 fns_bsh_002_rdx2arb ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2rdx.fnsh/.g.tst.d/res.d/nm.rdx.d ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2rdx.fnsh/.g.tst.d/res.d/lqt.lst.d ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2rdx.fnsh/.g.tst.d/res.d/res.arb.d

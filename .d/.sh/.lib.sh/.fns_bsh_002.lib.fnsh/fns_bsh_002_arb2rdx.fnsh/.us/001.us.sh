@@ -93,7 +93,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		arb1_0="${array_1[0]}"
 
 		sstr=$arb1_0:$arb2_0
-		arb_lst="$(eval "echo \$arg_2_fn_${rnd}")"/_vis.d/arb.lst
+		arb_lst="$(eval "echo \$arg_1_fn_${rnd}")"/$item/_vis.d/arb.lst
 
 		if ! grep -q "$sstr" "$arb_lst"; then
 			dstr="# $(date)"
