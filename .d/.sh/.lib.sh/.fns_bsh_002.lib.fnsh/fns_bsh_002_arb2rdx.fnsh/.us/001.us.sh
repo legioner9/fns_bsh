@@ -72,20 +72,23 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	local arb2_0=
 	local sstr=
 	local dstr=
+	local item_pth=
 
-	for item in $(find "$(eval "echo \$arg_1_fn_${rnd}")" -type f -name "*.cel"); do
-		l_00_echo_info "\$item=$item"
+	for item in $(l_02_dr2e "$(eval "echo \$arg_1_fn_${rnd}")" cel); do
+		# item_pth="$(eval "echo \$arg_1_fn_${rnd}")"/$item
+		# l_00_echo_info "\$item_pth=$item_pth"
+		item_pth=$item
 
-		nm_cel=$(basename $item)
+		nm_cel=$(basename $item_pth)
 		l_00_echo_info "\$nm_cel=$nm_cel"
 
-		arb2=$(basename "$(dirname $item)")
+		arb2=$(basename "$(dirname $item_pth)")
 		l_00_echo_info "\$arb2=$arb2"
 		IFS='.' read -r -a array_2 <<<"$arb2"
 		IFS=
 		arb2_0="${array_2[0]}"
 
-		arb1=$(basename "$(dirname "$(dirname $item)")")
+		arb1=$(basename "$(dirname "$(dirname $item_pth)")")
 		l_00_echo_info "\$arb1=$arb1"
 
 		IFS='.' read -r -a array_1 <<<"$arb1"
@@ -98,7 +101,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# file ${arb_lst}
 		# read -p "arb_lst :: ${arb_lst}"
 		if ! grep -q "$sstr" "$arb_lst"; then
-		l_00_echo_ques "is :: $arb_lst"
+			l_00_echo_ques "is :: $arb_lst"
 			dstr="# $(date)"
 			{
 				echo

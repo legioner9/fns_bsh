@@ -1,1 +1,1 @@
-{vfdb3177777.cel} {id12657} {vfdb3177777.cel} {id26914} {vfdb3177777.cel} {id27154} {vfdb3177777.cel} {id29606}
+{vfdb3177777.cel} {id23044} {vfdb3177777.cel} {id15825} {vfdb3177777.cel} {id19910} {vfdb3177777.cel} {id13595}
