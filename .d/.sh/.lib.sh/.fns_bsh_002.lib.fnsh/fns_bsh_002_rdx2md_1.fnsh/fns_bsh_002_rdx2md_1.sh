@@ -43,7 +43,7 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: ?IEN1= REN=
+        doing :: {IEN1}={rdx.d} {IEN2}={lqt.lst.d} {IEN3}={arb.d} as intermed_res {IEN4}={REN}={f.MD}
 			
 			\$1 - ?{IEN1}
 			\$2 - ?{IEN2}
@@ -54,8 +54,9 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 				- INI::?IEN - fl with pth, REN - dr after cp
 				- ACT::?{IEN} -> {REN}
 				- ARG::?\$1 = {IEN} \$2 = {REN}
-				- FLW::?
-					 -? (-){REN}
+				- FLW::
+					 -if arb exist (arb2rdx)
+					 - (fns_bsh_002_rdx2arb_arb2md)
 					 -? DFN::\"IEN:ln\" == \"IEN:pth\"[:\"IEN:add\"[^\"IEN:str\"]]
 					 -? cp {\"IEN:pth\"} {REN}/\"IEN:add\"
 				- NTE::
