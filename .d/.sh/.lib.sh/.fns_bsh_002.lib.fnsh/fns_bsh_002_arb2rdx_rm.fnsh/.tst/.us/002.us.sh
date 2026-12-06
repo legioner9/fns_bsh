@@ -24,7 +24,6 @@ l_00_echo_info "res_dr=file://$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/r
 # @endmindmap" >"${res_dr_6734sadc}/init.puml"
 # l_00_echo_warn "START_TST:: in puml : .bashrc2; flw_chr: -f"
 
-
 l_00_echo_err "START_TST:: ; flw_chr: EXAMPLE EXEC(mast be edited) :: fn res.d init.puml"
 
 l_00_echo_info "this :: name_fn :: $(l_01_prs_f -n "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")")"
@@ -46,4 +45,9 @@ fns_bsh_002_rdx2arb \
 
 l_00_echo_warn "rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0002.regexp_man/vfdb3177777.cel"
 rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0002.regexp_man/vfdb3177777.cel
+
+$(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d
+
 #-- {{002_002_us_sh}}
