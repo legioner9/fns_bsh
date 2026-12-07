@@ -71,7 +71,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 	# return 0
 	# }
-	[ -d $(eval "echo \$arg_3_fn_${rnd}") ] || {
+	if [ -d $(eval "echo \$arg_3_fn_${rnd}") ]; then
 
 		if ! l_01_is_yes "DO? rm -r $(eval "echo \$arg_3_fn_${rnd}")"; then
 			rm -r $(eval "echo \$arg_3_fn_${rnd}")
@@ -80,13 +80,13 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSWER_NO : 'rm -r $(eval "echo \$arg_3_fn_${rnd}")', return 1${NRM}" >&2
 			return 1
 		fi
-
-		l_00_echo_code "mkdir "$(eval "echo \$arg_3_fn_${rnd}")""
-		mkdir "$(eval "echo \$arg_3_fn_${rnd}")" || {
-			l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'mkdir "$(eval "echo \$arg_3_fn_${rnd}")"', return 1${NRM}" >&2
-			return 1
-		}
+	fi
+	
+	l_00_echo_code "mkdir "$(eval "echo \$arg_3_fn_${rnd}")""
+	mkdir "$(eval "echo \$arg_3_fn_${rnd}")" || {
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'mkdir "$(eval "echo \$arg_3_fn_${rnd}")"', return 1${NRM}" >&2
+		return 1
 	}
 
 	local item=
