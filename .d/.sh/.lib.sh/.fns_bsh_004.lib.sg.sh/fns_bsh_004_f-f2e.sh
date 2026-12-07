@@ -139,10 +139,10 @@ fns_bsh_004_f-f2e() {
 	# 	return 1
 	# }
 
-	if ! fns_bsh_004_is_ex_a_fl "$1"; then
+	if ! fns_bsh_004_is_ex_a_fl "$(eval "echo \$dr_pth_fn_${rnd}")/_dta/inner_f-f2e.sh.d/$1.sh"; then
 
 		l_00_echo_code "end :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_004_is_ex_a_fl \$1', return 1${NRM}" >&2
+		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_004_is_ex_a_fl \$(eval "echo \$dr_pth_fn_${rnd}")/_dta/inner_f-f2e.sh.d/$1.sh', return 1${NRM}" >&2
 		return 1
 
 	fi
