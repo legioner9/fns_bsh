@@ -49,7 +49,8 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 			\$2 - ?{IEN2}
 			\$3 - 
 ##begin_hlp
-			- OVR::
+			- OVR:: edx 'nnnn:mmmm' is entity ldx
+					ldx is lst 'nnnn:mmmm' 
 				- DFN::?\"IEN:ln\" - line of IEN
 				- INI::?IEN - fl with pth, REN - dr after cp
 				- ACT::?{IEN} -> {REN}

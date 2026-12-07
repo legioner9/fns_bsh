@@ -50,6 +50,8 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 			\$3 - 
 ##begin_hlp
 			- OVR::
+					edx 'nnnn:mmmm' is entity ldx
+					ldx is lst 'nnnn:mmmm' 
 				- DFN:: {PR1}=fns_bsh_002_rdx2arb arg1 arg2 arg3 arg5
 						{PR2}=fns_bsh_002_arb2md_1 arg3 arg4
 				{RDX}={rdx.d}={NM.cel}/_vis.d/

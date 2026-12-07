@@ -65,20 +65,42 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# }
 
 	local rdx_cel_nm=
-	local arb_cel_pth=
+	# local arb_cel_pth=
+
+	#.. edx 'nnnn:mmmm' is entity ldx
+	#.. ldx is lst 'nnnn:mmmm'
+
+	local edx=
+	local flag=
 
 	for rdx_cel_nm in $(l_02_d2e $(eval "echo \$arg_2_fn_${rnd}") cel); do
-
+		# l_00_echo_warn "\$rdx_cel_nm=$rdx_cel_nm"
 		# IFS='.' read -r -a array_2 <<<"$arb2"
 
-		for arb_cel_pth in $(l_02_dr2e $(eval "echo \$arg_1_fn_${rnd}") cel); do
-			# l_00_echo_info "\$arb_cel_pth=$arb_cel_pth"
-			if [[ "$rdx_cel_nm" == $(basename "$arb_cel_pth") ]]; then
-				l_00_echo_info "\$rdx_cel_nm=$rdx_cel_nm"
-				
+		for edx in $(l_02_f2e $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst); do
+			# l_00_echo_info "\$edx=$edx"
+			flag=0
+			for arb_cel_pth in $(l_02_dr2e $(eval "echo \$arg_1_fn_${rnd}") cel); do
+				# l_00_echo_info "\$arb_cel_pth=$arb_cel_pth"
+				# fns_bsh_004_f-f2e 6
+				if [[ "$rdx_cel_nm" == $(basename "$arb_cel_pth") ]]; then
+					# l_00_echo_info "\$arb_cel_pth=$arb_cel_pth"
+					if [[ $edx == $(echo $arb_cel_pth | fns_bsh_004_f-f2e 6) ]]; then
+						# l_00_echo_ques "$edx"
+						flag=1
+					fi
+
+				fi
+
+			done
+			# l_00_echo_info "\$flag=$flag"
+			if [[ 0 -eq $flag ]]; then
+				l_00_echo_sys "remove $edx from $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst"
+
 			fi
 
 		done
+
 	done
 
 fi

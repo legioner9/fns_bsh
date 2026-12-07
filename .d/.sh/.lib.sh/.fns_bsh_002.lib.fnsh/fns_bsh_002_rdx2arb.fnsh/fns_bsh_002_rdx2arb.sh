@@ -49,7 +49,8 @@ fns_bsh_002_rdx2arb() {
 			\$2 - ?{IEN2}
 			\$3 - 
 ##begin_hlp
-			- OVR::
+			- OVR::	edx 'nnnn:mmmm' is entity ldx
+					ldx is lst 'nnnn:mmmm' 
 				- DFN::
 				{RDX}={rdx.d}={NM.cel}/_vis.d/
 					/{RDX::arb}=arb.lst{ln::nnnn:mmmm}

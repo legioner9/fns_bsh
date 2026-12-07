@@ -43,8 +43,11 @@ fns_bsh_002_rdx2arb \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d
 
-l_00_echo_warn "rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0002.regexp_man/vfdb3177777.cel"
-rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0002.regexp_man/vfdb3177777.cel
+# l_00_echo_warn "rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0002.regexp_man/vfdb3177777.cel"
+# rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0002.regexp_man/vfdb3177777.cel
+l_00_echo_warn "rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0002.stm_mkt/0001.RTOS/vfdb3177777.cel"
+rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0002.stm_mkt/0001.RTOS/vfdb3177777.cel
+# /.g.tst.d/res.d/res.arb.d/0002.stm_mkt/0001.RTOS/vfdb3177777.cel
 
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \

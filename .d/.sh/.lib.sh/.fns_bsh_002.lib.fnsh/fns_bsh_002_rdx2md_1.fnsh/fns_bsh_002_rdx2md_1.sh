@@ -49,7 +49,8 @@ fns_bsh_002_rdx2md_1() {
 			\$2 - ?{IEN2}
 			\$3 - 
 ##begin_hlp
-			- OVR::
+			- OVR::	edx 'nnnn:mmmm' is entity ldx
+					ldx is lst 'nnnn:mmmm' 
 				- DFN::?\"IEN:ln\" - line of IEN
 				- INI::?IEN - fl with pth, REN - dr after cp
 				- ACT::?{IEN} -> {REN}
