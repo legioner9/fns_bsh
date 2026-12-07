@@ -76,6 +76,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		fns_bsh_002_arb2rdx_add \
 			$(eval "echo \$arg_3_fn_${rnd}") \
 			$(eval "echo \$arg_1_fn_${rnd}")
+
+		fns_bsh_002_arb2rdx_rm \
+			$(eval "echo \$arg_3_fn_${rnd}") \
+			$(eval "echo \$arg_1_fn_${rnd}")
 	fi
 
 	l_00_echo_sys "	fns_bsh_002_rdx2arb \

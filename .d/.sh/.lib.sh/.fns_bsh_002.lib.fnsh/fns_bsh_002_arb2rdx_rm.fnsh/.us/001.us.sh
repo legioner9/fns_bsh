@@ -97,6 +97,15 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			if [[ 0 -eq $flag ]]; then
 				l_00_echo_sys "remove $edx from $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst"
 
+				# sed -i "/001:005/ { N; s/001:005\n/# RM $(date)\n&/ }" $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
+				# sed -i 's/001:005/# 001:005/' $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
+				# sed -i "/$var/ { N; s/$var\n/# RM $(date)\n&/ }" $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
+				sed -i "/$edx/ { N; s/$edx\n/# RM $(date)\n&/ }" $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst
+				eval "sed -i 's/$edx/# $(date) RM :: $edx/' $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst"
+
+				l_00_echo_code "cat $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst"
+				cat $(eval "echo \$arg_2_fn_${rnd}")/$rdx_cel_nm/_vis.d/arb.lst
+
 			fi
 
 		done
