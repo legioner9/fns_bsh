@@ -43,7 +43,7 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: ?IEN1= REN=
+        doing :: {IEN1}={arb.d} {IEN2}={rdx.d} in arb if add/rm NM.cel to mmmm.*/nnnn.* add/rm \\\"mmmm:nnnn\\\" to NM.cel/_vis/arb.lst
 			
 			\$1 - ?{IEN1}
 			\$2 - ?{IEN2}
