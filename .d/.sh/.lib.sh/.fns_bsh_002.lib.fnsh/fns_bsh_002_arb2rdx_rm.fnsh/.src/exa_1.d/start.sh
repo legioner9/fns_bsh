@@ -379,8 +379,8 @@ fn_9372_24448() {
 	cp $(eval "echo \$dr_pth_fn_${rnd}")/lst.f $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
 
 	local var="001:005"
-	sed -i "/$var/ { N; s/$var\n/# RM $(date)\n&/ }" $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
-	eval "sed -i 's/$var/# $var/' $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f"
+	sed -i "/$var/ { N; s/^$var\n/# RM $(date)\n&/ }" $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
+	eval "sed -i 's/^$var/# $var/' $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f"
 
 	cat $(eval "echo \$dr_pth_fn_${rnd}")/res_i.f
 

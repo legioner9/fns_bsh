@@ -89,4 +89,8 @@ else
 fi
 read -p "be ADD to? str '0001:0001' to $lst_1"
 
+cat "$lst_1"
+read -p "see 0002:0001 in $lst_1"
+
+
 #-- {{002_002_us_sh}}

@@ -102,7 +102,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# read -p "arb_lst :: ${arb_lst}"
 		if ! grep -q "$sstr" "$arb_lst"; then
 			l_00_echo_ques "is :: $arb_lst"
-			dstr="# $(date)"
+			dstr="# $(date) ADD :: $sstr"
 			{
 				echo
 				echo "$dstr"
