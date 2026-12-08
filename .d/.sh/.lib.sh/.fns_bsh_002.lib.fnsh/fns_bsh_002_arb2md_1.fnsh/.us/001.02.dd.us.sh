@@ -41,18 +41,27 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		local res_str="[$(basename "$1")]("$anc_pth")"
 
 		local rch=$(fns_bsh_002_arb2md_1_rch "$2" "#")
+		# read -p "0 see $1/_d.d"
 		if [[ ! -f "$1/_d.d" ]]; then
 			# echo "$(basename "$1")" >"$1/_d.d"
 			echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
 		fi
 		if [[ -f "$1/_d.d" ]]; then
-			if [[ -s "$1/_d.d" ]]; then
+			if ! [[ -s "$1/_d.d" ]]; then
+				# read -p "1 see $1/_d.d"
 				echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
 			fi
-			if ! [[ -s "$1/_d.d" ]]; then
+			if [[ -s "$1/_d.d" ]]; then
 				# if ! grep "{*}" "$1/_d.d"; then
-				echo "$(echo "$(cat "$1/_d.d") {$(basename "$1")}" | fns_bsh_004_f-f2e 2)" >"$1/_d.d"
+				if ! grep "{id" "$1/_d.d" >/dev/null; then
+					# read -p "2 see $1/_d.d"
+					echo "$(echo "$(<"$1/_d.d") {$(basename "$1")}" | fns_bsh_004_f-f2e 2)" >"$1/_d.d"
+					# read -p "3 see $1/_d.d.tmp"
+					# cat "$1/_d.d.tmp" >"$1/_d.d"
+					# read -p "4 see $1/_d.d"
+					# rm "$1/_d.d.tmp"
 				# fi
+				fi
 			fi
 
 		fi
