@@ -57,9 +57,9 @@ local lst_1=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d/vfdb
 
 l_00_echo_code "grep '0001:0001' $lst_1"
 if grep -q '0001:0001' "$lst_1"; then
-	l_00_echo_warn "YES :: '0001:0001' in $lst_1)"
+	l_00_echo_warn "YES :: '0001:0001' in $lst_1"
 else
-	l_00_echo_err "NO :: '0001:0001' in $lst_1)"
+	l_00_echo_err "NO :: '0001:0001' in $lst_1"
 fi
 
 read -p "PRESENT in? str '0001:0001' in $lst_1"
@@ -70,9 +70,9 @@ $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 
 l_00_echo_code "grep '0001:0001' $lst_1"
 if grep -q '0001:0001' "$lst_1"; then
-	l_00_echo_warn "YES :: '0001:0001' in $lst_1)"
+	l_00_echo_warn "YES :: '0001:0001' in $lst_1"
 else
-	l_00_echo_err "NO :: '0001:0001' in $lst_1)"
+	l_00_echo_err "NO :: '0001:0001' in $lst_1"
 fi
 read -p "be ADD to? str '0001:0001' to $lst_1"
 
