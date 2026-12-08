@@ -4,4 +4,8 @@
 # fns_bsh_002_d2md_1 :: IEN=$1(dr with struct) REN=$2(.md with anc)
 # fns_bsh_002_toc2md_1 ::add toc to .md \$1 :: IEN=fl_md - instead (utl_d=_fns_bsh_002_toc2md_1.utl.d)
 
+# fns_bsh_002_arb2rdx_rbld :: rm/add in arb to rdx
+# fns_bsh_002_rdx2md_c :: rdx to md
+
+
 # {{003_use_l}}
