@@ -64,6 +64,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# 	return 0
 	# }
 
+	#{IEN1}={rdx.d} {IEN2}={lqt.lst.d} {IEN3}={arb.d} {IEN4}={res.md} \\\(,{IEN5}={lim.f} for arb.d)\\\)
+
 	l_00_echo_sys "	fns_bsh_002_rdx2arb \
 		$(eval "echo \$arg_1_fn_${rnd}") \
 		$(eval "echo \$arg_2_fn_${rnd}") \
@@ -72,6 +74,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	read -p "DO? exec fns_bsh_002_rdx2arb"
 
+	#{IEN1}={rdx.d} {IEN2}={lqt.lst.d} {IEN3}={arb.d}
 	fns_bsh_002_rdx2arb \
 		$(eval "echo \$arg_1_fn_${rnd}") \
 		$(eval "echo \$arg_2_fn_${rnd}") \
@@ -83,7 +86,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	$(eval "echo \$arg_4_fn_${rnd}")"
 
 	read -p "DO? exec fns_bsh_002_arb2md_1"
-
+	
+	# IEN1 - dr with struct REN=IEN2 .md with anc
 	fns_bsh_002_arb2md_1 \
 		$(eval "echo \$arg_3_fn_${rnd}") \
 		$(eval "echo \$arg_4_fn_${rnd}")

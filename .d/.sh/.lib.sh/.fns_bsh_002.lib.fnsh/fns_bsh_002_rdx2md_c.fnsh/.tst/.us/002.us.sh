@@ -42,13 +42,28 @@ l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth
 # $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx
 #
 
+read -p "be 0 start $(fns_bsh_006_vv2e ${rnd} main_fn_nm)"
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/dst_res/result.md
 
-#// from fns_bsh_002_rdx2md_1 
+read -p "be 1 start $(fns_bsh_006_vv2e ${rnd} main_fn_nm)"
+$(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/dst_res/result.md
+
+read -p "be 2 start $(fns_bsh_006_vv2e ${rnd} main_fn_nm)"
+$(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/dst_res/result.md
+
+#// from fns_bsh_002_rdx2md_1
 # l_00_echo_info "\$prnt1_dr_pth_fn_=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d"
 # # read -p "see prnt1_dr_pth_fn_"
 
@@ -92,6 +107,5 @@ $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 
 # cat "$lst_1"
 # read -p "see 0002:0001 in $lst_1"
-
 
 #-- {{002_002_us_sh}}

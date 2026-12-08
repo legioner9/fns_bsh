@@ -29,12 +29,20 @@ l_00_echo_warn "START_TST:: ; flw_chr: (?)"
 l_00_echo_sys "fns_bsh_002_arb2md_1 \
 	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/res.arb.d \
 	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/dst_res/result.md"
-read -p "see exec"
+read -p "be exec 1"
 fns_bsh_002_arb2md_1 \
 	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/res.arb.d \
 	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/dst_res/result.md
+read -p "be exec 2"
+	fns_bsh_002_arb2md_1 \
+	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/res.arb.d \
+	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/dst_res/result.md
+read -p "be exec 3"
+	fns_bsh_002_arb2md_1 \
+	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/res.arb.d \
+	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_arb2md_1.fnsh/.g.tst.d/res.d/dst_res/result.md
 
-l_00_echo_code "tree $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/$(eval "echo \$arg_1_fn_${rnd}")"
+# l_00_echo_code "tree $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/$(eval "echo \$arg_1_fn_${rnd}")"
 
 # tree $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/$(eval "echo \$arg_1_fn_${rnd}")
 
