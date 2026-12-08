@@ -1,2 +1,3 @@
 cnt of f.txt
-#@ {f.txt}
+
+#@ that f.txt
