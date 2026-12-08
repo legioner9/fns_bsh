@@ -81,7 +81,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			return 1
 		fi
 	fi
-	
+
 	l_00_echo_code "mkdir "$(eval "echo \$arg_3_fn_${rnd}")""
 	mkdir "$(eval "echo \$arg_3_fn_${rnd}")" || {
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
@@ -133,8 +133,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			if [[ ! -d $(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr ]]; then
 				l_00_echo_code "mkdir $(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr"
 				mkdir "$(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr"
+				echo $cnt_sdr >$(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr/_d.d
 			fi
-			echo $cnt_sdr >$(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr/_d.d
 
 			nm_cel=$(l_01_prs_f -ne $item)
 			l_00_echo_info "\$nm_cel=$nm_cel"

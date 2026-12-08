@@ -63,6 +63,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		if [[ ! -d "$(eval "echo \$arg_3_fn_${rnd}")/$1" ]]; then
 			l_00_echo_code "mkdir $(eval "echo \$arg_3_fn_${rnd}")/$1"
 			mkdir "$(eval "echo \$arg_3_fn_${rnd}")/$1"
+			echo "$1" >"$(eval "echo \$arg_3_fn_${rnd}")/$1"/_d.d
 		fi
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
