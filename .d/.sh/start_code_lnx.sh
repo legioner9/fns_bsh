@@ -7,6 +7,7 @@ code ~
 code ~/fns_bsh
 # code ~/rpo/edu_dta
 # code ~/rpo/tml_a
+code /run/media/st/TOSHIBA_EXT/_OLD_REPO_26+08/_unzip/NBash-master/_man
 # code /run/media/st/TOSHIBA_EXT/_OLD_REPO_26+08/_unzip/
 code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh
 # code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_004.lib.sg.sh
