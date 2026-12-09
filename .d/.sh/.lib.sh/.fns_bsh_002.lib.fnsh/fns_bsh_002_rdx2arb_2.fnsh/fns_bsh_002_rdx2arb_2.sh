@@ -43,7 +43,7 @@ fns_bsh_002_rdx2arb_2() {
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: {IEN1}={rdx.d} {IEN2}={lqt.lst.d} {IEN3}={REN}={arb.d} \\\(,{IEN4}={lim.f})\\\]
+        doing :: {IEN1}={rdx.d}\\\(.cel|.anc\\\) anc not open {IEN2}={lqt.lst.d} {IEN3}={REN}={arb.d} \\\(,{IEN4}={lim.f})\\\]
 			
 			\$1 - ?{IEN1}
 			\$2 - ?{IEN2}

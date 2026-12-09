@@ -51,6 +51,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	fns_bsh_002_arb2md_1_def_type dsac.man
 	l_00_echo_code "fns_bsh_002_arb2md_1_def_type dsac.py"
 	fns_bsh_002_arb2md_1_def_type dsac.py
+	l_00_echo_code "fns_bsh_002_arb2md_1_def_type dsac.anc"
+	fns_bsh_002_arb2md_1_def_type dsac.anc
 	# fns_bsh_002_arb2md_1_def_type dsac.pdf
 
 	read -p see
