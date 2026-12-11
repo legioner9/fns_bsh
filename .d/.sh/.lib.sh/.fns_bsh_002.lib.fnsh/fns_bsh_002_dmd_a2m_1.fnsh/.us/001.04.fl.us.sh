@@ -72,6 +72,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		fi
 
+		# read -p "1 in fns_bsh_002_dmd_a2m_1_dr see $item"
+
 		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "any" ]]; then
 			:
 		fi
@@ -80,16 +82,17 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
-			fns_bsh_002_dmd_a2m_1_body "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			fns_bsh_002_dmd_a2m_1_body "$1" >>"$(eval "echo \$res_md_${rnd}")"
 
-			echo >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo >>"$(eval "echo \$res_md_${rnd}")"
 		fi
-
+		# read -p "3 in fns_bsh_002_dmd_a2m_1_dr see $item"
 		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "fre" ]]; then
 
 			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
 		fi
+		# read -p "2 in fns_bsh_002_dmd_a2m_1_dr see $item"
 
 		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "ptr" ]]; then
 

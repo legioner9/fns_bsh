@@ -49,11 +49,11 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
 		fi
 		if [[ -f "$1/_d.d" ]]; then
-			if ! [[ -s "$1/_d.d" ]]; then
+			if [[ -f "$1/_d.d" && ! -s "$1/_d.d" ]]; then
 				# read -p "1 see $1/_d.d"
 				echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
 			fi
-			if [[ -s "$1/_d.d" ]]; then
+			if [[ -f "$1/_d.d" && -s "$1/_d.d" ]]; then
 				# if ! grep "{*}" "$1/_d.d"; then
 				if ! grep "{id" "$1/_d.d" >/dev/null; then
 					# read -p "2 see $1/_d.d"

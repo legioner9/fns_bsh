@@ -1,1 +1,1 @@
-about stm32 {0002.stm32} {id13547}
+about stm32 {0002.stm32} {id30290}

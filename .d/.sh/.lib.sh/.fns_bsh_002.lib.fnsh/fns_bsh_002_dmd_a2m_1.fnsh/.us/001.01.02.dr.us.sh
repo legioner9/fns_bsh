@@ -53,8 +53,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# for item in $(l_02_d2e "$1"); do
 		for item in $(fns_bsh_004_d2ne "$1"); do
 			# l_00_echo_info "\$item=$item"
-			# read -p "see item"
+			# read -p "in fns_bsh_002_dmd_a2m_1_dr see $item"
 			if [[ -d "$1/$item" ]]; then
+
+				l_00_echo_warn $item
 
 				# cat "$1/$item"/_d.d >>"$(eval "echo \$arg_2_fn_${rnd}")"
 				fns_bsh_002_dmd_a2m_1_dd "$1/$item" $deep

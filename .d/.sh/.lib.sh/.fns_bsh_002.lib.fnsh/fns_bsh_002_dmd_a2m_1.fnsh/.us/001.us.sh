@@ -61,9 +61,12 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	read -p "chk def_types"
 
+	# arg_1_fn_${rnd} -> arb_d_${rnd}
+	# arg_2_fn_${rnd} -> res_md_${rnd}
+
 	#.. fns_bsh_002_dmd_a2m_1_arr_ext
-	fns_bsh_002_dmd_a2m_1_pre $(eval "echo \$arg_1_fn_${rnd}")
-	fns_bsh_002_dmd_a2m_1_dr $(eval "echo \$arg_1_fn_${rnd}") \
+	fns_bsh_002_dmd_a2m_1_pre $(eval "echo \$arb_d_${rnd}")
+	fns_bsh_002_dmd_a2m_1_dr $(eval "echo \$arb_d_${rnd}") \
 		1
 
 fi
