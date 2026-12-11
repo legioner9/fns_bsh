@@ -69,6 +69,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	fns_bsh_002_dmd_a2m_1_dr $(eval "echo \$arb_d_${rnd}") \
 		1
 
+	fns_bsh_002_toc2md_1 $(eval "echo \$res_md_${rnd}")
+
 fi
 
 #-- {{002_001_us_sh}}

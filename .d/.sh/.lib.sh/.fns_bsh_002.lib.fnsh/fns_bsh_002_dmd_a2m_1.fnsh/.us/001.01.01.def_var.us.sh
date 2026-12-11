@@ -64,7 +64,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		fns_bsh_006_warn_v ${rnd} res_d
 		fns_bsh_006_gv ${rnd} res_md $(eval "echo \$arg_1_fn_${rnd}")/dst_res/result.md
 		fns_bsh_006_warn_v ${rnd} res_md
-
+		fns_bsh_006_gv ${rnd} rdx_d $(eval "echo \$arg_1_fn_${rnd}")/dst_res/result.md
+		fns_bsh_006_warn_v ${rnd} rdx_d
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 
 	}
