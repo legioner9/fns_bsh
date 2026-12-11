@@ -37,8 +37,11 @@ eval "flow_1_${rnd}=dr"
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_pre() {
+		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
 		fns_bsh_002_dmd_a2m_1_find $(eval "echo \$arb_d_${rnd}")
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 	}
 
 fi

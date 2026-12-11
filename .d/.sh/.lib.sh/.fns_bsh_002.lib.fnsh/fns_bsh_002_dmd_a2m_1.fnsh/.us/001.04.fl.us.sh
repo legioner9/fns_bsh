@@ -38,6 +38,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_fl() {
 
+		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
+
 		# fns_bsh_002_dmd_a2m_1_def_type "$1"
 		# read -p "fns_bsh_002_dmd_a2m_1_def_type"
 
@@ -97,6 +99,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc_ptr <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
 		fi
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 	}
 
 fi

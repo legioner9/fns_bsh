@@ -35,6 +35,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_dd() {
 
+		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
+
 		# $1 dir $2 dip
 
 		local anc_pth=$(fns_bsh_002_dmd_a2m_1_anc_pth "$1")
@@ -69,6 +71,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# arg_1_fn_${rnd} -> arb_d_${rnd}
 		# arg_2_fn_${rnd} -> res_md_${rnd}
 		echo "$rch <!-- { --> $rch $(head -n 1 "$1/_d.d") <!-- } --> <- dr:: $res_str <!-- file://$1 --> "$'\n' >>"$(eval "echo \$res_md_${rnd}")"
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 
 	}
 

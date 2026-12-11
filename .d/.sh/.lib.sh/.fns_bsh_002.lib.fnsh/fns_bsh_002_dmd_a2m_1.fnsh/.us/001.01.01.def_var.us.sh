@@ -39,6 +39,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_def_var() {
 
+		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
+
 		if ! [[ -d "$(eval "echo \$arg_1_fn_${rnd}")" ]]; then
 			l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '[[ -d $1 ]]', return 1${NRM}" >&2
@@ -62,6 +64,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		fns_bsh_006_warn_v ${rnd} res_d
 		fns_bsh_006_gv ${rnd} res_md $(eval "echo \$arg_1_fn_${rnd}")/dst_res/result.md
 		fns_bsh_006_warn_v ${rnd} res_md
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 
 	}
 

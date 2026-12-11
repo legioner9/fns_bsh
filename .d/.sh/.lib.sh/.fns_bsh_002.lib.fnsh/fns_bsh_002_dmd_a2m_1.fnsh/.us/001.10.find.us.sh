@@ -38,9 +38,11 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_find() {
 
+		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
+
 		local fl_1=
 		local fl_2=
-		
+
 		for fl_1 in $(find $(eval "echo \$arb_d_${rnd}") -name "*.cpd" -type f); do
 			l_00_echo_warn "fl_1=$fl_1"
 		done
@@ -48,7 +50,9 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		for fl_2 in $(find $(eval "echo \$arb_d_${rnd}") -name "*.cpf" -type f); do
 			l_00_echo_warn "fl_2=$fl_2"
 		done
-		
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
+
 	}
 
 fi

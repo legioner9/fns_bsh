@@ -37,9 +37,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	#.. fns_bsh_002_dmd_a2m_1_arr_ext
 
-	
-
 	fns_bsh_002_dmd_a2m_1_dr() {
+
+		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
+
 		# $1 :: $(eval "echo \$arg_1_fn_${rnd}")
 		: >"$2"
 		# $2 deep
@@ -74,6 +75,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			fi
 
 		done
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 	}
 
 fi
