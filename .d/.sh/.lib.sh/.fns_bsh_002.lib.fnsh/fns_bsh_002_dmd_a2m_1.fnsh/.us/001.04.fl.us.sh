@@ -31,6 +31,9 @@ fl - result fl
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
 
+# arg_1_fn_${rnd} -> arb_d_${rnd}
+# arg_2_fn_${rnd} -> res_md_${rnd}
+
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_fl() {
@@ -62,7 +65,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			local anc_pic="<img src=$anc_pth width="$fns_bsh_002_dmd_a2m_1_env_img_war_width_pic"/>"
 			# <img src="$anc_pth" width="128"/>
 
-			echo "$rch <!-- { --> $rch {$(basename "$1")} {id${RANDOM}} <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo "$rch <!-- { --> $rch {$(basename "$1")} {id${RANDOM}} <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 			echo "$anc_pic"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 		fi
@@ -73,7 +76,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "out" ]]; then
 
-			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
 			fns_bsh_002_dmd_a2m_1_body "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
@@ -82,7 +85,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "fre" ]]; then
 
-			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
 		fi
 
@@ -91,7 +94,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			anc_ptr_pth="$(fns_bsh_002_dmd_a2m_1_anc_pth "$(l_02_f2e "$1")")"
 			main_anc_ptr="[$(basename "$1")]("$anc_ptr_pth")"
 
-			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc_ptr <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc_ptr <!-- file://$1 -->"$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
 		fi
 	}

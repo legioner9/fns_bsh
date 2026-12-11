@@ -65,7 +65,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			fi
 
 		fi
-		echo "$rch <!-- { --> $rch $(head -n 1 "$1/_d.d") <!-- } --> <- dr:: $res_str <!-- file://$1 --> "$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+
+		# arg_1_fn_${rnd} -> arb_d_${rnd}
+		# arg_2_fn_${rnd} -> res_md_${rnd}
+		echo "$rch <!-- { --> $rch $(head -n 1 "$1/_d.d") <!-- } --> <- dr:: $res_str <!-- file://$1 --> "$'\n' >>"$(eval "echo \$res_md_${rnd}")"
 
 	}
 

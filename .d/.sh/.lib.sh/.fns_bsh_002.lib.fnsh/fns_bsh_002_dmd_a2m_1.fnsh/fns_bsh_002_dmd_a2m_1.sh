@@ -46,7 +46,7 @@ fns_bsh_002_dmd_a2m_1() {
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: IEN1 - dr with struct REN=IEN2 .md with anc
+        doing :: IEN1 - dr with struct {res.arb.d, dst_res}
 			REN=
 			\$1 - dr with struct
 			\$2 - fl.md with anc
@@ -225,6 +225,16 @@ fns_bsh_002_dmd_a2m_1() {
 	# done
 
 	# fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
+
+		# fns_bsh_006_gv :: gig_value :: \$1->rnd \$2->nm \$3->vol :: eval "${2}_${1}=${3}"
+	# fns_bsh_006_vv2e :: volume_value2echo::\$1->rnd \$2->nm :: eval "echo \$${2}_${1}"
+	# fns_bsh_006_nv2e :: name_value2echo::\$1->rnd \$2->nm :: eval "echo ${2}_${1}"
+	# fns_bsh_006_info_v :: l_00_echo_info::\$1->rnd \$2->nm ::
+	#	l_00_echo_info "\$$(fns_bsh_006_nv2e ${1} ${2})=$(fns_bsh_006_vv2e ${1} ${2})"
+	# fns_bsh_006_warn_v :: l_00_echo_warn::\$1->rnd \$2->nm ::
+	#	l_00_echo_warn "\$$(fns_bsh_006_nv2e ${1} ${2})=$(fns_bsh_006_vv2e ${1} ${2})"
+	# fns_bsh_006_err_v :: l_00_echo_err::\$1->rnd \$2->nm ::
+	#	l_00_echo_err "\$$(fns_bsh_006_nv2e ${1} ${2})=$(fns_bsh_006_vv2e ${1} ${2})"
 
 	# {{002_use_l}}
 

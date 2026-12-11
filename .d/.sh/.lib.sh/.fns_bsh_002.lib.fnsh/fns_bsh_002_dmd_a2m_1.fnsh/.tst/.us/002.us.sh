@@ -17,30 +17,22 @@ l_00_echo_info "res_dr=file://$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/r
 # ;
 # **:.bashrc
 
-# <code>
-# . .bashrc2
-# </code>
-# ;
-# @endmindmap" >"${res_dr_6734sadc}/init.puml"
-# l_00_echo_warn "START_TST:: in puml : .bashrc2; flw_chr: -f"
+fns_bsh_006_gv ${rnd} main_fn_nm $(l_01_prs_f -n "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")")
+fns_bsh_006_warn_v ${rnd} main_fn_nm
+fns_bsh_006_vv2e ${rnd} main_fn_nm
 
-l_00_echo_warn "START_TST:: ; flw_chr: (?)"
-
-l_00_echo_sys "fns_bsh_002_dmd_a2m_1 \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/res.arb.d \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/dst_res/result.md"
-read -p "be exec 1"
-fns_bsh_002_dmd_a2m_1 \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/res.arb.d \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/dst_res/result.md
-read -p "be exec 2"
-	fns_bsh_002_dmd_a2m_1 \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/res.arb.d \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/dst_res/result.md
-read -p "be exec 3"
-	fns_bsh_002_dmd_a2m_1 \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/res.arb.d \
-	~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d/dst_res/result.md
+# l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
+# $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx
+#
+read -p "be exec 0"
+$(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
+# read -p "be exec 1"
+# $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
+# 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
+# read -p "be exec 2"
+# $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
+# 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
 
 # l_00_echo_code "tree $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/$(eval "echo \$arg_1_fn_${rnd}")"
 

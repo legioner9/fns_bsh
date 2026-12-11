@@ -31,11 +31,14 @@ fl - result fl
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
 
+# arg_1_fn_${rnd} -> arb_d_${rnd}
+# arg_2_fn_${rnd} -> res_md_${rnd}
+
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_pre() {
 
-		fns_bsh_002_dmd_a2m_1_find $(eval "echo \$arg_1_fn_${rnd}")
+		fns_bsh_002_dmd_a2m_1_find $(eval "echo \$arb_d_${rnd}")
 	}
 
 fi

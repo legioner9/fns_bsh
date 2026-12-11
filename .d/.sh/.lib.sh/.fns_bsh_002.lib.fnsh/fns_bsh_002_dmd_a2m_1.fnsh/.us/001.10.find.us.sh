@@ -31,6 +31,9 @@ fl - result fl
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
 
+# arg_1_fn_${rnd} -> arb_d_${rnd}
+# arg_2_fn_${rnd} -> res_md_${rnd}
+
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_find() {
@@ -38,11 +41,11 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		local fl_1=
 		local fl_2=
 		
-		for fl_1 in $(find $(eval "echo \$arg_1_fn_${rnd}") -name "*.cpd" -type f); do
+		for fl_1 in $(find $(eval "echo \$arb_d_${rnd}") -name "*.cpd" -type f); do
 			l_00_echo_warn "fl_1=$fl_1"
 		done
 
-		for fl_2 in $(find $(eval "echo \$arg_1_fn_${rnd}") -name "*.cpf" -type f); do
+		for fl_2 in $(find $(eval "echo \$arb_d_${rnd}") -name "*.cpf" -type f); do
 			l_00_echo_warn "fl_2=$fl_2"
 		done
 		

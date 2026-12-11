@@ -1,5 +1,5 @@
 # from:: ~/fns_bsh/.d/.p.ax/.p007.d/.dta/.pXXX.dtml/.us/001.us.sh
-l_00_echo_info "that :: 001.01.dr.us.sh"
+l_00_echo_info "that :: 001.01.02.dr.us.sh"
 l_00_echo_ques "... DFN:: fn()...| BODY::..."
 # ~001_001_us_sh~
 # from:: ~/fns_bsh/.d/.p.ax/.cmn/.dom.tml.d/0012.dom.tml.d/001_001_us_sh.tml
@@ -36,6 +36,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	: >"$(eval "echo \$arg_2_fn_${rnd}")"
 
 	#.. fns_bsh_002_dmd_a2m_1_arr_ext
+
+	
 
 	fns_bsh_002_dmd_a2m_1_dr() {
 		# $1 :: $(eval "echo \$arg_1_fn_${rnd}")

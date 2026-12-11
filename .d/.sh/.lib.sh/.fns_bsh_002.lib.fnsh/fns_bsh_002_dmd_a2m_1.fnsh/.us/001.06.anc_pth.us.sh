@@ -30,6 +30,8 @@ fl - result fl
 
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
+# arg_1_fn_${rnd} -> arb_d_${rnd}
+# arg_2_fn_${rnd} -> res_md_${rnd}
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
@@ -37,7 +39,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# realpath --relative-to=/путь/к/директории1 /путь/к/директории2
 		# $1=pth_fl "$(eval "echo \$arg_2_fn_${rnd}")"=pth_md $2=
 		# prto::$(eval "echo \$dr_pth_fn_${rnd}")/.src/exa_2/treat.sh
-		local res="$(realpath --relative-to="$(dirname "$(eval "echo \$arg_2_fn_${rnd}")")" "$(dirname "$1")")"/"$(basename "$1")"
+		local res="$(realpath --relative-to="$(dirname "$(eval "echo \$res_md_${rnd}")")" "$(dirname "$1")")"/"$(basename "$1")"
 		echo "$res"
 		# echo " [$(basename "$1")]($res)"
 

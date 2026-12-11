@@ -31,11 +31,14 @@ fl - result fl
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
 
+# arg_1_fn_${rnd} -> arb_d_${rnd}
+# arg_2_fn_${rnd} -> res_md_${rnd}
+
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_body() {
 		echo '```'"$(l_01_prs_f -e "$1")"
-		head -n -1 "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
+		head -n -1 "$1" >>"$(eval "echo \$res_md_${rnd}")"
 		echo '```'
 	}
 
