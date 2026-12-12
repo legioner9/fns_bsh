@@ -58,14 +58,22 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		#	l_00_echo_err "\$$(fns_bsh_006_nv2e ${1} ${2})=$(fns_bsh_006_vv2e ${1} ${2})"
 
 		# fns_bsh_006_gv ${rnd} rdx $(eval "echo \$arg_1_fn_${rnd}").
-		fns_bsh_006_gv ${rnd} arb_d $(eval "echo \$arg_1_fn_${rnd}")/res.arb.d
+
+		fns_bsh_006_gv ${rnd} arb_d $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_1_fn_${rnd}").vw/arb.d
 		fns_bsh_006_warn_v ${rnd} arb_d
-		fns_bsh_006_gv ${rnd} res_d $(eval "echo \$arg_1_fn_${rnd}")/dst_res
-		fns_bsh_006_warn_v ${rnd} res_d
-		fns_bsh_006_gv ${rnd} res_md $(eval "echo \$arg_1_fn_${rnd}")/dst_res/result.md
+
+		fns_bsh_006_gv ${rnd} qry_d $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_1_fn_${rnd}").vw/.qry.d
+		fns_bsh_006_warn_v ${rnd} qry_d
+
+		fns_bsh_006_gv ${rnd} res_md $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_1_fn_${rnd}").vw/.MD.d
 		fns_bsh_006_warn_v ${rnd} res_md
-		fns_bsh_006_gv ${rnd} rdx_d $(eval "echo \$arg_1_fn_${rnd}")/dst_res/result.md
+
+		fns_bsh_006_gv ${rnd} rdx_d $(eval "echo \$arg_1_fn_${rnd}")/.db/nm.rdx.d
 		fns_bsh_006_warn_v ${rnd} rdx_d
+
+		fns_bsh_006_gv ${rnd} lqt_d $(eval "echo \$arg_1_fn_${rnd}")/.db/lqt.lst.d
+		fns_bsh_006_warn_v ${rnd} lqt_d
+
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'" #exit
 
 	}
