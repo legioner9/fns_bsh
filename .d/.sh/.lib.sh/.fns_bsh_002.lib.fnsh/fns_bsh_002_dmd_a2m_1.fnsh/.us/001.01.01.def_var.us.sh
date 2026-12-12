@@ -59,13 +59,13 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		# fns_bsh_006_gv ${rnd} rdx $(eval "echo \$arg_1_fn_${rnd}").
 
-		fns_bsh_006_gv ${rnd} arb_d $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_1_fn_${rnd}").vw/arb.d
+		fns_bsh_006_gv ${rnd} arb_d $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_2_fn_${rnd}").vw/arb.d
 		fns_bsh_006_warn_v ${rnd} arb_d
 
-		fns_bsh_006_gv ${rnd} qry_d $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_1_fn_${rnd}").vw/.qry.d
+		fns_bsh_006_gv ${rnd} qry_d $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_2_fn_${rnd}").vw/.qry.d
 		fns_bsh_006_warn_v ${rnd} qry_d
 
-		fns_bsh_006_gv ${rnd} res_md $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_1_fn_${rnd}").vw/.MD.d
+		fns_bsh_006_gv ${rnd} res_md $(eval "echo \$arg_1_fn_${rnd}")/.vw/$(eval "echo \$arg_2_fn_${rnd}").vw/.MD.d/view.MD
 		fns_bsh_006_warn_v ${rnd} res_md
 
 		fns_bsh_006_gv ${rnd} rdx_d $(eval "echo \$arg_1_fn_${rnd}")/.db/nm.rdx.d
