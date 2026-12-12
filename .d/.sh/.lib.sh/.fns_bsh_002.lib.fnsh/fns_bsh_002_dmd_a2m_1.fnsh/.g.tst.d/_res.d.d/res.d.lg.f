@@ -46,3 +46,5 @@ fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_b
 fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d)
 # Пт 11 дек 2026 17:35:08 +07
 fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d)
+# Пт 11 дек 2026 20:41:06 +07
+fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d)
