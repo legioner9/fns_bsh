@@ -28,6 +28,17 @@ fl - result fl
 # prnt2_dr_pth_fn ::
 # $(eval "echo \$prnt2_dr_pth_fn_${rnd}")
 
+# arb_d ::
+# $(eval "echo \$arb_d_${rnd}")
+# qry_d ::
+# $(eval "echo \$qry_d_${rnd}")
+# res_md ::
+# $(eval "echo \$res_md_${rnd}")
+# rdx_d ::
+# $(eval "echo \$rdx_d_${rnd}")
+# lqt_d ::
+# $(eval "echo \$lqt_d_${rnd}")
+
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
 

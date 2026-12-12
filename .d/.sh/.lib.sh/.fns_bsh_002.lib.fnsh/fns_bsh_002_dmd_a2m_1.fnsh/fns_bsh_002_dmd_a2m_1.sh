@@ -187,6 +187,17 @@ fns_bsh_002_dmd_a2m_1() {
 	# fn_nm::
 	# $(eval "echo \$fn_nm_${rnd}")
 
+	# arb_d ::
+	# $(eval "echo \$arb_d_${rnd}")
+	# qry_d ::
+	# $(eval "echo \$qry_d_${rnd}")
+	# res_md ::
+	# $(eval "echo \$res_md_${rnd}")
+	# rdx_d ::
+	# $(eval "echo \$rdx_d_${rnd}")
+	# lqt_d ::
+	# $(eval "echo \$lqt_d_${rnd}")
+
 	#-- {{002_stn_env}}
 
 	#-- ~001_use_l~
@@ -226,7 +237,7 @@ fns_bsh_002_dmd_a2m_1() {
 
 	# fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
 
-		# fns_bsh_006_gv :: gig_value :: \$1->rnd \$2->nm \$3->vol :: eval "${2}_${1}=${3}"
+	# fns_bsh_006_gv :: gig_value :: \$1->rnd \$2->nm \$3->vol :: eval "${2}_${1}=${3}"
 	# fns_bsh_006_vv2e :: volume_value2echo::\$1->rnd \$2->nm :: eval "echo \$${2}_${1}"
 	# fns_bsh_006_nv2e :: name_value2echo::\$1->rnd \$2->nm :: eval "echo ${2}_${1}"
 	# fns_bsh_006_info_v :: l_00_echo_info::\$1->rnd \$2->nm ::
