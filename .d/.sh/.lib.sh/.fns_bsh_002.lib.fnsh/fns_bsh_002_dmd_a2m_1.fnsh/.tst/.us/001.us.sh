@@ -2,8 +2,8 @@
 l_00_echo_info "that :: 001.us.sh"
 l_00_echo_ques "... DFN:: fn()...| BODY::..."
 # ~001_001_us_sh~
-	# from:: ~/fns_bsh/.d/.p.ax/.cmn/.dom.tml.d/010.dom.tml.d/001_001_us_sh.tml
-	# first:: for .p007.d gig 001.us.sh
+# from:: ~/fns_bsh/.d/.p.ax/.cmn/.dom.tml.d/010.dom.tml.d/001_001_us_sh.tml
+# first:: for .p007.d gig 001.us.sh
 
 # check exist $(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}")
 echo -e " arg_flow ::
@@ -43,7 +43,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	}
 	:
 
-	l_00_echo_ques "copy from file://$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d"
+	l_00_echo_ques "copy from file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/_dta/.dmd.1"
 	read -p "see copy"
 
 	l_00_echo_sys "	fns_bsh_002_d4d \
@@ -52,11 +52,11 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		-rm"
 
 	# cp $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
+	#// ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/_dta/.dmd.1
 	fns_bsh_002_d4d \
-		$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d \
+		${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/_dta/.dmd.1 \
 		$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d \
 		-rm
 fi
 
-	#-- {{002_001_us_sh}}
-		
+#-- {{002_001_us_sh}}
