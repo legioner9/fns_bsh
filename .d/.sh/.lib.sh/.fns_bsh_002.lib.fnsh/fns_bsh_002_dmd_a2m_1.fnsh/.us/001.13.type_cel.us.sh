@@ -49,12 +49,16 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	fns_bsh_002_dmd_a2m_1_type_cel() {
 		# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
+
+		# $1 nm_cel
 		[[ -z "$1" ]] && {
 			# snp "out_err"
 			l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 			echo -e "${ECHO_RET1} in $(eval "echo \$dr_pth_fn_${rnd}")/.us/yy.us.sh , line=${LINENO} :: ARG_1_NOT_DEFINE is nm_cel, return 1${NRM}" >&2
 			return 1
 		}
+
+		local type_cel=$(eval "echo \$rdx_d_${rnd}")
 
 
 		# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
