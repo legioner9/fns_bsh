@@ -62,6 +62,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		local pth=
 		local nm_cel=
 		local pth_nm_cel=
+		local pth_to_dr=
 
 		# for item in $(l_02_d2e "$1"); do
 		for item in $(fns_bsh_004_d2ne "$1"); do
@@ -85,6 +86,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 					# fns_bsh_002_dmd_a2m_1_dr "$pth" $(($deep + 1))
 					nm_cel=$(l_01_prs_f -n "$1/$item")
 					pth_nm_cel="$(fns_bsh_002_dmd_a2m_1_anc_cel $nm_cel)"
+
 					l_00_echo_info "\$nm_cel=$nm_cel"
 					l_00_echo_info "\$pth_nm_cel=$pth_nm_cel"
 					fns_bsh_002_dmd_a2m_1_type_cel $nm_cel
@@ -94,9 +96,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 						fns_bsh_002_dmd_a2m_1_dd $pth_nm_cel $deep
 						fns_bsh_002_dmd_a2m_1_dr $pth_nm_cel $(($deep + 1))
 					else
+						pth_to_fl=$pth_nm_cel
 						fns_bsh_002_dmd_a2m_1_fl $pth_nm_cel $deep
 					fi
-					return 0
+
 				else
 					fns_bsh_002_dmd_a2m_1_fl $1/$item $deep
 				# echo "$deep $item" >>"$(eval "echo \$arg_2_fn_${rnd}")"
