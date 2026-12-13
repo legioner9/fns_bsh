@@ -58,7 +58,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			return 1
 		}
 
-		if [[ "$(fns_bsh_002_dmd_a2m_1_type_cel $1)" == "cel" ]]; then
+		if [[ "$(cat $(fns_bsh_002_dmd_a2m_1_type_cel $1) | fns_bsh_004_f-f2e 1 | head -n 1)" == "cel" ]]; then
 			echo $(eval "echo \$rdx_d_${rnd}")/$1.cel
 			echo "accoding type 'cel'" >$(eval "echo \$rdx_d_${rnd}")/$1.cel/_vis.d/anc.vlu
 			return 0
@@ -67,7 +67,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		cat $(eval "echo \$rdx_d_${rnd}")/$1.cel/_vis.d/anc.vlu | fns_bsh_004_f-f2e 1 | head -n 1
 
 		# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		# return 0
+		return 0
 	}
 
 fi

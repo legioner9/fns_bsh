@@ -60,6 +60,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		unset item
 		local item=
 		local pth=
+		local nm_cel=
+		local pth_nm_cel=
 
 		# for item in $(l_02_d2e "$1"); do
 		for item in $(fns_bsh_004_d2ne "$1"); do
@@ -78,9 +80,17 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 			if [[ -f "$1/$item" ]]; then
 				if [[ "cel" == "$(l_01_prs_f -e "$1/$item")" ]]; then
-					pth=$(cat "$1/$item" | fns_bsh_004_f-f2e 1)
-					fns_bsh_002_dmd_a2m_1_dd "$pth" $deep
-					fns_bsh_002_dmd_a2m_1_dr "$pth" $(($deep + 1))
+					# pth=$(cat "$1/$item" | fns_bsh_004_f-f2e 1)
+					# fns_bsh_002_dmd_a2m_1_dd "$pth" $deep
+					# fns_bsh_002_dmd_a2m_1_dr "$pth" $(($deep + 1))
+					nm_cel=$(l_01_prs_f -n "$1/$item")
+					pth_nm_cel=$(cat "$(fns_bsh_002_dmd_a2m_1_anc_cel $nm_cel)")
+					l_00_echo_info "\$nm_cel=$nm_cel"
+					l_00_echo_info "\$pth_nm_cel=$pth_nm_cel"
+					fns_bsh_002_dmd_a2m_1_type_cel $nm_cel
+					cat $(fns_bsh_002_dmd_a2m_1_type_cel $nm_cel) | fns_bsh_004_f-f2e 1 | head -n 1
+					read -p "CORRECT? value"
+					fns_bsh_002_dmd_a2m_1_dr $pth_nm_cel
 				else
 					fns_bsh_002_dmd_a2m_1_fl $1/$item $deep
 				# echo "$deep $item" >>"$(eval "echo \$arg_2_fn_${rnd}")"
