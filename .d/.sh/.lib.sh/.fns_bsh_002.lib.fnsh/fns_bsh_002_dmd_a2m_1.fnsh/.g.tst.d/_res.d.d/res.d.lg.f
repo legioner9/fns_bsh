@@ -20,3 +20,11 @@ fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_b
 fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d
 # Вс 13 дек 2026 09:45:47 +07
 fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d
+# Вс 13 дек 2026 09:57:09 +07
+fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d
+# Вс 13 дек 2026 10:07:09 +07
+fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d
+# Вс 13 дек 2026 10:33:35 +07
+fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d
+# Вс 13 дек 2026 10:49:04 +07
+fns_bsh_002_dmd_a2m_1 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.g.tst.d/res.d

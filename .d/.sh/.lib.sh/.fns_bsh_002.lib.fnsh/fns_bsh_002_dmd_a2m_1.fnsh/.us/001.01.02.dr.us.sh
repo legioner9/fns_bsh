@@ -84,13 +84,20 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 					# fns_bsh_002_dmd_a2m_1_dd "$pth" $deep
 					# fns_bsh_002_dmd_a2m_1_dr "$pth" $(($deep + 1))
 					nm_cel=$(l_01_prs_f -n "$1/$item")
-					pth_nm_cel=$(cat "$(fns_bsh_002_dmd_a2m_1_anc_cel $nm_cel)")
+					pth_nm_cel="$(fns_bsh_002_dmd_a2m_1_anc_cel $nm_cel)"
 					l_00_echo_info "\$nm_cel=$nm_cel"
 					l_00_echo_info "\$pth_nm_cel=$pth_nm_cel"
 					fns_bsh_002_dmd_a2m_1_type_cel $nm_cel
 					cat $(fns_bsh_002_dmd_a2m_1_type_cel $nm_cel) | fns_bsh_004_f-f2e 1 | head -n 1
 					read -p "CORRECT? value"
-					fns_bsh_002_dmd_a2m_1_dr $pth_nm_cel
+					if [[ -d "$pth_nm_cel" ]]; then
+						fns_bsh_002_dmd_a2m_1_dd $pth_nm_cel $deep
+						fns_bsh_002_dmd_a2m_1_dr $pth_nm_cel $(($deep + 1))
+					else
+						l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+						echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '[[ -d $pth_nm_cel ]]', return 1${NRM}" >&2
+						return 1
+					fi
 				else
 					fns_bsh_002_dmd_a2m_1_fl $1/$item $deep
 				# echo "$deep $item" >>"$(eval "echo \$arg_2_fn_${rnd}")"

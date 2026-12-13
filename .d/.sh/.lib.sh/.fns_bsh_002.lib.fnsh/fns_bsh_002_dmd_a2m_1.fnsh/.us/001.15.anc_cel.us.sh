@@ -64,6 +64,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			return 0
 		fi
 
+		l_00_echo_code "cat $(eval "echo \$rdx_d_${rnd}")/$1.cel/_vis.d/anc.vlu | fns_bsh_004_f-f2e 1 | head -n 1"
 		cat $(eval "echo \$rdx_d_${rnd}")/$1.cel/_vis.d/anc.vlu | fns_bsh_004_f-f2e 1 | head -n 1
 
 		# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
