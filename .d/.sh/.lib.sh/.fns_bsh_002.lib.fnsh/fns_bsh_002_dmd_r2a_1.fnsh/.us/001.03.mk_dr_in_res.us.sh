@@ -75,10 +75,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			echo -e "${ECHO_RET1} in $(eval "echo \$dr_pth_fn_${rnd}")/.us/yy.us.sh , line=${LINENO} :: ARG_1_NOT_DEFINE is ..., return 1${NRM}" >&2
 			return 1
 		}
-		if [[ ! -d "$(eval "echo \$arg_3_fn_${rnd}")/$1" ]]; then
-			l_00_echo_code "mkdir $(eval "echo \$arg_3_fn_${rnd}")/$1"
-			mkdir "$(eval "echo \$arg_3_fn_${rnd}")/$1"
-			echo "$1" >"$(eval "echo \$arg_3_fn_${rnd}")/$1"/_d.d
+		if [[ ! -d "$(eval "echo \$arb_d_${rnd}")/$1" ]]; then
+			l_00_echo_code "mkdir $(eval "echo \$arb_d_${rnd}")/$1"
+			mkdir "$(eval "echo \$arb_d_${rnd}")/$1"
+			echo "$1" >"$(eval "echo \$arb_d_${rnd}")/$1"/_d.d
 		fi
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0

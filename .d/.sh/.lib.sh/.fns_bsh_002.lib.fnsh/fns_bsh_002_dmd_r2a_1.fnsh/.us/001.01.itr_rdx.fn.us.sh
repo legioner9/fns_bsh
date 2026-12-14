@@ -77,11 +77,11 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# }
 		# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		local item=
-		for item in $(l_02_d2e $(eval "echo \$arg_1_fn_${rnd}") cel); do
+		for item in $(l_02_d2e $(eval "echo \$rdx_d_${rnd}") cel); do
 			#.. inplace ADD tag filter(if)
 			# eval "echo $line" | eval "sed 's|${HOME}|\${HOME}|'"
-			# echo "$(eval "echo \$arg_1_fn_${rnd}")/$item" | eval "sed 's|${HOME}|\${HOME}|'"
-			echo "$(eval "echo \$arg_1_fn_${rnd}")/$item" 
+			# echo "$(eval "echo \$rdx_d_${rnd}")/$item" | eval "sed 's|${HOME}|\${HOME}|'"
+			echo "$(eval "echo \$rdx_d_${rnd}")/$item" 
 		done
 		return 0
 	}

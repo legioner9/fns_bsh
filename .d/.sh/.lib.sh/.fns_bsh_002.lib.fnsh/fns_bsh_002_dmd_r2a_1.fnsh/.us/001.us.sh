@@ -88,21 +88,21 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	read -p "chk def_var"
 
-	if [ -d $(eval "echo \$arg_3_fn_${rnd}") ]; then
+	if [ -d $(eval "echo \$arb_d_${rnd}") ]; then
 
-		if ! l_01_is_yes "DO? rm -r $(eval "echo \$arg_3_fn_${rnd}")"; then
-			rm -r $(eval "echo \$arg_3_fn_${rnd}")
+		if ! l_01_is_yes "DO? rm -r $(eval "echo \$arb_d_${rnd}")"; then
+			rm -r $(eval "echo \$arb_d_${rnd}")
 		else
 			l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSWER_NO : 'rm -r $(eval "echo \$arg_3_fn_${rnd}")', return 1${NRM}" >&2
+			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSWER_NO : 'rm -r $(eval "echo \$arb_d_${rnd}")', return 1${NRM}" >&2
 			return 1
 		fi
 	fi
 
-	l_00_echo_code "mkdir "$(eval "echo \$arg_3_fn_${rnd}")""
-	mkdir "$(eval "echo \$arg_3_fn_${rnd}")" || {
+	l_00_echo_code "mkdir "$(eval "echo \$arb_d_${rnd}")""
+	mkdir "$(eval "echo \$arb_d_${rnd}")" || {
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'mkdir "$(eval "echo \$arg_3_fn_${rnd}")"', return 1${NRM}" >&2
+		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'mkdir "$(eval "echo \$arb_d_${rnd}")"', return 1${NRM}" >&2
 		return 1
 	}
 
@@ -129,7 +129,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			l_00_echo_info "\$arb_nn_dr=$arb_nn_dr" # nn fl lqt.lst.d/arb.lst.d/[nn].[].ram.lst - define dr_in_res
 			l_00_echo_info "\$f1f_nn_fl=$f1f_nn_fl" # nn in fl lqt.lst.d/arb.lst.d/[nn].[].ram.lst - define fl_in_dr_in_res
 
-			f1f_nm_lst=$(eval "echo \$arg_2_fn_${rnd}")/arb.lst.d/$(fns_bsh_002_dmd_r2a_1_arb_nn2arb_nm "$arb_nn_dr")
+			f1f_nm_lst=$(eval "echo \$qry_d_${rnd}")/arb.lst.d/$(fns_bsh_002_dmd_r2a_1_arb_nn2arb_nm "$arb_nn_dr")
 
 			file $f1f_nm_lst
 
@@ -147,18 +147,18 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 			l_00_echo_info "\$nm_sdr=$nm_sdr"
 			l_00_echo_info "\$cnt_sdr=$cnt_sdr"
-			if [[ ! -d $(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr ]]; then
-				l_00_echo_code "mkdir $(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr"
-				mkdir "$(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr"
-				echo $cnt_sdr >$(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr/_d.d
+			if [[ ! -d $(eval "echo \$arb_d_${rnd}")/${dr_in_res}/$nm_sdr ]]; then
+				l_00_echo_code "mkdir $(eval "echo \$arb_d_${rnd}")/${dr_in_res}/$nm_sdr"
+				mkdir "$(eval "echo \$arb_d_${rnd}")/${dr_in_res}/$nm_sdr"
+				echo $cnt_sdr >$(eval "echo \$arb_d_${rnd}")/${dr_in_res}/$nm_sdr/_d.d
 			fi
 
 			nm_cel=$(l_01_prs_f -ne $item)
 			l_00_echo_info "\$nm_cel=$nm_cel"
 
-			echo $item >$(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr/$nm_cel
+			echo $item >$(eval "echo \$arb_d_${rnd}")/${dr_in_res}/$nm_sdr/$nm_cel
 
-			lfoe_path_to_var $(eval "echo \$arg_3_fn_${rnd}")/${dr_in_res}/$nm_sdr/$nm_cel
+			lfoe_path_to_var $(eval "echo \$arb_d_${rnd}")/${dr_in_res}/$nm_sdr/$nm_cel
 
 		done
 	done
