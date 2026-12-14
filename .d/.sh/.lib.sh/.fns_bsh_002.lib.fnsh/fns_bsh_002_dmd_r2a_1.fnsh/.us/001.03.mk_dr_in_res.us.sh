@@ -63,6 +63,7 @@ fns_bsh_006_warn_v ${rnd} fn_nm # fns_bsh_002_f2fs_1
 # arg_1_fn_${rnd} -> rdx_d_${rnd}
 # arg_2_fn_${rnd} -> qry_d_${rnd}
 # arg_3_fn_${rnd} -> arb_d_${rnd}
+#? arg_2_fn_${rnd} -> lqt_d_${rnd}
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	:

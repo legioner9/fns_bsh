@@ -165,7 +165,7 @@ fns_bsh_002_dmd_r2a_1() {
 	# 	return 1
 	# fi
 
-	[[ -n "$3" ]] || {
+	[[ -n "$1" ]] || {
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ARG2_NOT_EXST , return 1${NRM}" >&2
 		return 1
@@ -178,19 +178,19 @@ fns_bsh_002_dmd_r2a_1() {
 		return 1
 	}
 
-	[[ -d "$2" ]] || {
-		# snp "out_err"
-		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO} :: ARG_2 :: EXEC_FAIL : [[ -d '$2') ]], return 1${NRM}" >&2
-		return 1
-	}
+	# [[ -d "$2" ]] || {
+	# 	# snp "out_err"
+	# 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	# 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO} :: ARG_2 :: EXEC_FAIL : [[ -d '$2') ]], return 1${NRM}" >&2
+	# 	return 1
+	# }
 
-	[[ -d "$(dirname "$3")" ]] || {
-		# snp "out_err"
-		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO} :: ARG_3 :: NT_EXT+DR+*{REN} :: [[ -d $(dirname \'$2\') ]] is *{REN}, return 1${NRM}" >&2
-		return 1
-	}
+	# [[ -d "$(dirname "$3")" ]] || {
+	# 	# snp "out_err"
+	# 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	# 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO} :: ARG_3 :: NT_EXT+DR+*{REN} :: [[ -d $(dirname \'$2\') ]] is *{REN}, return 1${NRM}" >&2
+	# 	return 1
+	# }
 
 	# fns_bsh_004_is_ex_a_dr_o_fl :: \$1 exist and (dir|fl)
 	# fns_bsh_004_is_ex_a_dr :: \$1 exist and dir

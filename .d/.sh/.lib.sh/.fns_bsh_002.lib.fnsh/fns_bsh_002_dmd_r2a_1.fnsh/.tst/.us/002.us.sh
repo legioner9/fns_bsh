@@ -45,7 +45,8 @@ fns_bsh_006_vv2e ${rnd} main_fn_nm
 read -p do?start_0
 
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
-	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d \
+	1
 
 
 # read -p do?start_1

@@ -63,6 +63,7 @@ eval "flow_1_${rnd}=dr"
 # arg_1_fn_${rnd} -> rdx_d_${rnd}
 # arg_2_fn_${rnd} -> qry_d_${rnd}
 # arg_3_fn_${rnd} -> arb_d_${rnd}
+#? arg_2_fn_${rnd} -> lqt_d_${rnd}
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	:
@@ -77,7 +78,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		}
 
 		local item3=
-		for item3 in $(l_02_d2e "$(eval "echo \$qry_d_${rnd}")"/arb.lst.d); do
+		for item3 in $(l_02_d2e "$(eval "echo \$lqt_d_${rnd}")"/arb.lst.d); do
 			# l_00_echo_info "\$item3=$item3"
 			# l_00_echo_info "\$1=$1"
 			if (echo $item3 | grep "$1" >/dev/null); then
