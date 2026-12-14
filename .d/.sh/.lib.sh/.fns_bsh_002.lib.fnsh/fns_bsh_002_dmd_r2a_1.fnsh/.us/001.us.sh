@@ -50,12 +50,9 @@ fns_bsh_006_warn_v ${rnd} fn_nm # fns_bsh_002_f2fs_1
 # fns_bsh_004_s2bllg "$(eval "echo \$arg_2_fn_${rnd}")" "$(fns_bsh_006_vv2e ${rnd} fn_nm) $(eval "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_2_fn_${rnd}")"
 # fns_bsh_004_s2bllg "$(eval "echo \$arg_3_fn_${rnd}")" "$(fns_bsh_006_vv2e ${rnd} fn_nm) $(eval "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_2_fn_${rnd}" "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_3_fn_${rnd}" "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_4_fn_${rnd}")"
 
-fns_bsh_004_s2bllg "$(eval "echo \$arg_3_fn_${rnd}")" \
+fns_bsh_004_s2bllg "$(eval "echo \$arg_1_fn_${rnd}")" \
 	"$(fns_bsh_006_vv2e ${rnd} fn_nm) \
-$(eval "echo \$arg_1_fn_${rnd}") \
-$(eval "echo \$arg_2_fn_${rnd}") \
-$(eval "echo \$arg_3_fn_${rnd}") \
-$(eval "echo \$arg_4_fn_${rnd}") \
+$(eval "echo \$arg_1_fn_${rnd}") 
 "
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	:
@@ -71,6 +68,26 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 	# return 0
 	# }
+
+	# arb_d ::
+	# $(eval "echo \$arb_d_${rnd}")
+	# qry_d ::
+	# $(eval "echo \$qry_d_${rnd}")
+	# res_md ::
+	# $(eval "echo \$res_md_${rnd}")
+	# rdx_d ::
+	# $(eval "echo \$rdx_d_${rnd}")
+	# lqt_d ::
+	# $(eval "echo \$lqt_d_${rnd}")
+
+	# arg_1_fn_${rnd} -> rdx_d_${rnd}
+	# arg_2_fn_${rnd} -> qry_d_${rnd}
+	# arg_3_fn_${rnd} -> arb_d_${rnd}
+
+	fns_bsh_002_dmd_r2a_1_def_var
+
+	read -p "chk def_var"
+
 	if [ -d $(eval "echo \$arg_3_fn_${rnd}") ]; then
 
 		if ! l_01_is_yes "DO? rm -r $(eval "echo \$arg_3_fn_${rnd}")"; then
