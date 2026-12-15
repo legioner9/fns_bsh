@@ -91,7 +91,9 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	if [ -d $(eval "echo \$arb_d_${rnd}") ]; then
 
 		if ! l_01_is_yes "DO? rm -r $(eval "echo \$arb_d_${rnd}")"; then
+			l_00_echo_code "rm -r $(eval "echo \$arb_d_${rnd}")"
 			rm -r $(eval "echo \$arb_d_${rnd}")
+			# read -p "1dev"
 		else
 			l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSWER_NO : 'rm -r $(eval "echo \$arb_d_${rnd}")', return 1${NRM}" >&2
@@ -137,6 +139,12 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			l_00_echo_info "\$dr_in_res=$dr_in_res"
 			# sdr_in_res :: subdir
 			fns_bsh_002_dmd_r2a_1_mk_dr_in_res ${dr_in_res}
+
+			l_00_echo_code "fns_bsh_002_dmd_r2a_1_str_in_ram_lst2e ${f1f_nm_lst} ${f1f_nn_fl}"
+
+			#! 1dev
+			read -p "1dev"
+
 
 			sub_dr_a_cnt=$(fns_bsh_002_dmd_r2a_1_str_in_ram_lst2e ${f1f_nm_lst} ${f1f_nn_fl})
 			l_00_echo_info "\$sub_sdr_a_cnt=$sub_dr_a_cnt"
