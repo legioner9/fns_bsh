@@ -83,6 +83,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# arg_1_fn_${rnd} -> rdx_d_${rnd}
 	# arg_2_fn_${rnd} -> qry_d_${rnd}
 	# arg_3_fn_${rnd} -> arb_d_${rnd}
+	#? arg_2_fn_${rnd} -> lqt_d_${rnd}
 
 	fns_bsh_002_dmd_r2a_1_def_var
 
@@ -131,7 +132,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			l_00_echo_info "\$arb_nn_dr=$arb_nn_dr" # nn fl lqt.lst.d/arb.lst.d/[nn].[].ram.lst - define dr_in_res
 			l_00_echo_info "\$f1f_nn_fl=$f1f_nn_fl" # nn in fl lqt.lst.d/arb.lst.d/[nn].[].ram.lst - define fl_in_dr_in_res
 
-			f1f_nm_lst=$(eval "echo \$qry_d_${rnd}")/arb.lst.d/$(fns_bsh_002_dmd_r2a_1_arb_nn2arb_nm "$arb_nn_dr")
+			f1f_nm_lst=$(eval "echo \$lqt_d_${rnd}")/arb.lst.d/$(fns_bsh_002_dmd_r2a_1_arb_nn2arb_nm "$arb_nn_dr")
 
 			file $f1f_nm_lst
 
@@ -142,8 +143,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 			l_00_echo_code "fns_bsh_002_dmd_r2a_1_str_in_ram_lst2e ${f1f_nm_lst} ${f1f_nn_fl}"
 
-			#! 1dev
-			read -p "1dev"
+			# #! 1dev
+			# read -p "1dev"
 
 
 			sub_dr_a_cnt=$(fns_bsh_002_dmd_r2a_1_str_in_ram_lst2e ${f1f_nm_lst} ${f1f_nn_fl})
