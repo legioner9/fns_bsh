@@ -63,6 +63,25 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 	# return 0
 	# }
+
+	# arb_d ::
+	# $(eval "echo \$arb_d_${rnd}")
+	# qry_d ::
+	# $(eval "echo \$qry_d_${rnd}")
+	# res_md ::
+	# $(eval "echo \$res_md_${rnd}")
+	# rdx_d ::
+	# $(eval "echo \$rdx_d_${rnd}")
+	# lqt_d ::
+	# $(eval "echo \$lqt_d_${rnd}")
+
+	eval "flow_1_${rnd}=dr"
+	# $(eval "echo \$flow_1_${rnd}")
+
+	# arg_2_fn_${rnd} -> rdx_d_${rnd}
+	# arg_1_fn_${rnd} -> arb_d_${rnd}
+
+
 	fns_bsh_004_gig_bbcp $(eval "echo \$arg_2_fn_${rnd}")
 	local item=
 	local nm_cel=
@@ -74,8 +93,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	local dstr=
 	local item_pth=
 
-	for item in $(l_02_dr2e "$(eval "echo \$arg_1_fn_${rnd}")" cel); do
-		# item_pth="$(eval "echo \$arg_1_fn_${rnd}")"/$item
+	for item in $(l_02_dr2e "$(eval "echo \$arb_d_${rnd}")" cel); do
+		# item_pth="$(eval "echo \$arb_d_${rnd}")"/$item
 		# l_00_echo_info "\$item_pth=$item_pth"
 		item_pth=$item
 
@@ -96,7 +115,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		arb1_0="${array_1[0]}"
 
 		sstr=$arb1_0:$arb2_0
-		arb_lst="$(eval "echo \$arg_2_fn_${rnd}")"/$nm_cel/_vis.d/arb.lst
+		arb_lst="$(eval "echo \$rdx_d_${rnd}")"/$nm_cel/_vis.d/arb.lst
 
 		# file ${arb_lst}
 		# read -p "arb_lst :: ${arb_lst}"

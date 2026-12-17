@@ -38,22 +38,21 @@ fns_bsh_006_gv ${rnd} main_fn_nm $(l_01_prs_f -n "$(eval "echo \$prnt1_dr_pth_fn
 fns_bsh_006_warn_v ${rnd} main_fn_nm
 fns_bsh_006_vv2e ${rnd} main_fn_nm
 
-fns_bsh_002_rdx2arb \
-	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d \
-	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
-	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d
+fns_bsh_002_dmd_r2a_1 \
+	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d \
+	1
 
 #	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d
 l_00_echo_info "\$prnt1_dr_pth_fn_=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d"
 # read -p "see prnt1_dr_pth_fn_"
-
-cp -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d/0001.bash/0001.cat
+#.. fns_bsh_002_dmd_a2r_add_1.fnsh/.g.tst.d/res.d/.vw/1.vw/arb.d
+cp -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_res_arb.d/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/.vw/1.vw/arb.d/0001.bash/0001.cat
 
 # l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
 # $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml
 # /_vis.d/arb.lst
-
-local lst_1=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/nm.rdx.d/vfdb3177777.cel/_vis.d/arb.lst
+#.. fns_bsh_002_dmd_a2r_add_1.fnsh/.g.tst.d/res.d/.db/nm.rdx.d
+local lst_1=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/.db/nm.rdx.d/vfdb3177777.cel/_vis.d/arb.lst
 
 l_00_echo_code "grep '0001:0001' $lst_1"
 if grep -q '0001:0001' "$lst_1"; then
@@ -81,6 +80,5 @@ fns_bsh_002_rdx2arb_arb2md \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/lqt.lst.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.arb.d \
 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/dst_res/result.md
-
 
 #-- {{002_002_us_sh}}
