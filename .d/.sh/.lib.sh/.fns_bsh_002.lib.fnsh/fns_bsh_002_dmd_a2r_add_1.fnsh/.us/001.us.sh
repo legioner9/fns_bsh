@@ -81,7 +81,6 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	# arg_2_fn_${rnd} -> rdx_d_${rnd}
 	# arg_1_fn_${rnd} -> arb_d_${rnd}
 
-
 	fns_bsh_004_gig_bbcp $(eval "echo \$arg_2_fn_${rnd}")
 	local item=
 	local nm_cel=
@@ -92,6 +91,12 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	local sstr=
 	local dstr=
 	local item_pth=
+
+	#! dev
+	echo $rnd
+	echo $(eval "echo \$arb_d_${rnd}")
+
+	read -p "dev1"
 
 	for item in $(l_02_dr2e "$(eval "echo \$arb_d_${rnd}")" cel); do
 		# item_pth="$(eval "echo \$arb_d_${rnd}")"/$item
