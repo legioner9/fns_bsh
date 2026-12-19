@@ -29,4 +29,4 @@ code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh
 # code ~/rpo/cmn_lex/st_note.md
 # code ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/002.01.dom.tml.d/001_help.tml
 
-code ~/rpo/dmd_1
+# code ~/rpo/dmd_1
