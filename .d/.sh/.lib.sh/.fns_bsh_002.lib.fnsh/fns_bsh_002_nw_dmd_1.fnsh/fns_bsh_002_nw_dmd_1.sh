@@ -88,6 +88,15 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 	return 0
 }
 
+[[ "$1" == "_flw1" ]] && {
+
+	l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/.flw1.d/.flw1/g.sh"
+	source $(eval "echo \$dr_pth_fn_${rnd}")/.flw1.d/.flw1/g.sh
+
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	return 0
+}
+
 #-- {{003_key}}
 
 	# [[ "$1" == "-h" ]] && {

@@ -30,4 +30,5 @@ code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh
 # code ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/002.01.dom.tml.d/001_help.tml
 
 # code ~/rpo/dmd_1
-code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d
+# code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d
+code ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh
