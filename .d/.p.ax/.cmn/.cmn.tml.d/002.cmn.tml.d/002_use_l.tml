@@ -1,0 +1,24 @@
+# from:: ~/fns_bsh/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/002_use_l.tml
+
+# fns_bsh_004_f2fs :: \$1 :: IEN=fl_with_ent_to_path(pth_src:rel_pth_out_root) , {REN}={IEN}.d
+# fns_bsh_004_rm_dof_ifq-err1 :: {IEN}=(fl|dr) , REN=(rm with ques){IEN}
+
+# fns_bsh_002_d2md_1 :: IEN=$1(dr with struct) REN=$2(.md with anc)
+# fns_bsh_002_toc2md_1 ::add toc to .md \$1 :: IEN=fl_md - instead (utl_d=_fns_bsh_002_toc2md_1.utl.d)
+
+# fns_bsh_002_arb2rdx_rbld :: rm/add in arb to rdx
+# fns_bsh_002_rdx2md_c :: rdx to md
+# fns_bsh_002_arb2md_1 :: arb to md
+
+# fns_bsh_002_dmd_a2m_1 :: args:[${dmd.d} ${num_tag}] arb to md
+# fns_bsh_002_dmd_a2r_a_r_1 :: args:[${dmd.d} ${num_tag}] add_rm in arb to rdx
+# fns_bsh_002_dmd_a2r_add_1 :: args:[${dmd.d} ${num_tag}] add in arb to rdx
+# fns_bsh_002_dmd_a2r_rm_1 :: args:[${dmd.d} ${num_tag}] rm in arb to rdx
+# fns_bsh_002_dmd_r2a_1 :: args:[${dmd.d} ${num_tag}]  rdx to arb
+# fns_bsh_002_dmd_r2a2m_1 :: args:[${dmd.d} ${num_tag}]  rdx to md
+# fns_bsh_002_nw_dmd_1 :: args:[${root.d} ${name.dmd without ext[.dmd]}]
+# fns_bsh_002_gig_dmd_1
+
+# fns_bsh_001_als_gig_fl_sh_2 :: args:[${root.d} $"nm_sh_fl.sh with ext(.sh|...)"]
+
+# {{003_use_l}}

@@ -1,0 +1,12 @@
+# from:: ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/002.01.dom.tml.d/002_key.tml
+
+[[ "$1" == "_tst" ]] && {
+
+	l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/.tst/g.sh"
+	source $(eval "echo \$dr_pth_fn_${rnd}")/.tst/g.sh
+
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	return 0
+}
+
+#-- {{003_key}}
