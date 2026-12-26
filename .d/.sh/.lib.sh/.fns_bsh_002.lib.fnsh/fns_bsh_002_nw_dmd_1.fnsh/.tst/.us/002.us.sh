@@ -45,8 +45,8 @@ mkdir $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD
 
 $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
 
-# #! ch_pth in tst dev
-# read -p "ch_pth in tst dev"
+#! ch_pth in tst dev
+read -p "ch_pth in tst dev see init .MD"
 
 # prnt1_dr_pth_fn=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d
 # fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh
@@ -72,14 +72,20 @@ rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/
 
 . $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh || {
 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/main.sh', return 1${NRM}" >&2
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh', return 1${NRM}" >&2
 	return 1
 }
 
-fns_bsh_002_dmd_a2m_1 \
-$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD \
-1
+# fns_bsh_002_dmd_a2m_1 \
+# $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD \
+# 1
+
+. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/a2m.sh || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/a2m.sh', return 1${NRM}" >&2
+	return 1
+}
 
 #! 1 dev
-read -p "1 dev :: ?BE_RM deq3134fer3.cel in .MD"
+read -p "1 dev :: ?BE_RM deq3134fer3.cel in 0002.stm_mkt/0002.stm32 .MD"
 #-- {{002_002_us_sh}}
