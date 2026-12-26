@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_27633_11045(){
+fn_24299_3335(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_27633_11045(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_27633_11045="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
-    local dr_pth_fn_27633_11045=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local fl_nm_fn_27633_11045=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local rnd=27633_11045
+    local fl_pth_fn_24299_3335="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
+    local dr_pth_fn_24299_3335=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local fl_nm_fn_24299_3335=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local rnd=24299_3335
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -437,8 +437,8 @@ fi
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_27633_11045 $@
+fn_24299_3335 $@
 
 # {{002_after}}
 
-#? fn_27633_11045 $@
+#? fn_24299_3335 $@

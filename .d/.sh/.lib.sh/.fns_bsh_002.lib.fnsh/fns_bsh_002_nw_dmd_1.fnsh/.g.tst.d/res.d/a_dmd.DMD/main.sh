@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_10616_25612(){
+fn_25205_5034(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_10616_25612(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_10616_25612="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh"
-    local dr_pth_fn_10616_25612=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh)
-    local fl_nm_fn_10616_25612=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh)
-    local rnd=10616_25612
+    local fl_pth_fn_25205_5034="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh"
+    local dr_pth_fn_25205_5034=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh)
+    local fl_nm_fn_25205_5034=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh)
+    local rnd=25205_5034
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -394,9 +394,9 @@ read -p "main.sh 002_body dev"
 
 # dr_pth_fn=~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD
 
-fns_bsh_002_dmd_r2a2m_1 \
-	$(eval "echo \$dr_pth_fn_${rnd}") \
-	1
+# fns_bsh_002_dmd_r2a2m_1 \
+# 	$(eval "echo \$dr_pth_fn_${rnd}") \
+# 	1
 	
 #-- {{003_body}}
 	
@@ -412,8 +412,8 @@ fns_bsh_002_dmd_r2a2m_1 \
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_10616_25612 $@
+fn_25205_5034 $@
 
 # {{002_after}}
 
-#? fn_10616_25612 $@
+#? fn_25205_5034 $@
