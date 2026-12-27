@@ -48,6 +48,12 @@ fns_bsh_002_nw_dmd_1() {
 			\$1 - ?{IEN1}
 			\$2 - ?{IEN2}
 			\$3 - 
+
+		keys :: _trt1
+			- DFN:: [ths_trt]=trt1
+			- DFN:: {[ths_trt]::a_dmd.DMD}=fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.[ths_trt]/.g.tst.d/res.d/a_dmd.DMD
+			- gig {[ths_trt]::a_dmd.DMD}
+			- fns_bsh_002_dmd_r2a2m_1 {[ths_trt]::a_dmd.DMD}
 ##begin_hlp
 			- OVR::
 				- DFN::?\"IEN:ln\" - line of IEN
