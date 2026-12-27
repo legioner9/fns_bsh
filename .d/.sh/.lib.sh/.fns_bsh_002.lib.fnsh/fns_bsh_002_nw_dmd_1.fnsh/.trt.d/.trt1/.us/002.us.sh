@@ -34,16 +34,19 @@ l_00_echo_info "this :: pth_to_tst_dr_res :: $(eval "echo \$prnt1_dr_pth_fn_${rn
 
 # ${rnd} from g.sh
 
-fns_bsh_006_gv ${rnd} main_fn_nm $(l_01_prs_f -n "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")")
+fns_bsh_006_gv ${rnd} main_fn_nm $(l_01_prs_f -n "$(eval "echo \$prnt2_dr_pth_fn_${rnd}")")
 fns_bsh_006_warn_v ${rnd} main_fn_nm
 # fns_bsh_006_vv2e ${rnd} main_fn_nm
 
-l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
+# l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
 
 #.. chk if dmd dr exist
-mkdir $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD
+mkdir $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD
 
-$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
+#! 1dev
+read -p "1dev DO? $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd"
+
+$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
 
 #! ch_pth in tst dev
 read -p "ch_pth in tst dev see init .MD"

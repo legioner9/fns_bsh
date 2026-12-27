@@ -32,9 +32,13 @@ fl - result fl
 eval "flow_1_${rnd}=dr"
 # $(eval "echo \$flow_1_${rnd}")
 
+#.. prnt1_dr_pth_fn=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d
+#.. prnt2_dr_pth_fn=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh
+
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	local fn_sh_fl_pth=$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/$(l_01_prs_f -n "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")").sh
+	#fns_bsh_002_nw_dmd_1.sh
+	local fn_sh_fl_pth=$(eval "echo \$prnt2_dr_pth_fn_${rnd}")/$(l_01_prs_f -n "$(eval "echo \$prnt2_dr_pth_fn_${rnd}")").sh
 	l_00_echo_info "fn_sh_fl_pth=file://$fn_sh_fl_pth"
 	l_00_echo_warn "up_to_mem:: . file://$fn_sh_fl_pth"
 	. "$fn_sh_fl_pth" || {
@@ -43,16 +47,16 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	}
 	:
 
-	l_00_echo_sys "	fns_bsh_002_d4d \
-		file://$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d \
-		file://$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d \
-		-rm"
+	# l_00_echo_sys "	fns_bsh_002_d4d \
+	# 	file://$(eval "echo \$prnt2_dr_pth_fn_${rnd}")/.dta/cp_to_dmd.d \
+	# 	file://$(eval "echo \$dr_pth_fn_${rnd}")/.trt1/.g.tst.d/res.d/a_dmd \
+	# 	-rm"
 
-	# cp $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
-	fns_bsh_002_d4d \
-		$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d \
-		$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d \
-		-rm
+	# # cp $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.dta/cp_to_tst.d $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d
+	# fns_bsh_002_d4d \
+	# 	$(eval "echo \$prnt2_dr_pth_fn_${rnd}")/.dta/cp_to_dmd.d \
+	# 	$(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd \
+	# 	-rm
 fi
 
 	#-- {{002_001_us_sh}}
