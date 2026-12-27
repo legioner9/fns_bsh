@@ -49,11 +49,17 @@ fns_bsh_002_nw_dmd_1() {
 			\$2 - ?{IEN2}
 			\$3 - 
 
-		keys :: _trt1
-			- DFN:: [ths_trt]=trt1
+		keys :: 
 			- DFN:: {[ths_trt]::a_dmd.DMD}=fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.[ths_trt]/.g.tst.d/res.d/a_dmd.DMD
-			- gig {[ths_trt]::a_dmd.DMD}
-			- fns_bsh_002_dmd_r2a2m_1 {[ths_trt]::a_dmd.DMD}
+				{[ths_trt]::view.MD}={[ths_trt]::a_dmd.DMD}/.vw/1.vw/.MD.d/view.MD
+
+			key=_trt1
+				- DFN:: [ths_trt]=trt1
+				- bld a_dmd : (fns_bsh_002_nw_dmd_1 {[ths_trt]::a_dmd.DMD})
+				- bld {[ths_trt]::view.MD} : (fns_bsh_002_dmd_r2a2m_1 {[ths_trt]::a_dmd.DMD})
+
+			key=
+
 ##begin_hlp
 			- OVR::
 				- DFN::?\"IEN:ln\" - line of IEN
@@ -98,6 +104,15 @@ fns_bsh_002_nw_dmd_1() {
 
 		l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt1/g.sh"
 		source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt1/g.sh
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+		return 0
+	}
+
+	[[ "$1" == "_trt2" ]] && {
+
+		l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt2/g.sh"
+		source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt2/g.sh
 
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
