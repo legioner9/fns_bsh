@@ -102,6 +102,10 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	
 	fns_bsh_002_nw_dmd_1_gig_r2a2m
 
+	fns_bsh_002_nw_dmd_1_gig_rst2init_state
+
+	fns_bsh_002_nw_dmd_1_gig_bcp_db
+
 fi
 
 #-- {{002_001_us_sh}}

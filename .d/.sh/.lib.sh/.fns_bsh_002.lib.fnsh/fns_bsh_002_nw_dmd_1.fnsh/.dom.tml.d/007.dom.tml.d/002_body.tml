@@ -8,8 +8,11 @@ read -p "rst2init_state.sh 002_body dev"
 
 # ls "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d"
 
-fns_bsh_002_dmd_r2a2m_1\
-	$(eval "echo \$prnt1_dr_pth_fn_${rnd}") \
-	1
+# fns_bsh_002_dmd_r2a2m_1\
+# 	$(eval "echo \$prnt1_dr_pth_fn_${rnd}") \
+# 	1
+# date +%y%m%d%H%M%S
+
+fns_bsh_002_nw_dmd_1 _trt1
 
 #-- {{003_body}}
