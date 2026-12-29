@@ -43,12 +43,12 @@ fns_bsh_002_nw_dmd_1() {
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: IEN1={root.d for dmd} IEN2=\\\"name.dmd without ext[dmd]\\\" REN={name.dmd}
+        doing :: IEN1={root.d for dmd} IEN2=\\\"name.dmd without ext[dmd]\\\" REN={name.dmd} IEN3=ARG3
 			
-			\$1 - ?{IEN1}
-			\$2 - ?{IEN2}
-			\$3 - 
-
+			\$1 - {&IEN}
+			\$2 - {*IEN2}
+			\$3 - ARG3 :: 
+					- _rfrh_sh refresh .sh dr
 		keys :: 
 			- DFN:: {[ths_trt]::a_dmd.DMD}=fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.[ths_trt]/.g.tst.d/res.d/a_dmd.DMD
 				{[ths_trt]::view.MD}={[ths_trt]::a_dmd.DMD}/.vw/1.vw/.MD.d/view.MD
