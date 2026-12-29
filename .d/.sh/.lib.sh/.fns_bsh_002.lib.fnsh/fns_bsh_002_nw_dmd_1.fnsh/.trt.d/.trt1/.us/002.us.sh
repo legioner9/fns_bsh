@@ -64,12 +64,14 @@ read -p "ch_pth in tst dev see init .MD"
 #! 2dev
 read -p "2dev :: ?DO $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd _rfrh_sh"
 
-touch $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd/XXX.f
+touch $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/XXX.f
 
-$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd _rfrh_sh
+# $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd _rfrh_sh
+
+. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/rfrh_sh.sh
 
 #! 3dev
-read -p "3dev :: ?BE_RM : $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd/XXX.f"
+read -p "3dev :: ?BE_RM : $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/XXX.f"
 
 # /home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh
 . $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh || {

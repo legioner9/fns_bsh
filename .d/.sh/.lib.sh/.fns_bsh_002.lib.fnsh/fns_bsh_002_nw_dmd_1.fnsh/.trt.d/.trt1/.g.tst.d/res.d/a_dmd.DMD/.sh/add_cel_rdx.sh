@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_29838_26959(){
+fn_26308_5842(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_29838_26959(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_29838_26959="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
-    local dr_pth_fn_29838_26959=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local fl_nm_fn_29838_26959=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local rnd=29838_26959
+    local fl_pth_fn_26308_5842="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
+    local dr_pth_fn_26308_5842=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local fl_nm_fn_26308_5842=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local rnd=26308_5842
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -389,6 +389,8 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 # from:: ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.dom.tml.d/002.dom.tml.d/002_body.tml
 l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 
+#.. arg1=l_01_prs_f -d prnt1_dr_pth_fn arg2=l_01_prs_f -n prnt1_dr_pth_fn
+
 #! 002_body dev
 read -p "add_cel_rdx.sh 002_body dev"
 
@@ -437,8 +439,8 @@ fi
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_29838_26959 $@
+fn_26308_5842 $@
 
 # {{002_after}}
 
-#? fn_29838_26959 $@
+#? fn_26308_5842 $@

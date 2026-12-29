@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_20927_5067(){
+fn_708_16667(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_20927_5067(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_20927_5067="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh"
-    local dr_pth_fn_20927_5067=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
-    local fl_nm_fn_20927_5067=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
-    local rnd=20927_5067
+    local fl_pth_fn_708_16667="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh"
+    local dr_pth_fn_708_16667=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
+    local fl_nm_fn_708_16667=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
+    local rnd=708_16667
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -389,6 +389,8 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 # from:: ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.dom.tml.d/007.dom.tml.d/002_body.tml
 l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 
+#.. arg1=l_01_prs_f -d prnt1_dr_pth_fn arg2=l_01_prs_f -n prnt1_dr_pth_fn
+
 #! 002_body dev
 read -p "rst2init_state.sh 002_body dev"
 
@@ -415,8 +417,8 @@ fns_bsh_002_nw_dmd_1 _trt1
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_20927_5067 $@
+fn_708_16667 $@
 
 # {{002_after}}
 
-#? fn_20927_5067 $@
+#? fn_708_16667 $@
