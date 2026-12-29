@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_19638_23692(){
+fn_31827_24357(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_19638_23692(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_19638_23692="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
-    local dr_pth_fn_19638_23692=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local fl_nm_fn_19638_23692=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local rnd=19638_23692
+    local fl_pth_fn_31827_24357="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
+    local dr_pth_fn_31827_24357=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local fl_nm_fn_31827_24357=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local rnd=31827_24357
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -406,8 +406,8 @@ mkdir $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
 	return 1
 }
 
-l_00_echo_code "cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel"
-cp -r $(eval "echo \$dr_pth_fn_${rnd}")/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
+l_00_echo_code "cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/.dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel"
+cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel', return 1${NRM}" >&2
 	return 1
@@ -437,8 +437,8 @@ fi
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_19638_23692 $@
+fn_31827_24357 $@
 
 # {{002_after}}
 
-#? fn_19638_23692 $@
+#? fn_31827_24357 $@

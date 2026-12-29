@@ -18,8 +18,8 @@ mkdir $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
 	return 1
 }
 
-l_00_echo_code "cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel"
-cp -r $(eval "echo \$dr_pth_fn_${rnd}")/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
+l_00_echo_code "cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/.dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel"
+cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel', return 1${NRM}" >&2
 	return 1
