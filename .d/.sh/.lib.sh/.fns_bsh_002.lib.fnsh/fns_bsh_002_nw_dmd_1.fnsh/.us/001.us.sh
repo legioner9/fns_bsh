@@ -72,40 +72,62 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 	#! 0dev
 	read -p "0dev :: chk vars"
 
-	fns_bsh_002_nw_dmd_1_mk_dmd_dr || {
-		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_002_nw_dmd_1_mk_dmd_dr', return 1${NRM}" >&2
-		return 1
-	}
+	if [[ -z "$(eval "echo \$arg_3_fn_${rnd}")" ]]; then
 
-	fns_bsh_004_s2bllg "$(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}").DMD" "$(fns_bsh_006_vv2e ${rnd} fn_nm) $(eval "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_2_fn_${rnd}")"
+		fns_bsh_002_nw_dmd_1_gig_fs_dmd
 
-	fns_bsh_002_nw_dmd_1_cp_to_dmd_dr || {
-		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_002_nw_dmd_1_cp_to_dmd_dr', return 1${NRM}" >&2
-		return 1
-	}
+		# fns_bsh_002_nw_dmd_1_mk_dmd_dr || {
+		# 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+		# 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_002_nw_dmd_1_mk_dmd_dr', return 1${NRM}" >&2
+		# 	return 1
+		# }
 
-	# fns_bsh_002_dmd_a2m_1 \
-	# 	$(eval "echo \$dmd_d_${rnd}") \
-	# 	1
+		# fns_bsh_004_s2bllg "$(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}").DMD" "$(fns_bsh_006_vv2e ${rnd} fn_nm) $(eval "echo \$arg_1_fn_${rnd}") $(eval "echo \$arg_2_fn_${rnd}")"
 
-	fns_bsh_002_nw_dmd_1_gig_main
+		# fns_bsh_002_nw_dmd_1_cp_to_dmd_dr || {
+		# 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+		# 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_002_nw_dmd_1_cp_to_dmd_dr', return 1${NRM}" >&2
+		# 	return 1
+		# }
 
-	fns_bsh_002_nw_dmd_1_gig_add_cel_rdx
+		# fns_bsh_002_dmd_a2m_1 \
+		# 	$(eval "echo \$dmd_d_${rnd}") \
+		# 	1
 
-	fns_bsh_002_nw_dmd_1_gig_arb_rbld_rdx
+		fns_bsh_002_nw_dmd_1_gig_sh_d
 
-	fns_bsh_002_nw_dmd_1_gig_a2m
+		# fns_bsh_002_nw_dmd_1_gig_main
 
-	fns_bsh_002_nw_dmd_1_gig_r2a
-	
-	fns_bsh_002_nw_dmd_1_gig_r2a2m
+		# fns_bsh_002_nw_dmd_1_gig_add_cel_rdx
 
-	fns_bsh_002_nw_dmd_1_gig_rst2init_state
+		# fns_bsh_002_nw_dmd_1_gig_arb_rbld_rdx
 
-	fns_bsh_002_nw_dmd_1_gig_bcp_db
+		# fns_bsh_002_nw_dmd_1_gig_a2m
 
+		# fns_bsh_002_nw_dmd_1_gig_r2a
+
+		# fns_bsh_002_nw_dmd_1_gig_r2a2m
+
+		# fns_bsh_002_nw_dmd_1_gig_rst2init_state
+
+		# fns_bsh_002_nw_dmd_1_gig_bcp_db
+	fi
+
+	if [[ "_rfrh_sh" == "$(eval "echo \$arg_3_fn_${rnd}")" ]]; then
+
+		#// _rfrh_sh
+
+		fns_bsh_004_rm_dof_ifq-err1 $(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}").DMD/.sh || {
+			l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+			echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'rm -f $(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}").DMD/.sh', return 1${NRM}" >&2
+			return 1
+		}
+
+		mkdir $(eval "echo \$arg_1_fn_${rnd}")/$(eval "echo \$arg_2_fn_${rnd}").DMD/.sh
+
+		fns_bsh_002_nw_dmd_1_gig_sh_d
+
+	fi
 fi
 
 #-- {{002_001_us_sh}}

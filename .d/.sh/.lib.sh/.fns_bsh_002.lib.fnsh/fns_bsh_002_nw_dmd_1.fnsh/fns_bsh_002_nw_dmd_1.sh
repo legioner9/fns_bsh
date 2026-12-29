@@ -57,6 +57,7 @@ fns_bsh_002_nw_dmd_1() {
 				- DFN:: [ths_trt]=trt1
 				- bld a_dmd : (fns_bsh_002_nw_dmd_1 {[ths_trt]::a_dmd.DMD})
 				- bld {[ths_trt]::view.MD} : (fns_bsh_002_dmd_r2a2m_1 {[ths_trt]::a_dmd.DMD})
+				- <${FUNCNAME[0]}> _rfrh_sh
 
 			key=
 

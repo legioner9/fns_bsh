@@ -59,115 +59,115 @@ Start Contents Menu
 
 <!-- STOC  --> 
 
- - <a href=#LxwztxASTrgS2oeix1aUkCAZwDNLRivW> # 0001.bash {0001.bash} {id16602} </a>
- 	- <a href=#xdoqCPcAvtqElAlUBz3GMVaCEgtzX28y> ## cat util {0001.cat} {id21060} </a>
-<a id="eUDOfhBdPzlHLu7Y4zX9s7vrotpeY6PW"></a>
- 		- <a href=#sZGbQNKeZPthJArSu1PYgbiyt2StLzzK> ### that deq3134fer3.cel {deq3134fer3.cel} {id30315} </a>
-<a id="zLPs3lyMIvOLKar9jNp9wySdM2NVf3by"></a>
- 			- <a href=#mcSbmbYHlneyFvGlwRelljZ4yAgjiSlQ> #### {grot.d} {id8537} </a>
- 				- <a href=#h0I2Ct3lwmhiQSq4BWTqshAYJNbSBHK1> ##### {f.txt} {id15412} </a>
- 	- <a href=#5IKjMnaaJHqUvsVKq2XcpcIv2O1Thq1Y> ## regexp man {0002.regexp_man} {id15119} </a>
-<a id="ctEE4JrdKBc2bTDRvZAMo66d5Q71Szma"></a>
- 		- <a href=#glDlO6amFJea0WtwQcrs0WBFLRfadAAe> ### {vfdb3177777.cel} {id1356} </a>
-<a id="CrCXQVkUjjVxQeC66htoAvhQ95HVUF4A"></a>
- 			- <a href=#Oo1tP8YuyQWC024lxbKRe1DLuDagw0y9> #### {grot.d} {id27226} </a>
- 				- <a href=#xLUxzHkK1SYtORLoo0iSFXlBNbMbTyFE> ##### {f.txt} {id28809} </a>
- - <a href=#Kq91469BHtWFxLfxpCXew1unnitKj6dQ> # 0002.stm_mkt {0002.stm_mkt} {id19056} </a>
- 	- <a href=#UP5giTB3opajgTBa3StOcrPSSUOeo3y3> ## about RTOS {0001.RTOS} {id19475} </a>
- 		- <a href=#ctEE4JrdKBc2bTDRvZAMo66d5Q71Szma> ### {vfdb3177777.cel} {id1356} </a>
- 			- <a href=#CrCXQVkUjjVxQeC66htoAvhQ95HVUF4A> #### {grot.d} {id27226} </a>
- 				- <a href=#NQbcXaH8jNqMJM5G1J67OWt2z4X8JwaY> ##### {f.txt} {f.txt} {id1632} </a>
- 	- <a href=#L2IXhW112LWHkAqjdtkkdxCAjgbodkas> ## about stm32 {0002.stm32} {id31292} </a>
- 		- <a href=#eUDOfhBdPzlHLu7Y4zX9s7vrotpeY6PW> ### that deq3134fer3.cel {deq3134fer3.cel} {id30315} </a>
- 			- <a href=#zLPs3lyMIvOLKar9jNp9wySdM2NVf3by> #### {grot.d} {id8537} </a>
- 				- <a href=#w7XFPpx4qXUlSScoS8a8Kt56AFzdbYbD> ##### {f.txt} {f.txt} {id17255} </a>
- 		- <a href=#X3zZIsEGOyC6SQOnNCSHSOO4lTYzYdGe> ### list if d2md {d2md} {id12044} </a>
- 			- <a href=#ZMQoH5T3O5IyDnV06nQKa0wYVkJHd0m4> #### list of edu1.lst {edu1.lst} {id9558} </a>
+ - <a href=#KsPf8H2u7TbQAGNU1UKBezDFXHArGhdo> # 0001.bash {0001.bash} {id28426} </a>
+ 	- <a href=#3S3AXtDT8jHdnFGHALFLruxr2p4wDZTW> ## cat util {0001.cat} {id164} </a>
+<a id="rZrr7xYgdlXA4p29sk04bVrrXs9frfdZ"></a>
+ 		- <a href=#usw5xqyFQdsin8MsOQbVLaVvzA87HoaW> ### that deq3134fer3.cel {deq3134fer3.cel} {id10833} </a>
+<a id="wXW8r5evQIlAIfbUTuQmZXDeefHBPx50"></a>
+ 			- <a href=#5SRe7Tyk2tyejjMgCgmiUQ1x9ZHILbfh> #### {grot.d} {id23858} </a>
+ 				- <a href=#AVImSNiXk3FLQbFfYDbigGhDzgKf6yfM> ##### {f.txt} {id9093} </a>
+ 	- <a href=#3GOaYw08MhCKv9BcKnJW3pZ9Pxt3iZjG> ## regexp man {0002.regexp_man} {id7515} </a>
+<a id="pFbWeJy8f3YtEBvgUnLphJXdiLMCItr9"></a>
+ 		- <a href=#7wBgrNLMRxo9FwjndlJazW6Ebw0B1Gbi> ### {vfdb3177777.cel} {id10850} </a>
+<a id="bfcf6ftPLoQAsI2zKP7gzm43nM91cdqm"></a>
+ 			- <a href=#ygaWfFHtlKCPPtMjPFNhIW6TkW2182oF> #### {grot.d} {id12874} </a>
+ 				- <a href=#TB8hOx0qppJZOQmQIvuCpLKDbRcfQIX5> ##### {f.txt} {id2884} </a>
+ - <a href=#cypy7WIWMLdKonCBbLmDrBsK5hMLYLI6> # 0002.stm_mkt {0002.stm_mkt} {id16807} </a>
+ 	- <a href=#8rQJCfGrhEYtk7rhmPtdQMFHFG2mFayk> ## about RTOS {0001.RTOS} {id5953} </a>
+ 		- <a href=#pFbWeJy8f3YtEBvgUnLphJXdiLMCItr9> ### {vfdb3177777.cel} {id10850} </a>
+ 			- <a href=#bfcf6ftPLoQAsI2zKP7gzm43nM91cdqm> #### {grot.d} {id12874} </a>
+ 				- <a href=#P1zeGNTzN1osN5V66hKdKfaAKyhKN0zZ> ##### {f.txt} {f.txt} {id29176} </a>
+ 	- <a href=#R0uDmw8a4HzeYPX9QNRFytWxqd2O3F3l> ## about stm32 {0002.stm32} {id19465} </a>
+ 		- <a href=#rZrr7xYgdlXA4p29sk04bVrrXs9frfdZ> ### that deq3134fer3.cel {deq3134fer3.cel} {id10833} </a>
+ 			- <a href=#wXW8r5evQIlAIfbUTuQmZXDeefHBPx50> #### {grot.d} {id23858} </a>
+ 				- <a href=#1ly5P7D8xXjOhXN1PtNBu7bZ4i1SaCmG> ##### {f.txt} {f.txt} {id16342} </a>
+ 		- <a href=#DXo3VHFWDOMUdaJHoGlKBFucqe6eBOUA> ### list if d2md {d2md} {id12044} </a>
+ 			- <a href=#SxcN6SXI6dYk98C841YxACqLu8gLtJ0d> #### list of edu1.lst {edu1.lst} {id20925} </a>
 <!-- ETOC  -->
 
-<a id="LxwztxASTrgS2oeix1aUkCAZwDNLRivW"></a>
-# <!-- { --> # 0001.bash {0001.bash} {id16602} <!-- } --> <- dr:: [0001.bash](../arb.d/0001.bash) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0001.bash --> 
+<a id="KsPf8H2u7TbQAGNU1UKBezDFXHArGhdo"></a>
+# <!-- { --> # 0001.bash {0001.bash} {id28426} <!-- } --> <- dr:: [0001.bash](../arb.d/0001.bash) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0001.bash --> 
 
-<a id="xdoqCPcAvtqElAlUBz3GMVaCEgtzX28y"></a>
-## <!-- { --> ## cat util {0001.cat} {id21060} <!-- } --> <- dr:: [0001.cat](../arb.d/0001.bash/0001.cat) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0001.bash/0001.cat --> 
+<a id="3S3AXtDT8jHdnFGHALFLruxr2p4wDZTW"></a>
+## <!-- { --> ## cat util {0001.cat} {id164} <!-- } --> <- dr:: [0001.cat](../arb.d/0001.bash/0001.cat) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0001.bash/0001.cat --> 
 
-<a id="sZGbQNKeZPthJArSu1PYgbiyt2StLzzK"></a>
-<a id="eUDOfhBdPzlHLu7Y4zX9s7vrotpeY6PW"></a>
-### <!-- { --> ### that deq3134fer3.cel {deq3134fer3.cel} {id30315} <!-- } --> <- dr:: [deq3134fer3.cel](../../../.db/nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel --> 
+<a id="usw5xqyFQdsin8MsOQbVLaVvzA87HoaW"></a>
+<a id="rZrr7xYgdlXA4p29sk04bVrrXs9frfdZ"></a>
+### <!-- { --> ### that deq3134fer3.cel {deq3134fer3.cel} {id10833} <!-- } --> <- dr:: [deq3134fer3.cel](../../../.db/nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel --> 
 
-<a id="mcSbmbYHlneyFvGlwRelljZ4yAgjiSlQ"></a>
-<a id="zLPs3lyMIvOLKar9jNp9wySdM2NVf3by"></a>
-#### <!-- { --> #### {grot.d} {id8537} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d --> 
+<a id="5SRe7Tyk2tyejjMgCgmiUQ1x9ZHILbfh"></a>
+<a id="wXW8r5evQIlAIfbUTuQmZXDeefHBPx50"></a>
+#### <!-- { --> #### {grot.d} {id23858} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d --> 
 
-<a id="h0I2Ct3lwmhiQSq4BWTqshAYJNbSBHK1"></a>
-#####  <!-- { --> ##### {f.txt} {id15412} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
-
-```txt
-cnt of f.txt
-```
-
-<a id="5IKjMnaaJHqUvsVKq2XcpcIv2O1Thq1Y"></a>
-## <!-- { --> ## regexp man {0002.regexp_man} {id15119} <!-- } --> <- dr:: [0002.regexp_man](../arb.d/0001.bash/0002.regexp_man) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0001.bash/0002.regexp_man --> 
-
-<a id="glDlO6amFJea0WtwQcrs0WBFLRfadAAe"></a>
-<a id="ctEE4JrdKBc2bTDRvZAMo66d5Q71Szma"></a>
-### <!-- { --> ### {vfdb3177777.cel} {id1356} <!-- } --> <- dr:: [vfdb3177777.cel](../../../.db/nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel --> 
-
-<a id="Oo1tP8YuyQWC024lxbKRe1DLuDagw0y9"></a>
-<a id="CrCXQVkUjjVxQeC66htoAvhQ95HVUF4A"></a>
-#### <!-- { --> #### {grot.d} {id27226} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d --> 
-
-<a id="xLUxzHkK1SYtORLoo0iSFXlBNbMbTyFE"></a>
-#####  <!-- { --> ##### {f.txt} {id28809} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
+<a id="AVImSNiXk3FLQbFfYDbigGhDzgKf6yfM"></a>
+#####  <!-- { --> ##### {f.txt} {id9093} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt
 ```
 
-<a id="Kq91469BHtWFxLfxpCXew1unnitKj6dQ"></a>
-# <!-- { --> # 0002.stm_mkt {0002.stm_mkt} {id19056} <!-- } --> <- dr:: [0002.stm_mkt](../arb.d/0002.stm_mkt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt --> 
+<a id="3GOaYw08MhCKv9BcKnJW3pZ9Pxt3iZjG"></a>
+## <!-- { --> ## regexp man {0002.regexp_man} {id7515} <!-- } --> <- dr:: [0002.regexp_man](../arb.d/0001.bash/0002.regexp_man) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0001.bash/0002.regexp_man --> 
 
-<a id="UP5giTB3opajgTBa3StOcrPSSUOeo3y3"></a>
-## <!-- { --> ## about RTOS {0001.RTOS} {id19475} <!-- } --> <- dr:: [0001.RTOS](../arb.d/0002.stm_mkt/0001.RTOS) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt/0001.RTOS --> 
+<a id="7wBgrNLMRxo9FwjndlJazW6Ebw0B1Gbi"></a>
+<a id="pFbWeJy8f3YtEBvgUnLphJXdiLMCItr9"></a>
+### <!-- { --> ### {vfdb3177777.cel} {id10850} <!-- } --> <- dr:: [vfdb3177777.cel](../../../.db/nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel --> 
 
-<a id="glDlO6amFJea0WtwQcrs0WBFLRfadAAe"></a>
-<a id="ctEE4JrdKBc2bTDRvZAMo66d5Q71Szma"></a>
-### <!-- { --> ### {vfdb3177777.cel} {id1356} <!-- } --> <- dr:: [vfdb3177777.cel](../../../.db/nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel --> 
+<a id="ygaWfFHtlKCPPtMjPFNhIW6TkW2182oF"></a>
+<a id="bfcf6ftPLoQAsI2zKP7gzm43nM91cdqm"></a>
+#### <!-- { --> #### {grot.d} {id12874} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d --> 
 
-<a id="Oo1tP8YuyQWC024lxbKRe1DLuDagw0y9"></a>
-<a id="CrCXQVkUjjVxQeC66htoAvhQ95HVUF4A"></a>
-#### <!-- { --> #### {grot.d} {id27226} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d --> 
-
-<a id="NQbcXaH8jNqMJM5G1J67OWt2z4X8JwaY"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id1632} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
+<a id="TB8hOx0qppJZOQmQIvuCpLKDbRcfQIX5"></a>
+#####  <!-- { --> ##### {f.txt} {id2884} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt
 ```
 
-<a id="L2IXhW112LWHkAqjdtkkdxCAjgbodkas"></a>
-## <!-- { --> ## about stm32 {0002.stm32} {id31292} <!-- } --> <- dr:: [0002.stm32](../arb.d/0002.stm_mkt/0002.stm32) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt/0002.stm32 --> 
+<a id="cypy7WIWMLdKonCBbLmDrBsK5hMLYLI6"></a>
+# <!-- { --> # 0002.stm_mkt {0002.stm_mkt} {id16807} <!-- } --> <- dr:: [0002.stm_mkt](../arb.d/0002.stm_mkt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt --> 
 
-<a id="sZGbQNKeZPthJArSu1PYgbiyt2StLzzK"></a>
-<a id="eUDOfhBdPzlHLu7Y4zX9s7vrotpeY6PW"></a>
-### <!-- { --> ### that deq3134fer3.cel {deq3134fer3.cel} {id30315} <!-- } --> <- dr:: [deq3134fer3.cel](../../../.db/nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel --> 
+<a id="8rQJCfGrhEYtk7rhmPtdQMFHFG2mFayk"></a>
+## <!-- { --> ## about RTOS {0001.RTOS} {id5953} <!-- } --> <- dr:: [0001.RTOS](../arb.d/0002.stm_mkt/0001.RTOS) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt/0001.RTOS --> 
 
-<a id="mcSbmbYHlneyFvGlwRelljZ4yAgjiSlQ"></a>
-<a id="zLPs3lyMIvOLKar9jNp9wySdM2NVf3by"></a>
-#### <!-- { --> #### {grot.d} {id8537} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d --> 
+<a id="7wBgrNLMRxo9FwjndlJazW6Ebw0B1Gbi"></a>
+<a id="pFbWeJy8f3YtEBvgUnLphJXdiLMCItr9"></a>
+### <!-- { --> ### {vfdb3177777.cel} {id10850} <!-- } --> <- dr:: [vfdb3177777.cel](../../../.db/nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel --> 
 
-<a id="w7XFPpx4qXUlSScoS8a8Kt56AFzdbYbD"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id17255} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
+<a id="ygaWfFHtlKCPPtMjPFNhIW6TkW2182oF"></a>
+<a id="bfcf6ftPLoQAsI2zKP7gzm43nM91cdqm"></a>
+#### <!-- { --> #### {grot.d} {id12874} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d --> 
+
+<a id="P1zeGNTzN1osN5V66hKdKfaAKyhKN0zZ"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id29176} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt
 ```
 
-<a id="X3zZIsEGOyC6SQOnNCSHSOO4lTYzYdGe"></a>
+<a id="R0uDmw8a4HzeYPX9QNRFytWxqd2O3F3l"></a>
+## <!-- { --> ## about stm32 {0002.stm32} {id19465} <!-- } --> <- dr:: [0002.stm32](../arb.d/0002.stm_mkt/0002.stm32) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt/0002.stm32 --> 
+
+<a id="usw5xqyFQdsin8MsOQbVLaVvzA87HoaW"></a>
+<a id="rZrr7xYgdlXA4p29sk04bVrrXs9frfdZ"></a>
+### <!-- { --> ### that deq3134fer3.cel {deq3134fer3.cel} {id10833} <!-- } --> <- dr:: [deq3134fer3.cel](../../../.db/nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel --> 
+
+<a id="5SRe7Tyk2tyejjMgCgmiUQ1x9ZHILbfh"></a>
+<a id="wXW8r5evQIlAIfbUTuQmZXDeefHBPx50"></a>
+#### <!-- { --> #### {grot.d} {id23858} <!-- } --> <- dr:: [grot.d](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d --> 
+
+<a id="1ly5P7D8xXjOhXN1PtNBu7bZ4i1SaCmG"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id16342} <!-- } --> <- fl:: [f.txt](../../../.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.db/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
+
+```txt
+cnt of f.txt
+```
+
+<a id="DXo3VHFWDOMUdaJHoGlKBFucqe6eBOUA"></a>
 ### <!-- { --> ### list if d2md {d2md} {id12044} <!-- } --> <- dr:: [d2md](../../../../../../../../../../../../.cdn.ax/d2md) <!-- file://${HOME}/fns_bsh/.d/.cdn.ax/d2md --> 
 
-<a id="ZMQoH5T3O5IyDnV06nQKa0wYVkJHd0m4"></a>
-####  <!-- { --> #### list of edu1.lst {edu1.lst} {id9558} <!-- } --> <- fl:: [edu1.lst](../../../../../../../../../../../../.cdn.ax/d2md/edu1.lst) <!-- file://${HOME}/fns_bsh/.d/.cdn.ax/d2md/edu1.lst -->
+<a id="SxcN6SXI6dYk98C841YxACqLu8gLtJ0d"></a>
+####  <!-- { --> #### list of edu1.lst {edu1.lst} {id20925} <!-- } --> <- fl:: [edu1.lst](../../../../../../../../../../../../.cdn.ax/d2md/edu1.lst) <!-- file://${HOME}/fns_bsh/.d/.cdn.ax/d2md/edu1.lst -->
 
 ```lst
 ${HOME}/rpo/edu_lnx/.d/.osdn/bash
