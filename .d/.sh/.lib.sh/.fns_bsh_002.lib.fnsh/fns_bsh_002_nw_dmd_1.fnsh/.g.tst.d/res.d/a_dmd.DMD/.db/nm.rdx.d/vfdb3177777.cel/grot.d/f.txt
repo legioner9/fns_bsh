@@ -1,0 +1,2 @@
+cnt of f.txt
+#@ {f.txt}

@@ -10,4 +10,24 @@ read -p "bcp_db.sh 002_body dev"
 
 # date +%y%m%d%H%M%S
 
+if ! [[ -d "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db ]]; then
+	mkdir -p "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db
+fi
+
+local data_bcp=$(date +%y%m%d%H%M%S)
+
+fns_bsh_004_rm_dof_ifq-err1 "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_004_rm_dof_ifq-err1 "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db', return 1${NRM}" >&2
+	return 1
+}
+
+mkdir "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db
+
+cp -R "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '...', return 1${NRM}" >&2
+	return 1
+}
+
 #-- {{003_body}}

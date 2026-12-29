@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_7502_5188(){
+fn_6087_14420(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_7502_5188(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_7502_5188="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh"
-    local dr_pth_fn_7502_5188=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
-    local fl_nm_fn_7502_5188=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
-    local rnd=7502_5188
+    local fl_pth_fn_6087_14420="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh"
+    local dr_pth_fn_6087_14420=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
+    local fl_nm_fn_6087_14420=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
+    local rnd=6087_14420
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -398,6 +398,26 @@ read -p "bcp_db.sh 002_body dev"
 
 # date +%y%m%d%H%M%S
 
+if ! [[ -d "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db ]]; then
+	mkdir -p "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db
+fi
+
+local data_bcp=$(date +%y%m%d%H%M%S)
+
+fns_bsh_004_rm_dof_ifq-err1 "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'fns_bsh_004_rm_dof_ifq-err1 "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db', return 1${NRM}" >&2
+	return 1
+}
+
+mkdir "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db
+
+cp -R "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.dta/.bcp_db/"$data_bcp".bcp_db || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '...', return 1${NRM}" >&2
+	return 1
+}
+
 #-- {{003_body}}
 	
 	#-- ~001_exit~
@@ -412,8 +432,8 @@ read -p "bcp_db.sh 002_body dev"
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_7502_5188 $@
+fn_6087_14420 $@
 
 # {{002_after}}
 
-#? fn_7502_5188 $@
+#? fn_6087_14420 $@
