@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_3182_31109(){
+fn_4597_17198(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_3182_31109(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_3182_31109="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh"
-    local dr_pth_fn_3182_31109=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
-    local fl_nm_fn_3182_31109=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
-    local rnd=3182_31109
+    local fl_pth_fn_4597_17198="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh"
+    local dr_pth_fn_4597_17198=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
+    local fl_nm_fn_4597_17198=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
+    local rnd=4597_17198
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -392,6 +392,12 @@ l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 #! 002_body dev
 read -p "rst2init_state.sh 002_body dev"
 
+l_00_echo_err "?!RESET to init state DB - YOU LOST ALL DIFF"
+! l_01_is_yes "?!RESET to init state DB - YOU LOST ALL DIFF" || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANS_NO_reset_to init : '...', return 1${NRM}" >&2
+	return 1
+}
 
 fns_bsh_002_nw_dmd_1 _trt1
 
@@ -409,8 +415,8 @@ fns_bsh_002_nw_dmd_1 _trt1
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_3182_31109 $@
+fn_4597_17198 $@
 
 # {{002_after}}
 
-#? fn_3182_31109 $@
+#? fn_4597_17198 $@

@@ -4,6 +4,12 @@ l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 #! 002_body dev
 read -p "rst2init_state.sh 002_body dev"
 
+l_00_echo_err "?!RESET to init state DB - YOU LOST ALL DIFF"
+! l_01_is_yes "?!RESET to init state DB - YOU LOST ALL DIFF" || {
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANS_NO_reset_to init : '...', return 1${NRM}" >&2
+	return 1
+}
 
 fns_bsh_002_nw_dmd_1 _trt1
 
