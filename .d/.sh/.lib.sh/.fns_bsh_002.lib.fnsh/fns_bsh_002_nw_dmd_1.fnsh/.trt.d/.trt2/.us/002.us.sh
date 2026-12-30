@@ -44,13 +44,18 @@ fns_bsh_006_warn_v ${rnd} main_fn_nm
 mkdir $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD
 
 #! 1dev
-read -p "1dev DO? $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd"
+# read -p "1dev DO gig new a_dmd? $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd"
 
-$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
+if ! l_01_is_yes "gig new a_dmd? :: $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd"; then
+	$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
+fi
 
-#! ch_pth in tst dev
-read -p "ch_pth in tst dev see init .MD"
+#! rm_db_cp in tst dev
+# read -p ". rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d"
 
+if ! l_01_is_yes "replace .db? :: . $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d"; then
+	. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d
+fi
 # prnt1_dr_pth_fn=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d
 # fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh
 # $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/main.sh
@@ -62,11 +67,13 @@ read -p "ch_pth in tst dev see init .MD"
 # }
 
 # /home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh
-. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh || {
-	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/main.sh', return 1${NRM}" >&2
-	return 1
-}
+if ! l_01_is_yes "regig .MD? :: . $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh"; then
+	. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh || {
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+		echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/main.sh', return 1${NRM}" >&2
+		return 1
+	}
+fi
 
 #.. tst rm that $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.vw/1.vw/arb.d/0002.stm_mkt/0002.stm32/deq3134fer3.cel
 

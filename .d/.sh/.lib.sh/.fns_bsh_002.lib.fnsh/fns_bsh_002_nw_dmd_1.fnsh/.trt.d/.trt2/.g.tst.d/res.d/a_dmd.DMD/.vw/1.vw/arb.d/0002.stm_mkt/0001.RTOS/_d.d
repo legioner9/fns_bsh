@@ -1,1 +1,1 @@
-about RTOS {0001.RTOS} {id18766}
+about RTOS

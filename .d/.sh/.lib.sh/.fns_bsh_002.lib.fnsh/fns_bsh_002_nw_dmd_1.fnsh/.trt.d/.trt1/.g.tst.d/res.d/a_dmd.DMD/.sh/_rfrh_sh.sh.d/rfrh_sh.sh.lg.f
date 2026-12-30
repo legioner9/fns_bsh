@@ -1,4 +1,4 @@
-# Ср 30 дек 2026 11:09:06 +07
+# Чт 31 дек 2026 00:38:17 +07
 fns_bsh_001_als_gig_fl_sh_2 ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh rfrh_sh.sh
-# Ср 30 дек 2026 11:09:06 +07
-in fns_bsh_001_als_gig_fl_sh_2 :: . ~/fns_bsh/.d/.p.ax/.p006.d/g.pr ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh rfrh_sh.sh ~/fns_bsh/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/001.dom.tml.d
+# Чт 31 дек 2026 00:38:17 +07
+in fns_bsh_001_als_gig_fl_sh_2 :: . ~/fns_bsh/.d/.p.ax/.p006.d/g.pr ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh rfrh_sh.sh ~/fns_bsh/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/001.hk.dom.tml.d

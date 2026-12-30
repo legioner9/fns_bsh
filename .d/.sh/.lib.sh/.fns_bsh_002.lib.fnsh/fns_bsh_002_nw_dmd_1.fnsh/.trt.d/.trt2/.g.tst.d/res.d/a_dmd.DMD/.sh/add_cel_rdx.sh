@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_2149_17725(){
+fn_11048_3566(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_2149_17725(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_2149_17725="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
-    local dr_pth_fn_2149_17725=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local fl_nm_fn_2149_17725=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
-    local rnd=2149_17725
+    local fl_pth_fn_11048_3566="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh"
+    local dr_pth_fn_11048_3566=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local fl_nm_fn_11048_3566=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh)
+    local rnd=11048_3566
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -38,7 +38,7 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 	#-- {{003_genv}}
 		
 	#--~001_help~
-# from:: ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/001.dom.tml.d/001_help.tml
+# from:: ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.dom.tml.d/002.dom.tml.d/001_help.tm
 # exa:: ~/fns_bsh/.d/.p.ax/.p015.d/g.pr
 	[[ "$1" == "-h" ]] && {
 		echo -e "
@@ -75,11 +75,7 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
 	}
-#-- ~002_key~
-# from:: ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/001.dom.tml.d/002_key.tml
-# that 003_key
-
-#-- {{003_key}}
+#-- {{002_key}}
 
 	# [[ "$1" == "-h" ]] && {
 	#	echo -e "
@@ -140,11 +136,7 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 		
 	}
 
-	#-- ~002_key~
-# from:: ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/001.dom.tml.d/002_key.tml
-# that 003_key
-
-#-- {{003_key}}
+	#-- {{002_key}}
 	
 	#-- ~001_val_ind~
 	# from:: ~/fns_bsh/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_val_ind.tml
@@ -389,6 +381,9 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 # from:: ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.dom.tml.d/002.dom.tml.d/002_body.tml
 l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 
+#.. arg1=l_01_prs_f -d prnt1_dr_pth_fn arg2=l_01_prs_f -n prnt1_dr_pth_fn
+#.. "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db
+
 #! 002_body dev
 read -p "add_cel_rdx.sh 002_body dev"
 
@@ -406,8 +401,8 @@ mkdir $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
 	return 1
 }
 
-l_00_echo_code "cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel"
-cp -r $(eval "echo \$dr_pth_fn_${rnd}")/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
+l_00_echo_code "cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/.dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel"
+cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/nm.rdx.d/$rand.cel || {
 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : 'cp -r $(eval "echo \$dr_pth_fn_${rnd}")/.sh/_dta/add_rdx.sh.d/init.cel/. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel', return 1${NRM}" >&2
 	return 1
@@ -437,8 +432,8 @@ fi
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_2149_17725 $@
+fn_11048_3566 $@
 
 # {{002_after}}
 
-#? fn_2149_17725 $@
+#? fn_11048_3566 $@

@@ -3,9 +3,9 @@
 	[[ "$1" == "-h" ]] && {
 		echo -e "
         this -h for <${FUNCNAME[0]}> '$@' ::
-        doing :: (?) IEN= REN=
+        doing :: {IEN::fs for .db}
 			
-			\$1 - ?*{IEN}
+			\$1 - {IEN}
 			\$2 - ?&{IEN}
 			\$3 - 
 
@@ -14,10 +14,11 @@
 				- INI::?IEN - fl with pth, REN - dr after cp
 				- ACT::?{IEN} -> {REN}
 				- ARG::?\$1 = {IEN} \$2 = {REN}
-				- FLW::?
-					 -? (-){REN}
-					 -? DFN::\"IEN:ln\" == \"IEN:pth\"[:\"IEN:add\"[^\"IEN:str\"]]
-					 -? cp {\"IEN:pth\"} {REN}/\"IEN:add\"
+				- FLW::
+					 - [?chk] {IEN}
+					 - [?do] bcp_db.sh .db
+					 - [?do] rm .db ; mkdir .db
+					 - cp -R {IEN}/. .db
 				- NTE::
 					-? (. start.sh {arg.MD}) gig {arg.MD} from {*.lst}
 
