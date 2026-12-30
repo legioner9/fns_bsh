@@ -5,6 +5,7 @@ l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 # $(eval "echo \$prnt1_dr_pth_fn_${rnd}")
 
 #.. arg1=l_01_prs_f -d prnt1_dr_pth_fn arg2=l_01_prs_f -n prnt1_dr_pth_fn
+#.. "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db
 
 #! 002_body dev
 read -p "rfrh_sh 002_body dev"
