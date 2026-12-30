@@ -73,6 +73,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		fns_bsh_002_nw_dmd_1_gig_rfrh_sh
 
+		fns_bsh_002_nw_dmd_1_gig_rm_db_cp
+
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
 	}
