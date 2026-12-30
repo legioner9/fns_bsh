@@ -65,7 +65,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		# 	return 1
 		# }
 
-		fns_bsh_001_als_gig_fl_sh_2 $(eval "echo \$dmd_d_${rnd}") main.sh
+		fns_bsh_001_als_gig_fl_sh_2_hk $(eval "echo \$dmd_d_${rnd}") main.sh
 
 		#.. fns_bsh_002_nw_dmd_1.fnsh/.dom.tml.d/001.dom.tml.d
 		# .. fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
