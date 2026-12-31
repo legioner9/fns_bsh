@@ -10,7 +10,11 @@ l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 #! 002_body dev
 read -p "rm_db_cp 002_body dev"
 
-
+# - FLW::
+# 	 - [?chk] {IEN}
+# 	 - [?do] bcp_db.sh .db
+# 	 - [?do] rm .db ; mkdir .db
+# 	 - cp -R {IEN}/. .db
 
 # fns_bsh_002_nw_dmd_1 \
 # 	$(l_01_prs_f -d $(eval "echo \$prnt1_dr_pth_fn_${rnd}")) \
