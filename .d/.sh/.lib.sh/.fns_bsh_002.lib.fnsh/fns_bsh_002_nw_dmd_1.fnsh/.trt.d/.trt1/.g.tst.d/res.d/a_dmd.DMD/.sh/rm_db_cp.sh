@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_19362_30726(){
+fn_12981_18335(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_19362_30726(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_19362_30726="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh"
-    local dr_pth_fn_19362_30726=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
-    local fl_nm_fn_19362_30726=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
-    local rnd=19362_30726
+    local fl_pth_fn_12981_18335="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh"
+    local dr_pth_fn_12981_18335=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
+    local fl_nm_fn_12981_18335=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt1/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
+    local rnd=12981_18335
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -55,8 +55,9 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 				- ACT::?{IEN} -> {REN}
 				- ARG::?\$1 = {IEN} \$2 = {REN}
 				- FLW::
-					 - ?do bcp_db.sh .db
-					 - ?do rm .db ; mkdir .db
+					 - [?chk] {IEN}
+					 - [?do] bcp_db.sh .db
+					 - [?do] rm .db ; mkdir .db
 					 - cp -R {IEN}/. .db
 				- NTE::
 					-? (. start.sh {arg.MD}) gig {arg.MD} from {*.lst}
@@ -341,11 +342,20 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 
 # fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
 
+# fns_bsh_004_is_ex_a_dr_o_fl :: \$1 exist and (dir|fl)
+# fns_bsh_004_is_ex_a_dr :: \$1 exist and dir
+# fns_bsh_004_is_ex_a_fl :: \$1 exist and fl
+# fns_bsh_004_if_ex_tn_dr :: if \$1 exist then dir
+# fns_bsh_004_if_ex_tn_fl :: if \$1 exist then fl
+
+# fns_bsh_004_rm_dof_ifq-err1 :: {IEN}=(fl|dr) , REN=(pr:: [yes] - (rm {IEN}) -o [no] - (err1) ){IEN}
+
 # ~002_use_l~
 # from:: ~/fns_bsh/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/002_use_l.tml
 
 # fns_bsh_004_f2fs :: \$1 :: IEN=fl_with_ent_to_path(pth_src:rel_pth_out_root) , {REN}={IEN}.d
 # fns_bsh_004_rm_dof_ifq-err1 :: {IEN}=(fl|dr) , REN=(rm with ques){IEN}
+# fns_bsh_004_f-f2e (STDIN|fl) | (. .fns_bsh_004.lib.sg.sh/_dta/inner_f-f2e.sh.d/[NUM].sh)(line) exa without comm:: fns_bsh_004_f-f2e 1
 
 # fns_bsh_002_d2md_1 :: IEN=$1(dr with struct) REN=$2(.md with anc)
 # fns_bsh_002_toc2md_1 ::add toc to .md \$1 :: IEN=fl_md - instead (utl_d=_fns_bsh_002_toc2md_1.utl.d)
@@ -390,7 +400,45 @@ l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 #! 002_body dev
 read -p "rm_db_cp 002_body dev"
 
+# - FLW::
+# 	 - [is_yes :: chk] {IEN}
+# 	 - [is_yes :: do] bcp_db.sh .db
+# 	 - [is_yes :: do] rm .db ; mkdir .db
+# 	 - cp -R {IEN}/. .db
 
+[[ -d "$(eval "echo \$arg_1_fn_${rnd}")" ]] || {
+	# snp "out_err"
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh , line=${LINENO} :: ARG_2_NOT_DR is src.db, return 1${NRM}" >&2
+	return 1
+}
+
+if l_01_is_yes "?DO :: cp into $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/ from '$(eval "echo \$arg_1_fn_${rnd}")'"; then
+	l_00_echo_err "NO"
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSW_NO '?DO :: cp into $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.db/ from '$(eval "echo \$arg_1_fn_${rnd}")'', return 1${NRM}" >&2
+	return 1
+fi
+
+if l_01_is_yes "?DO :: . $(eval "echo \$dr_pth_fn_${rnd}")/bcp_db.sh"; then
+	l_00_echo_err "NO"
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSW_NO '?DO :: . $(eval "echo \$dr_pth_fn_${rnd}")/bcp_db.sh', return 1${NRM}" >&2
+	return 1
+
+else
+	. $(eval "echo \$dr_pth_fn_${rnd}")/bcp_db.sh
+fi
+
+if l_01_is_yes "?DO :: cp -R $(eval "echo \$arg_1_fn_${rnd}")/.  "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db"; then
+	l_00_echo_err "NO"
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSW_NO '?DO :: cp -R $(eval "echo \$arg_1_fn_${rnd}")/.  "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db', return 1${NRM}" >&2
+	return 1
+
+else
+	cp -R $(eval "echo \$arg_1_fn_${rnd}")/. "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db
+fi
 
 # fns_bsh_002_nw_dmd_1 \
 # 	$(l_01_prs_f -d $(eval "echo \$prnt1_dr_pth_fn_${rnd}")) \
@@ -415,8 +463,8 @@ read -p "rm_db_cp 002_body dev"
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_19362_30726 $@
+fn_12981_18335 $@
 
 # {{002_after}}
 
-#? fn_19362_30726 $@
+#? fn_12981_18335 $@

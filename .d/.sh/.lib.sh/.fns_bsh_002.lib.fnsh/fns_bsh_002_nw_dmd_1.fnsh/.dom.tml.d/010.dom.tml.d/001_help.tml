@@ -15,9 +15,9 @@
 				- ACT::?{IEN} -> {REN}
 				- ARG::?\$1 = {IEN} \$2 = {REN}
 				- FLW::
-					 - [?chk] {IEN}
-					 - [?do] bcp_db.sh .db
-					 - [?do] rm .db ; mkdir .db
+					 - [is_y chk] {IEN}
+					 - [is_y do] bcp_db.sh .db
+					 - [is_y do] rm .db ; mkdir .db
 					 - cp -R {IEN}/. .db
 				- NTE::
 					-? (. start.sh {arg.MD}) gig {arg.MD} from {*.lst}
