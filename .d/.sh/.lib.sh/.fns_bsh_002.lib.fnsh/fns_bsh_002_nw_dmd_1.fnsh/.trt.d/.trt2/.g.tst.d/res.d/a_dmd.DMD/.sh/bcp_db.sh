@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_11213_1335(){
+fn_10451_25932(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_11213_1335(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_11213_1335="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh"
-    local dr_pth_fn_11213_1335=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
-    local fl_nm_fn_11213_1335=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
-    local rnd=11213_1335
+    local fl_pth_fn_10451_25932="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh"
+    local dr_pth_fn_10451_25932=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
+    local fl_nm_fn_10451_25932=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/bcp_db.sh)
+    local rnd=10451_25932
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -435,8 +435,8 @@ cp -R "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db "$(eval "echo \$prnt1_dr_pth
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_11213_1335 $@
+fn_10451_25932 $@
 
 # {{002_after}}
 
-#? fn_11213_1335 $@
+#? fn_10451_25932 $@

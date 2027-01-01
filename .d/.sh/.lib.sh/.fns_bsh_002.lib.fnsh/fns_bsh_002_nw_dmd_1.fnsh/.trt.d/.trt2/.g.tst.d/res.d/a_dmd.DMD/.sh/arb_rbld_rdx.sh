@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_8270_14999(){
+fn_29221_18378(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_8270_14999(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_8270_14999="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh"
-    local dr_pth_fn_8270_14999=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh)
-    local fl_nm_fn_8270_14999=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh)
-    local rnd=8270_14999
+    local fl_pth_fn_29221_18378="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh"
+    local dr_pth_fn_29221_18378=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh)
+    local fl_nm_fn_29221_18378=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/arb_rbld_rdx.sh)
+    local rnd=29221_18378
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -417,8 +417,8 @@ fns_bsh_002_dmd_a2r_a_r_1 \
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_8270_14999 $@
+fn_29221_18378 $@
 
 # {{002_after}}
 
-#? fn_8270_14999 $@
+#? fn_29221_18378 $@
