@@ -40,6 +40,16 @@ else
 	. $(eval "echo \$dr_pth_fn_${rnd}")/bcp_db.sh
 fi
 
+if l_01_is_yes "?DO :: rm -r "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db"; then
+	l_00_echo_err "NO"
+	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  ANSW_NO '?DO :: rm -r "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db', return 1${NRM}" >&2
+	return 1
+
+else
+	rm -r "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db
+fi
+
 if l_01_is_yes "?DO :: cp -R $(eval "echo \$arg_1_fn_${rnd}")/.  "$(eval "echo \$prnt1_dr_pth_fn_${rnd}")"/.db"; then
 	l_00_echo_err "NO"
 	l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
