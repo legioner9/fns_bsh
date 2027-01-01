@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_13401_3719(){
+fn_4857_20410(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_13401_3719(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_13401_3719="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh"
-    local dr_pth_fn_13401_3719=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
-    local fl_nm_fn_13401_3719=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
-    local rnd=13401_3719
+    local fl_pth_fn_4857_20410="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh"
+    local dr_pth_fn_4857_20410=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
+    local fl_nm_fn_4857_20410=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
+    local rnd=4857_20410
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -391,7 +391,19 @@ l_00_echo_code "002_body :: <${FUNCNAME[0]}>"
 #! 002_body dev
 read -p "rm_db_cp 002_body dev"
 
+# - FLW::
+# 	 - [?chk] {IEN}
+# 	 - [?do] bcp_db.sh .db
+# 	 - [?do] rm .db ; mkdir .db
+# 	 - cp -R {IEN}/. .db
 
+if l_01_is_yes "check"; then
+	l_00_echo_err "NO"
+fi
+
+if ! l_01_is_yes "check"; then
+	l_00_echo_err "YES"
+fi
 
 # fns_bsh_002_nw_dmd_1 \
 # 	$(l_01_prs_f -d $(eval "echo \$prnt1_dr_pth_fn_${rnd}")) \
@@ -416,8 +428,8 @@ read -p "rm_db_cp 002_body dev"
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_13401_3719 $@
+fn_4857_20410 $@
 
 # {{002_after}}
 
-#? fn_13401_3719 $@
+#? fn_4857_20410 $@

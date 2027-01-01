@@ -54,4 +54,12 @@
 
 # fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
 
+# fns_bsh_004_is_ex_a_dr_o_fl :: \$1 exist and (dir|fl)
+# fns_bsh_004_is_ex_a_dr :: \$1 exist and dir
+# fns_bsh_004_is_ex_a_fl :: \$1 exist and fl
+# fns_bsh_004_if_ex_tn_dr :: if \$1 exist then dir
+# fns_bsh_004_if_ex_tn_fl :: if \$1 exist then fl
+
+# fns_bsh_004_rm_dof_ifq-err1 :: {IEN}=(fl|dr) , REN=(pr:: [yes] - (rm {IEN}) -o [no] - (err1) ){IEN}
+
 # {{002_use_l}}

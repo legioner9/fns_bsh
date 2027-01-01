@@ -215,6 +215,8 @@ fns_bsh_002_nw_dmd_1() {
 	# fns_bsh_004_if_ex_tn_dr :: if \$1 exist then dir
 	# fns_bsh_004_if_ex_tn_fl :: if \$1 exist then fl
 
+	# fns_bsh_004_rm_dof_ifq-err1 :: {IEN}=(fl|dr) , REN=(pr:: [yes] - (rm {IEN}) -o [no] - (err1) ){IEN}
+
 	#-- {{003_val_ind}}
 
 	#-- ~001_stn_env~

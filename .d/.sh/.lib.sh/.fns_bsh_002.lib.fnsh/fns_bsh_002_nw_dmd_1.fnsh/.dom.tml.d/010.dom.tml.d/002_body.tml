@@ -16,6 +16,10 @@ read -p "rm_db_cp 002_body dev"
 # 	 - [?do] rm .db ; mkdir .db
 # 	 - cp -R {IEN}/. .db
 
+if l_01_is_yes "check"; then
+	l_00_echo_err "NO"
+fi
+
 
 
 # fns_bsh_002_nw_dmd_1 \
