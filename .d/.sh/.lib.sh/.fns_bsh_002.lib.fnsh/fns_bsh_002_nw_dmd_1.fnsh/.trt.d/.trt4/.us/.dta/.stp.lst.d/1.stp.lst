@@ -1,0 +1,7 @@
+#comm
+
+$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd^gig new a_dmd?
+
+. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d^replace .db?
+
+. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh^regig .MD?
