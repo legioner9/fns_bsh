@@ -38,8 +38,13 @@ fns_bsh_006_gv ${rnd} main_fn_nm $(l_01_prs_f -n "$(eval "echo \$prnt2_dr_pth_fn
 fns_bsh_006_warn_v ${rnd} main_fn_nm
 # fns_bsh_006_vv2e ${rnd} main_fn_nm
 
+#! 1dev
+read -p "1dev cat $(eval "echo \$dr_pth_fn_${rnd}")/.us/.dta/.stp.lst.d/1.stp.lst | fns_bsh_004_f-f2e 7"
 
-#!! preflow ::: 
+l_00_echo_code "cat $(eval "echo \$dr_pth_fn_${rnd}")/.us/.dta/.stp.lst.d/1.stp.lst | fns_bsh_004_f-f2e 7"
+l_02_f2e $(eval "echo \$dr_pth_fn_${rnd}")/.us/.dta/.stp.lst.d/1.stp.lst | fns_bsh_004_f-f2e 7
+
+#!! preflow :::
 
 # l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
 
@@ -53,7 +58,7 @@ if ! l_01_is_yes "gig new a_dmd? :: $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval
 	$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
 fi
 
-#!! workflow ::: 
+#!! workflow :::
 
 #! rm_db_cp in tst dev
 # read -p ". rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d"
@@ -72,7 +77,7 @@ fi
 # 	return 1
 # }
 
-#!! postflow ::: 
+#!! postflow :::
 
 # /home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh
 if ! l_01_is_yes "regig .MD? :: . $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh"; then

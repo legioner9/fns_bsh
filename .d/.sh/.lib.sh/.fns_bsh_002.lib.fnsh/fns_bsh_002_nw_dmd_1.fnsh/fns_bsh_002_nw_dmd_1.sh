@@ -125,12 +125,20 @@ fns_bsh_002_nw_dmd_1() {
 	[[ "$1" == "_trt3" ]] && {
 
 		l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt3/g.sh"
-		source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt2/g.sh
+		source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt3/g.sh
 
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
 	}
 
+	[[ "$1" == "_trt4" ]] && {
+
+		l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt4/g.sh"
+		source $(eval "echo \$dr_pth_fn_${rnd}")/.trt.d/.trt4/g.sh
+
+		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
+		return 0
+	}
 	#-- {{003_key}}
 
 	# [[ "$1" == "-h" ]] && {
