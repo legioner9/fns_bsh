@@ -38,6 +38,9 @@ fns_bsh_006_gv ${rnd} main_fn_nm $(l_01_prs_f -n "$(eval "echo \$prnt2_dr_pth_fn
 fns_bsh_006_warn_v ${rnd} main_fn_nm
 # fns_bsh_006_vv2e ${rnd} main_fn_nm
 
+
+#!! preflow ::: 
+
 # l_00_echo_sys "$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d init.puml"
 
 #.. chk if dmd dr exist
@@ -50,12 +53,15 @@ if ! l_01_is_yes "gig new a_dmd? :: $(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval
 	$(fns_bsh_006_vv2e ${rnd} main_fn_nm) $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d a_dmd
 fi
 
+#!! workflow ::: 
+
 #! rm_db_cp in tst dev
 # read -p ". rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d"
 
 if ! l_01_is_yes "replace .db? :: . $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d"; then
 	. $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh $(eval "echo \$dr_pth_fn_${rnd}")/.dta/.db.d/001.db.d
 fi
+
 # prnt1_dr_pth_fn=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d
 # fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/main.sh
 # $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/main.sh
@@ -65,6 +71,8 @@ fi
 # 	echo -e "${ECHO_RET1}in file://$(eval "echo \$fl_pth_fn_${rnd}") , line=${LINENO}  EXEC_FAIL : '. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/main.sh', return 1${NRM}" >&2
 # 	return 1
 # }
+
+#!! postflow ::: 
 
 # /home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.g.tst.d/res.d/a_dmd.DMD/.sh/add_cel_rdx.sh
 if ! l_01_is_yes "regig .MD? :: . $(eval "echo \$dr_pth_fn_${rnd}")/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh"; then

@@ -59,7 +59,10 @@ fns_bsh_002_nw_dmd_1() {
 				- bld {[ths_trt]::view.MD} : (fns_bsh_002_dmd_r2a2m_1 {[ths_trt]::a_dmd.DMD})
 				- <${FUNCNAME[0]}> _rfrh_sh
 
-			key=
+			key=_trt2
+				- (if_yes)[bld a_dmd : (fns_bsh_002_nw_dmd_1 {[ths_trt]::a_dmd.DMD})]
+				- rm_db_cp.sh from {main_fn_dr}/.dta/.db.d/001.db.d
+				- (if_yes)[bld .MD : (fns_bsh_002_dmd_r2a2m_1 {[ths_trt]::a_dmd.DMD})]
 
 ##begin_hlp
 			- OVR::
