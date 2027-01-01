@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_8574_4666(){
+fn_16698_11153(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_8574_4666(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_8574_4666="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh"
-    local dr_pth_fn_8574_4666=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
-    local fl_nm_fn_8574_4666=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
-    local rnd=8574_4666
+    local fl_pth_fn_16698_11153="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh"
+    local dr_pth_fn_16698_11153=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
+    local fl_nm_fn_16698_11153=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt2/.g.tst.d/res.d/a_dmd.DMD/.sh/rst2init_state.sh)
+    local rnd=16698_11153
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -341,6 +341,14 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 
 # fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
 
+# fns_bsh_004_is_ex_a_dr_o_fl :: \$1 exist and (dir|fl)
+# fns_bsh_004_is_ex_a_dr :: \$1 exist and dir
+# fns_bsh_004_is_ex_a_fl :: \$1 exist and fl
+# fns_bsh_004_if_ex_tn_dr :: if \$1 exist then dir
+# fns_bsh_004_if_ex_tn_fl :: if \$1 exist then fl
+
+# fns_bsh_004_rm_dof_ifq-err1 :: {IEN}=(fl|dr) , REN=(pr:: [yes] - (rm {IEN}) -o [no] - (err1) ){IEN}
+
 # ~002_use_l~
 # from:: ~/fns_bsh/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/002_use_l.tml
 
@@ -410,8 +418,8 @@ fns_bsh_002_nw_dmd_1 _trt1
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_8574_4666 $@
+fn_16698_11153 $@
 
 # {{002_after}}
 
-#? fn_8574_4666 $@
+#? fn_16698_11153 $@
