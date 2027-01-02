@@ -18,8 +18,11 @@
 # fns_bsh_002_dmd_r2a_1 :: args:[${dmd.d} ${num_tag}]  rdx to arb
 # fns_bsh_002_dmd_r2a2m_1 :: args:[${dmd.d} ${num_tag}]  rdx to md
 # fns_bsh_002_nw_dmd_1 :: args:[${root.d} ${name.dmd without ext[.dmd]}]
-# fns_bsh_002_gig_dmd_1
+
+# fns_bsh_002_nw_dmd_1 :: args:[${dmd.d}]
+
+# fns_bsh_005_d2md_1s_toc2md_1 :: args:[${.d} ${.MD}]
 
 # fns_bsh_001_als_gig_fl_sh_2 :: args:[${root.d} $"nm_sh_fl.sh with ext(.sh|...)"]
-
+# fns_bsh_001_als_gig_fl_sh_2_hk :: fns_bsh_001_als_gig_fl_sh_2 without 001_help , 002_key
 # {{003_use_l}}
