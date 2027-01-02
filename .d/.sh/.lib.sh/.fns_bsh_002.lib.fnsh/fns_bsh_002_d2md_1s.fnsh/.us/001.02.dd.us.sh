@@ -45,17 +45,31 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 			# echo "$(basename "$1")" >"$1/_d.d"
 			echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
 		fi
-		if [[ -f "$1/_d.d" ]]; then
-			if [[ -s "$1/_d.d" ]]; then
-				echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
-			fi
-			if ! [[ -s "$1/_d.d" ]]; then
-				# if ! grep "{*}" "$1/_d.d"; then
-				echo "$(echo "$(cat "$1/_d.d") {$(basename "$1")}" | fns_bsh_004_f-f2e 2)" >"$1/_d.d"
-				# fi
-			fi
+		# if [[ -f "$1/_d.d" ]]; then
+		# 	if [[ -s "$1/_d.d" ]]; then
+		# 		echo "{$(basename "$1")}" | fns_bsh_004_f-f2e 2 >"$1/_d.d"
+		# 	fi
+		# 	if ! [[ -s "$1/_d.d" ]]; then
+		# 		# if ! grep "{*}" "$1/_d.d"; then
+		# 		echo "$(echo "$(cat "$1/_d.d") {$(basename "$1")}" | fns_bsh_004_f-f2e 2)" >"$1/_d.d"
+		# 		# fi
+		# 	fi
 
+		# fi
+
+		if [[ -f "$1/_d.d" && -s "$1/_d.d" ]]; then
+			# if ! grep "{*}" "$1/_d.d"; then
+			if ! grep "{id" "$1/_d.d" >/dev/null; then
+				# read -p "2 see $1/_d.d"
+				echo "$(echo "$(<"$1/_d.d") {$(basename "$1")}" | fns_bsh_004_f-f2e 2)" >"$1/_d.d"
+				# read -p "3 see $1/_d.d.tmp"
+				# cat "$1/_d.d.tmp" >"$1/_d.d"
+				# read -p "4 see $1/_d.d"
+				# rm "$1/_d.d.tmp"
+			# fi
+			fi
 		fi
+		
 		echo "$rch <!-- { --> $rch $(head -n 1 "$1/_d.d") <!-- } --> <- dr:: $res_str <!-- file://$1 --> "$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 	}
