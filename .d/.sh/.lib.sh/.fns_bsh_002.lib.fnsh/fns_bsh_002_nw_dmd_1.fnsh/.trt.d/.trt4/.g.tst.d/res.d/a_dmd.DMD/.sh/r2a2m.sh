@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_2938_16711(){
+fn_3729_17716(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_2938_16711(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_2938_16711="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh"
-    local dr_pth_fn_2938_16711=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh)
-    local fl_nm_fn_2938_16711=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh)
-    local rnd=2938_16711
+    local fl_pth_fn_3729_17716="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh"
+    local dr_pth_fn_3729_17716=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh)
+    local fl_nm_fn_3729_17716=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/r2a2m.sh)
+    local rnd=3729_17716
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -372,7 +372,12 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 # fns_bsh_002_nw_dmd_1 :: args:[${root.d} ${name.dmd without ext[.dmd]}]
 # fns_bsh_002_gig_dmd_1
 
+# fns_bsh_002_nw_dmd_1 :: args:[${dmd.d}]
+
+# fns_bsh_005_d2md_1s_toc2md_1 :: args:[${.d} ${.MD}]
+
 # fns_bsh_001_als_gig_fl_sh_2 :: args:[${root.d} $"nm_sh_fl.sh with ext(.sh|...)"]
+# fns_bsh_001_als_gig_fl_sh_2_hk :: fns_bsh_001_als_gig_fl_sh_2 without 001_help , 002_key
 
 # {{003_use_l}}
 
@@ -418,8 +423,8 @@ fns_bsh_002_dmd_r2a2m_1\
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_2938_16711 $@
+fn_3729_17716 $@
 
 # {{002_after}}
 
-#? fn_2938_16711 $@
+#? fn_3729_17716 $@

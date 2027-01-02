@@ -1,7 +1,7 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml
 
-fn_13344_5380(){
+fn_7828_13507(){
 	
 	#--~001_start~
 	# from:: ~/.d/.p.ax/.cmn/.cmn.tml.d/002.cmn.tml.d/001_start.tml
@@ -9,10 +9,10 @@ fn_13344_5380(){
 	#-- {{002_start}}
 			# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
-    local fl_pth_fn_13344_5380="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh"
-    local dr_pth_fn_13344_5380=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
-    local fl_nm_fn_13344_5380=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
-    local rnd=13344_5380
+    local fl_pth_fn_7828_13507="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh"
+    local dr_pth_fn_7828_13507=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
+    local fl_nm_fn_7828_13507=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_nw_dmd_1.fnsh/.trt.d/.trt4/.g.tst.d/res.d/a_dmd.DMD/.sh/rm_db_cp.sh)
+    local rnd=7828_13507
 
 	#-- ~001_genv~
 # [[ -d "$2" ]] || {
@@ -373,7 +373,12 @@ eval "fn_nm_${rnd}=\$(l_01_prs_f -n \$fl_nm_fn_${rnd})"
 # fns_bsh_002_nw_dmd_1 :: args:[${root.d} ${name.dmd without ext[.dmd]}]
 # fns_bsh_002_gig_dmd_1
 
+# fns_bsh_002_nw_dmd_1 :: args:[${dmd.d}]
+
+# fns_bsh_005_d2md_1s_toc2md_1 :: args:[${.d} ${.MD}]
+
 # fns_bsh_001_als_gig_fl_sh_2 :: args:[${root.d} $"nm_sh_fl.sh with ext(.sh|...)"]
+# fns_bsh_001_als_gig_fl_sh_2_hk :: fns_bsh_001_als_gig_fl_sh_2 without 001_help , 002_key
 
 # {{003_use_l}}
 
@@ -473,8 +478,8 @@ fi
 
 #-- ~001_after~
 # from:: ~/fns_bsh/.d/.p.ax/.p006.d/.p001/fl_nm.tml.d/001_after.tml
-fn_13344_5380 $@
+fn_7828_13507 $@
 
 # {{002_after}}
 
-#? fn_13344_5380 $@
+#? fn_7828_13507 $@

@@ -70,7 +70,7 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		#.. fns_bsh_002_nw_dmd_1.fnsh/.dom.tml.d/001.dom.tml.d
 		# .. fns_bsh_001_df2f :: $1 dr with ins fl [nm_fl.tml] -> in $2 rcv fl with {{[nm_fl]}}
 
-		fns_bsh_001_df2f $(eval "echo \$dr_pth_fn_${rnd}")/.dom.tml.d/001.dom.tml.d $(eval "echo \$dmd_d_${rnd}")/main.sh
+		fns_bsh_001_df2f $(eval "echo \$dr_pth_fn_${rnd}")/.dom.tml.d/001.dom.tml.d $(eval "echo \$dmd_d_${rnd}")/_main.sh
 
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
