@@ -1,7 +1,7 @@
 #!/bin/bash
 .src/exa_2/d.init/d.in/fl3.f
 .src/exa_2/d.out/fl2.f
-exa_2=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.src/exa_2
+exa_2=/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/.src/exa_2
 fl_md=$exa_2/d.init/1.md
 fl1=$exa_2/d.init/fl1.f
 fl3=$exa_2/d.init/d.in/fl3.f

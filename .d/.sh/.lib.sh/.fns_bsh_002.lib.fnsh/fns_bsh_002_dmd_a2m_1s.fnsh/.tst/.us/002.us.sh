@@ -41,7 +41,7 @@ $(fns_bsh_006_vv2e ${rnd} main_fn_nm) \
 
 # tree $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/$(eval "echo \$arg_1_fn_${rnd}")
 
-#/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.dta/cp_to_tst.d/v1
+#/home/st/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/.dta/cp_to_tst.d/v1
 # l_00_echo_code "cat $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.$(eval "echo \$arg_1_fn_${rnd}").d2md.md"
 
 # cat $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/.g.tst.d/res.d/res.$(eval "echo \$arg_1_fn_${rnd}").d2md.md

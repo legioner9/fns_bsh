@@ -46,7 +46,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_anc_pth() {
+	fns_bsh_002_dmd_a2m_1s_anc_pth() {
 		# realpath --relative-to=/путь/к/директории1 /путь/к/директории2
 		# $1=pth_fl "$(eval "echo \$arg_2_fn_${rnd}")"=pth_md $2=
 		# prto::$(eval "echo \$dr_pth_fn_${rnd}")/.src/exa_2/treat.sh

@@ -47,7 +47,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_body() {
+	fns_bsh_002_dmd_a2m_1s_body() {
 		echo '```'"$(l_01_prs_f -e "$1")"
 		head -n -1 "$1" >>"$(eval "echo \$res_md_${rnd}")"
 		echo '```'

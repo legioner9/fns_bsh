@@ -57,9 +57,9 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 	: >"$(eval "echo \$arg_2_fn_${rnd}")"
 
-	#.. fns_bsh_002_dmd_a2m_1_arr_ext
+	#.. fns_bsh_002_dmd_a2m_1s_arr_ext
 
-	fns_bsh_002_dmd_a2m_1_def_var() {
+	fns_bsh_002_dmd_a2m_1s_def_var() {
 
 		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
 

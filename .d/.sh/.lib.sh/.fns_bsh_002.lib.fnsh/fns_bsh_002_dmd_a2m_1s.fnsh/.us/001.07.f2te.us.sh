@@ -44,7 +44,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_f2te() {
+	fns_bsh_002_dmd_a2m_1s_f2te() {
 
 		if [[ -n $1 ]]; then
 			while IFS= read -r line; do

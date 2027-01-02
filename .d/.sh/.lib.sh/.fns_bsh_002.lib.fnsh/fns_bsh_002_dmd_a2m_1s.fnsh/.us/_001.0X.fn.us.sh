@@ -33,7 +33,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	#.. fns_bsh_002_dmd_a2m_1_arr_ext
+	#.. fns_bsh_002_dmd_a2m_1s_arr_ext
 	for item_pth in $(l_02_d2e $(eval "echo \$arg_1_fn_${rnd}")); do
 		:
 	done

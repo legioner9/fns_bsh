@@ -47,7 +47,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_nm_chpt_cel() {
+	fns_bsh_002_dmd_a2m_1s_nm_chpt_cel() {
 		# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
 		# $1 nm_cel

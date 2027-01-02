@@ -47,7 +47,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_rm_res_md_ifq_r1() {
+	fns_bsh_002_dmd_a2m_1s_rm_res_md_ifq_r1() {
 		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
 
 		fns_bsh_004_rm_dof_ifq-err1 "$(eval "echo \$res_md_${rnd}")"||{

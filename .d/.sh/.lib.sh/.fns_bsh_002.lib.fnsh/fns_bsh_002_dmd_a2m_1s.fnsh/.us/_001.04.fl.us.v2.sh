@@ -33,30 +33,30 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_fl() {
+	fns_bsh_002_dmd_a2m_1s_fl() {
 
-		# fns_bsh_002_dmd_a2m_1_def_type "$1"
-		# read -p "fns_bsh_002_dmd_a2m_1_def_type"
+		# fns_bsh_002_dmd_a2m_1s_def_type "$1"
+		# read -p "fns_bsh_002_dmd_a2m_1s_def_type"
 
 		# $1 fl $2 dip tst_var_fl
-		local rch=$(fns_bsh_002_dmd_a2m_1_rch "$2" "#")
+		local rch=$(fns_bsh_002_dmd_a2m_1s_rch "$2" "#")
 		[[ "$tst_var_fl" -eq 1 ]] && l_00_echo_warn "rch=$rch"
 
-		local anc_pth="$(fns_bsh_002_dmd_a2m_1_anc_pth "$1")"
+		local anc_pth="$(fns_bsh_002_dmd_a2m_1s_anc_pth "$1")"
 		local main_anc="[$(basename "$1")]("$anc_pth")"
 
 		[[ "$tst_var_fl" -eq 1 ]] && {
-			l_00_echo_warn "fns_bsh_002_dmd_a2m_1_def_type $1"
-			fns_bsh_002_dmd_a2m_1_def_type "$1"
-			read -p "fns_bsh_002_dmd_a2m_1_def_type 2"
+			l_00_echo_warn "fns_bsh_002_dmd_a2m_1s_def_type $1"
+			fns_bsh_002_dmd_a2m_1s_def_type "$1"
+			read -p "fns_bsh_002_dmd_a2m_1s_def_type 2"
 		}
 
-		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "pic" ]]; then
+		if [[ "$(fns_bsh_002_dmd_a2m_1s_def_type "$1")" == "pic" ]]; then
 
 			# local anc_pic="![$(basename "$1")]("$anc_pth")"
-			# ..$fns_bsh_002_dmd_a2m_1_env_img_war_width_pic define in .env.sh/init.env.img_var.sh
+			# ..$fns_bsh_002_dmd_a2m_1s_env_img_war_width_pic define in .env.sh/init.env.img_var.sh
 			\
-			local anc_pic="<img src=$anc_pth width="$fns_bsh_002_dmd_a2m_1_env_img_war_width_pic"/>"
+			local anc_pic="<img src=$anc_pth width="$fns_bsh_002_dmd_a2m_1s_env_img_war_width_pic"/>"
 			# <img src="$anc_pth" width="128"/>
 
 			echo "$rch <!-- { --> $rch {$(basename "$1")} {id${RANDOM}} <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
@@ -64,34 +64,34 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
 		fi
 
-		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "any" ]]; then
+		if [[ "$(fns_bsh_002_dmd_a2m_1s_def_type "$1")" == "any" ]]; then
 			:
 		fi
 
-		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "out" ]]; then
+		if [[ "$(fns_bsh_002_dmd_a2m_1s_def_type "$1")" == "out" ]]; then
 
 			# echo "$rch $(tail -n 1 "$1")"$'\n'>>"$(eval "echo \$arg_2_fn_${rnd}")"
-			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1s_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 			# echo "$res_str"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 			# head -n -1 "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
-			fns_bsh_002_dmd_a2m_1_body "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			fns_bsh_002_dmd_a2m_1s_body "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 			echo >>"$(eval "echo \$arg_2_fn_${rnd}")"
 		fi
 
-		if [[ "$(fns_bsh_002_dmd_a2m_1_def_type "$1")" == "fre" ]]; then
+		if [[ "$(fns_bsh_002_dmd_a2m_1s_def_type "$1")" == "fre" ]]; then
 
 			# echo "$rch $(tail -n 1 "$1")"$'\n'>>"$(eval "echo \$arg_2_fn_${rnd}")"
-			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			echo "$rch  <!-- { --> $rch $(fns_bsh_002_dmd_a2m_1s_head "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 			# echo "$res_str"$'\n' >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 			# head -n -1 "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
-			# fns_bsh_002_dmd_a2m_1_body "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
+			# fns_bsh_002_dmd_a2m_1s_body "$1" >>"$(eval "echo \$arg_2_fn_${rnd}")"
 
 			# echo >>"$(eval "echo \$arg_2_fn_${rnd}")"
 		fi

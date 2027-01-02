@@ -43,9 +43,9 @@ fl - result fl
 # $(eval "echo \$flow_1_${rnd}")
 l_00_echo_code "l_01_c_up $(eval "echo \$dr_pth_fn_${rnd}")/.env.sh/env.type.lst.d"
 l_01_c_up $(eval "echo \$dr_pth_fn_${rnd}")/.env.sh
-# read -p "l_01_c_up fns_bsh_002_dmd_a2m_1_def_type"
+# read -p "l_01_c_up fns_bsh_002_dmd_a2m_1s_def_type"
 
-fns_bsh_002_dmd_a2m_1_all_type2e() {
+fns_bsh_002_dmd_a2m_1s_all_type2e() {
 	if [[ -d $(eval "echo \$dr_pth_fn_${rnd}")/.env.sh ]]; then
 		local fl_pth=
 		local type_i=
@@ -54,11 +54,11 @@ fns_bsh_002_dmd_a2m_1_all_type2e() {
 			for type_i in $(l_02_f2e $(eval "echo \$dr_pth_fn_${rnd}")/.env.sh/env.type.lst.d/$fl_pth); do
 				# l_00_echo_info "\$type_i=$type_i"
 
-				echo "ext=.$type_i -> $(fns_bsh_002_dmd_a2m_1_def_type dsac.$type_i)"
+				echo "ext=.$type_i -> $(fns_bsh_002_dmd_a2m_1s_def_type dsac.$type_i)"
 
 			done
 		done
-		# fns_bsh_002_dmd_a2m_1_def_type() {
+		# fns_bsh_002_dmd_a2m_1s_def_type() {
 		# 	# l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 		# 	# source "$(eval "echo \$dr_pth_fn_${rnd}")/.env.sh/init.env.type_fl.0.sh"
 		# 	# $1 fl

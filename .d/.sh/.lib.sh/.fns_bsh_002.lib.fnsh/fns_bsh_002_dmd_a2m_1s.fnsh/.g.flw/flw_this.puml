@@ -99,7 +99,7 @@ local main_anc="[$(basename "$1")]("$anc_pth")"
 
 if [[ "$(fns__def_type "$1")" == "pic" ]]; then
 
-,,,,local anc_pic="<img src=$anc_pth width="$fns_bsh_002_dmd_a2m_1_env_img_war_width_pic"/>"
+,,,,local anc_pic="<img src=$anc_pth width="$fns_bsh_002_dmd_a2m_1s_env_img_war_width_pic"/>"
 
 ,,,,echo "$rch  <!-- { --> $rch $(basename "$1") <!-- } --> <- fl:: $main_anc <!-- file://$1 -->"$'\n' >>"$arg_2"
 ,,,,echo "$anc_pic"$'\n' >>"$arg_2"

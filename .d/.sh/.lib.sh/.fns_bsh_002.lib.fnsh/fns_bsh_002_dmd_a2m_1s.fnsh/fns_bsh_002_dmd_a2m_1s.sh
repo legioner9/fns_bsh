@@ -1,28 +1,28 @@
 #!/bin/bash
 # from:: ~/fns_bsh/.d/.p.ax/.p005.d/.p001/fl_nm.tml
 
-fns_bsh_002_dmd_a2m_1() {
+fns_bsh_002_dmd_a2m_1s() {
 
 	l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'"
 
 	# read -p start
 
-	local fl_pth_fn_21612_15065="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh"
-	local dr_pth_fn_21612_15065=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh)
-	local fl_nm_fn_21612_15065=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh)
+	local fl_pth_fn_21612_15065="${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh"
+	local dr_pth_fn_21612_15065=$(dirname ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh)
+	local fl_nm_fn_21612_15065=$(basename ${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh)
 	local rnd=21612_15065
 
 	# [[ -z "$2" ]] && {
 	#     # snp "out_err"
 	#     l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-	#     echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh , line=${LINENO} :: ARG_2_NOT_DEFINE is ..., return 1${NRM}" >&2
+	#     echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh , line=${LINENO} :: ARG_2_NOT_DEFINE is ..., return 1${NRM}" >&2
 	#     return 1
 	# }
 
 	# [[ -z "$2" ]] && {
 	#     # snp "out_err"
 	#     l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-	#     echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh , line=${LINENO} :: ARG_2_NOT_DEFINE is ..., return 1${NRM}" >&2
+	#     echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh , line=${LINENO} :: ARG_2_NOT_DEFINE is ..., return 1${NRM}" >&2
 	#     return 1
 	# }
 
@@ -83,10 +83,10 @@ fns_bsh_002_dmd_a2m_1() {
 
 		echo TST
 
-		. ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh
+		. ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh
 
 		l_00_echo_sys "source $(eval "echo \$dr_pth_fn_${rnd}")/g.sh"
-		source ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.tst/g.sh
+		source ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/.tst/g.sh
 
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
 		return 0
@@ -145,14 +145,14 @@ fns_bsh_002_dmd_a2m_1() {
 	[[ -d "$1" ]] || {
 		# snp "out_err"
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh , line=${LINENO} :: ARG_1_NOT_DR is IEN = src_dr, return 1${NRM}" >&2
+		echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh , line=${LINENO} :: ARG_1_NOT_DR is IEN = src_dr, return 1${NRM}" >&2
 		return 1
 	}
 
 	[[ -d "$(l_01_prs_f -d "$2")" ]] || {
 		# snp "out_err"
 		l_00_echo_code "exit :: <${FUNCNAME[0]}> '$@'"
-		echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/fns_bsh_002_dmd_a2m_1.sh , line=${LINENO} :: ARG_2_NOT_DR is *{REN}, return 1${NRM}" >&2
+		echo -e "${ECHO_RET1}in file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/fns_bsh_002_dmd_a2m_1s.sh , line=${LINENO} :: ARG_2_NOT_DR is *{REN}, return 1${NRM}" >&2
 		return 1
 	}
 	#-- ~001_stn_env~

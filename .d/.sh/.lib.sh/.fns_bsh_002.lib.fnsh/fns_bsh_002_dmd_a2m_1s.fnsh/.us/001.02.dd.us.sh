@@ -44,16 +44,16 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_dd() {
+	fns_bsh_002_dmd_a2m_1s_dd() {
 
 		l_00_echo_code "start :: <${FUNCNAME[0]}> '$@'" #exit
 
 		# $1 dir $2 dip
 
-		local anc_pth=$(fns_bsh_002_dmd_a2m_1_anc_pth "$1")
+		local anc_pth=$(fns_bsh_002_dmd_a2m_1s_anc_pth "$1")
 		local res_str="[$(basename "$1")]("$anc_pth")"
 
-		local rch=$(fns_bsh_002_dmd_a2m_1_rch "$2" "#")
+		local rch=$(fns_bsh_002_dmd_a2m_1s_rch "$2" "#")
 		#.. read -p "0 see $1/_d.d"
 		if [[ ! -f "$1/_d.d" ]]; then
 			# echo "$(basename "$1")" >"$1/_d.d"

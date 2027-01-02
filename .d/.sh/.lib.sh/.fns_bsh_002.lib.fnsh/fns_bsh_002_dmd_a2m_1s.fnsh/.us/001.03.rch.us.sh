@@ -44,7 +44,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_rch() {
+	fns_bsh_002_dmd_a2m_1s_rch() {
 
 		local count=$1
 		local char=$2

@@ -1,5 +1,5 @@
 #!/bin/bash
-cd ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1.fnsh/.src/exa_3
+cd ~/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_dmd_a2m_1s.fnsh/.src/exa_3
 
 fn_f() {
 	if [[ -n $1 ]]; then

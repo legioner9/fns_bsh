@@ -44,7 +44,7 @@ eval "flow_1_${rnd}=dr"
 
 if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 
-	fns_bsh_002_dmd_a2m_1_head() {
+	fns_bsh_002_dmd_a2m_1s_head() {
 
 		# $1 pth
 		local str_1=$(tail -n 1 "$1")
