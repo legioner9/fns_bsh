@@ -59,28 +59,28 @@ Start Contents Menu
 
 <!-- STOC  --> 
 
- - <a href=#X0CfNeLwzEPWwBOtqTHyMhrgI0TafxBX> # {1.md} {id25618} </a>
- - <a href=#69yxN5rzXnUl4V2EaYUzOlJAYwliODOY> # {ch1} {id15516} </a>
- 	- <a href=#YtCbOFVxO1AqFPnB2DEACo0qBITzUNQC> ## {1.md} {id31190} </a>
- 	- <a href=#YPOAKUMzpaLlTmGavLXMx0IfTYy81IkY> ## that file1.code head {file1.sh} {id1762} </a>
- 	- <a href=#78F9ZN1xx38BwZEmVLCr1EmlMnURSgHA> ## that file1.txt head {file1.txt} {id8026} </a>
- - <a href=#29ZuxXWU6pETixbvLcXSq786KBLiLyq3> # {ch2} {id28661} </a>
- 	- <a href=#GGdwURsCShiPcTK1OMa864MtbNFPb726> ## {1.md} {id25957} </a>
- 	- <a href=#tX3KHK3jIFFTpLzKNbEF2PQSStdNfrWX> ## {alt.svg} {id5907} </a>
- 	- <a href=#ewZ4SjBq1iUcNkiT40LUhrgOxrz49ZnG> ## {ch3} {id32695} </a>
- 		- <a href=#vANOPbDL7Cg9wufOE8Z9bRGJArrw1Y5r> ### {1.md} {id1797} </a>
- 		- <a href=#DE6PFjzc2Vqd02mSLBST7yHK35QSsqSY> ### that file3.code head {file3.sh} {id2485} </a>
- 		- <a href=#xNMJgbMHLtJfhs20FkLkZtNv3GNxmPVM> ### {file3.txt} {id20496} </a>
- 	- <a href=#FV7IIJIreO0JpZKIiSCAv6DR1hWkQAMB> ## {e9l91.jpg} {id26624} </a>
- 	- <a href=#xesbYp4YqK3EQ4zDN5UmSM0GmW5V3vac> ## that file2.code head {file2.sh} {id7329} </a>
- 	- <a href=#K4J7qskqV06XEkHKDLEdIz1luzcbBCZC> ## that file2.txt head {file2.txt} {id27322} </a>
- 	- <a href=#l8eTzwRjGN4cUXRF7K1K3Yuqo1PQr191> ## {kva.png} {id3995} </a>
- - <a href=#Ru8RjnSQvcMt4DeYhFoiRIPl5clTg1oh> # that file0.txt head {file0.txt} {id30214} </a>
- - <a href=#csAtLvkb3RXUtUb9BEtOepCrj33u2USv> # {html_1.pdf} {id746} </a>
+ - <a href=#ixBDCg2A6bfhw6defKjHg7MFRN2pjn14> # {1.md} {id8464} </a>
+ - <a href=#KD66EGdKZik8FOfjGUHAVllgj1B5QkGv> # {ch1} {id18139} </a>
+ 	- <a href=#W9kZLRkc1J4OWJD8nIBUGyPujiKU1s3a> ## {1.md} {id3267} </a>
+ 	- <a href=#LcIwO2MYStL8SeJE46lYAngO50qGIjwS> ## that file1.code head {file1.sh} {id17051} </a>
+ 	- <a href=#95fzHwfzrdSR9mdolg78vbC9UEKxVI71> ## that file1.txt head {file1.txt} {id22531} </a>
+ - <a href=#jKM1J8a7JtZqDCs6aTZh2FM0hmT3Kipa> # {ch2} {id31302} </a>
+ 	- <a href=#S9s9zj32YpVvTfvNAFNueD7qcXCT8YN8> ## {1.md} {id14689} </a>
+ 	- <a href=#yjUkAj2cg6YiUUg7cTjmJFa5GO1d26kQ> ## {alt.svg} {id26148} </a>
+ 	- <a href=#zKO6ZkmuaB28kxZ3EKehNBPnk60NY7Yo> ## {ch3} {id4950} </a>
+ 		- <a href=#ZWYGy8I4NrznPOzOx7SqcNrdgwkhlaVV> ### {1.md} {id14957} </a>
+ 		- <a href=#WZCA8wD6vycKfmliDr0MDrfczij3Um1f> ### that file3.code head {file3.sh} {id15832} </a>
+ 		- <a href=#UqUtHPOGE247qJAP2xR3OPotqwHSdygx> ### {file3.txt} {id28653} </a>
+ 	- <a href=#75L83Wetd5UawOI8Wq9Bsfj4rwaQBF8O> ## {e9l91.jpg} {id7024} </a>
+ 	- <a href=#lLI4swIN50TfgQh3TqPLPDRQTJJsXfrZ> ## that file2.code head {file2.sh} {id6834} </a>
+ 	- <a href=#eM9lI9h4ip8cXmue14WR1tPeNzGOs3ZS> ## that file2.txt head {file2.txt} {id23666} </a>
+ 	- <a href=#EbxzYlZMnhfn4SDe1TOUTMnPl6hOfpv2> ## {kva.png} {id20045} </a>
+ - <a href=#QYWMVr3bpfaykuL7TAHkA9MPjGffZTiR> # that file0.txt head {file0.txt} {id4349} </a>
+ - <a href=#4fTWETqaCYPRuOBAbVltEGQfv3VdmTYh> # {html_1.pdf} {id16217} </a>
 <!-- ETOC  -->
 
-<a id="X0CfNeLwzEPWwBOtqTHyMhrgI0TafxBX"></a>
-#  <!-- { --> # {1.md} {id25618} <!-- } --> <- fl:: [1.md](../v6/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/1.md -->
+<a id="ixBDCg2A6bfhw6defKjHg7MFRN2pjn14"></a>
+#  <!-- { --> # {1.md} {id8464} <!-- } --> <- fl:: [1.md](../v6/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/1.md -->
 
 ```md
 # /dev/urandom str_32
@@ -90,11 +90,11 @@ Start Contents Menu
     
 ```
 
-<a id="69yxN5rzXnUl4V2EaYUzOlJAYwliODOY"></a>
-# <!-- { --> # {ch1} {id15516} <!-- } --> <- dr:: [ch1](../v6/ch1) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1 --> 
+<a id="KD66EGdKZik8FOfjGUHAVllgj1B5QkGv"></a>
+# <!-- { --> # {ch1} {id18139} <!-- } --> <- dr:: [ch1](../v6/ch1) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1 --> 
 
-<a id="YtCbOFVxO1AqFPnB2DEACo0qBITzUNQC"></a>
-##  <!-- { --> ## {1.md} {id31190} <!-- } --> <- fl:: [1.md](../v6/ch1/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1/1.md -->
+<a id="W9kZLRkc1J4OWJD8nIBUGyPujiKU1s3a"></a>
+##  <!-- { --> ## {1.md} {id3267} <!-- } --> <- fl:: [1.md](../v6/ch1/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1/1.md -->
 
 ```md
 # /dev/urandom str_32
@@ -105,8 +105,8 @@ Start Contents Menu
     
 ```
 
-<a id="YPOAKUMzpaLlTmGavLXMx0IfTYy81IkY"></a>
-##  <!-- { --> ## that file1.code head {file1.sh} {id1762} <!-- } --> <- fl:: [file1.sh](../v6/ch1/file1.sh) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1/file1.sh -->
+<a id="LcIwO2MYStL8SeJE46lYAngO50qGIjwS"></a>
+##  <!-- { --> ## that file1.code head {file1.sh} {id17051} <!-- } --> <- fl:: [file1.sh](../v6/ch1/file1.sh) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1/file1.sh -->
 
 ```sh
 #!/bin/bash
@@ -114,19 +114,19 @@ Start Contents Menu
 echo "that file1.code"
 ```
 
-<a id="78F9ZN1xx38BwZEmVLCr1EmlMnURSgHA"></a>
-##  <!-- { --> ## that file1.txt head {file1.txt} {id8026} <!-- } --> <- fl:: [file1.txt](../v6/ch1/file1.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1/file1.txt -->
+<a id="95fzHwfzrdSR9mdolg78vbC9UEKxVI71"></a>
+##  <!-- { --> ## that file1.txt head {file1.txt} {id22531} <!-- } --> <- fl:: [file1.txt](../v6/ch1/file1.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch1/file1.txt -->
 
 ```txt
 that file1.txt
 one
 ```
 
-<a id="29ZuxXWU6pETixbvLcXSq786KBLiLyq3"></a>
-# <!-- { --> # {ch2} {id28661} <!-- } --> <- dr:: [ch2](../v6/ch2) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2 --> 
+<a id="jKM1J8a7JtZqDCs6aTZh2FM0hmT3Kipa"></a>
+# <!-- { --> # {ch2} {id31302} <!-- } --> <- dr:: [ch2](../v6/ch2) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2 --> 
 
-<a id="GGdwURsCShiPcTK1OMa864MtbNFPb726"></a>
-##  <!-- { --> ## {1.md} {id25957} <!-- } --> <- fl:: [1.md](../v6/ch2/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/1.md -->
+<a id="S9s9zj32YpVvTfvNAFNueD7qcXCT8YN8"></a>
+##  <!-- { --> ## {1.md} {id14689} <!-- } --> <- fl:: [1.md](../v6/ch2/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/1.md -->
 
 ```md
 # /dev/urandom str_32
@@ -137,16 +137,16 @@ one
     
 ```
 
-<a id="tX3KHK3jIFFTpLzKNbEF2PQSStdNfrWX"></a>
-## <!-- { --> ## {alt.svg} {id5907} <!-- } --> <- fl:: [alt.svg](../v6/ch2/alt.svg) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/alt.svg -->
+<a id="yjUkAj2cg6YiUUg7cTjmJFa5GO1d26kQ"></a>
+## <!-- { --> ## {alt.svg} {id26148} <!-- } --> <- fl:: [alt.svg](../v6/ch2/alt.svg) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/alt.svg -->
 
 <img src=../v6/ch2/alt.svg width=100/>
 
-<a id="ewZ4SjBq1iUcNkiT40LUhrgOxrz49ZnG"></a>
-## <!-- { --> ## {ch3} {id32695} <!-- } --> <- dr:: [ch3](../v6/ch2/ch3) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3 --> 
+<a id="zKO6ZkmuaB28kxZ3EKehNBPnk60NY7Yo"></a>
+## <!-- { --> ## {ch3} {id4950} <!-- } --> <- dr:: [ch3](../v6/ch2/ch3) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3 --> 
 
-<a id="vANOPbDL7Cg9wufOE8Z9bRGJArrw1Y5r"></a>
-###  <!-- { --> ### {1.md} {id1797} <!-- } --> <- fl:: [1.md](../v6/ch2/ch3/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3/1.md -->
+<a id="ZWYGy8I4NrznPOzOx7SqcNrdgwkhlaVV"></a>
+###  <!-- { --> ### {1.md} {id14957} <!-- } --> <- fl:: [1.md](../v6/ch2/ch3/1.md) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3/1.md -->
 
 ```md
 # /dev/urandom str_32
@@ -155,8 +155,8 @@ one
     in ch3
 ```
 
-<a id="DE6PFjzc2Vqd02mSLBST7yHK35QSsqSY"></a>
-###  <!-- { --> ### that file3.code head {file3.sh} {id2485} <!-- } --> <- fl:: [file3.sh](../v6/ch2/ch3/file3.sh) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3/file3.sh -->
+<a id="WZCA8wD6vycKfmliDr0MDrfczij3Um1f"></a>
+###  <!-- { --> ### that file3.code head {file3.sh} {id15832} <!-- } --> <- fl:: [file3.sh](../v6/ch2/ch3/file3.sh) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3/file3.sh -->
 
 ```sh
 #!/bin/bash
@@ -164,8 +164,8 @@ one
 echo "that file3.code"
 ```
 
-<a id="xNMJgbMHLtJfhs20FkLkZtNv3GNxmPVM"></a>
-###  <!-- { --> ### {file3.txt} {id20496} <!-- } --> <- fl:: [file3.txt](../v6/ch2/ch3/file3.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3/file3.txt -->
+<a id="UqUtHPOGE247qJAP2xR3OPotqwHSdygx"></a>
+###  <!-- { --> ### {file3.txt} {id28653} <!-- } --> <- fl:: [file3.txt](../v6/ch2/ch3/file3.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/ch3/file3.txt -->
 
 ```txt
 that file3.txt
@@ -175,13 +175,13 @@ xxx#@that file3.txt head
 
 ```
 
-<a id="FV7IIJIreO0JpZKIiSCAv6DR1hWkQAMB"></a>
-## <!-- { --> ## {e9l91.jpg} {id26624} <!-- } --> <- fl:: [e9l91.jpg](../v6/ch2/e9l91.jpg) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/e9l91.jpg -->
+<a id="75L83Wetd5UawOI8Wq9Bsfj4rwaQBF8O"></a>
+## <!-- { --> ## {e9l91.jpg} {id7024} <!-- } --> <- fl:: [e9l91.jpg](../v6/ch2/e9l91.jpg) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/e9l91.jpg -->
 
 <img src=../v6/ch2/e9l91.jpg width=100/>
 
-<a id="xesbYp4YqK3EQ4zDN5UmSM0GmW5V3vac"></a>
-##  <!-- { --> ## that file2.code head {file2.sh} {id7329} <!-- } --> <- fl:: [file2.sh](../v6/ch2/file2.sh) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/file2.sh -->
+<a id="lLI4swIN50TfgQh3TqPLPDRQTJJsXfrZ"></a>
+##  <!-- { --> ## that file2.code head {file2.sh} {id6834} <!-- } --> <- fl:: [file2.sh](../v6/ch2/file2.sh) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/file2.sh -->
 
 ```sh
 #!/bin/bash
@@ -189,27 +189,27 @@ xxx#@that file3.txt head
 echo "that file2.code"
 ```
 
-<a id="K4J7qskqV06XEkHKDLEdIz1luzcbBCZC"></a>
-##  <!-- { --> ## that file2.txt head {file2.txt} {id27322} <!-- } --> <- fl:: [file2.txt](../v6/ch2/file2.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/file2.txt -->
+<a id="eM9lI9h4ip8cXmue14WR1tPeNzGOs3ZS"></a>
+##  <!-- { --> ## that file2.txt head {file2.txt} {id23666} <!-- } --> <- fl:: [file2.txt](../v6/ch2/file2.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/file2.txt -->
 
 ```txt
 that file2.txt
 two
 ```
 
-<a id="l8eTzwRjGN4cUXRF7K1K3Yuqo1PQr191"></a>
-## <!-- { --> ## {kva.png} {id3995} <!-- } --> <- fl:: [kva.png](../v6/ch2/kva.png) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/kva.png -->
+<a id="EbxzYlZMnhfn4SDe1TOUTMnPl6hOfpv2"></a>
+## <!-- { --> ## {kva.png} {id20045} <!-- } --> <- fl:: [kva.png](../v6/ch2/kva.png) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/ch2/kva.png -->
 
 <img src=../v6/ch2/kva.png width=100/>
 
-<a id="Ru8RjnSQvcMt4DeYhFoiRIPl5clTg1oh"></a>
-#  <!-- { --> # that file0.txt head {file0.txt} {id30214} <!-- } --> <- fl:: [file0.txt](../v6/file0.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/file0.txt -->
+<a id="QYWMVr3bpfaykuL7TAHkA9MPjGffZTiR"></a>
+#  <!-- { --> # that file0.txt head {file0.txt} {id4349} <!-- } --> <- fl:: [file0.txt](../v6/file0.txt) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/file0.txt -->
 
 ```txt
 that file0.txt
 null
 ```
 
-<a id="csAtLvkb3RXUtUb9BEtOepCrj33u2USv"></a>
-#  <!-- { --> # {html_1.pdf} {id746} <!-- } --> <- fl:: [html_1.pdf](../v6/html_1.pdf) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/html_1.pdf -->
+<a id="4fTWETqaCYPRuOBAbVltEGQfv3VdmTYh"></a>
+#  <!-- { --> # {html_1.pdf} {id16217} <!-- } --> <- fl:: [html_1.pdf](../v6/html_1.pdf) <!-- file://${HOME}/fns_bsh/.d/.sh/.lib.sh/.fns_bsh_002.lib.fnsh/fns_bsh_002_toc2md_1.fnsh/.g.tst.d/res.d/v6/html_1.pdf -->
 
