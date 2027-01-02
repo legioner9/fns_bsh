@@ -47,7 +47,8 @@ if [[ $(eval "echo \$flow_1_${rnd}") == "dr" ]]; then
 		local item=
 
 		# for item in $(l_02_d2e "$1"); do
-		for item in $(fns_bsh_004_d2ne "$1"); do
+		#.. for fns_bsh_002_d2md_1 :: for item in $(fns_bsh_004_d2ne "$1"); do
+		for item in $(l_02_d2e "$1"); do
 			# l_00_echo_info "\$item=$item"
 			# read -p "see item"
 			if [[ -d "$1/$item" ]]; then
